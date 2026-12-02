@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:13:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:20 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,12 +217,12 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Drinking Water (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/E746FB63-2A32-48EC-8AAF-D30FFC1CDDE0</link>
-      <guid isPermaLink="false">113E7C44-0E05-4C6C-B62B-C988952ACA8C-1</guid>
-      <pubDate>2026-09-17T12:41:23-06:00</pubDate>
-      <description>Update a Precautionary Drinking Water Advisory remains in affect for the Village of Macoun. This advisory is for the Village of Macoun and for any individuals who may access water from the Macoun... | Areas: Village of Macoun | Level: advisory</description>
-      <source>Saskatchewan</source>
+      <title>BE ALERT - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b0ecc7e8aa117e9bb71e31b</guid>
+      <pubDate>2026-12-01T13:32:44.214Z</pubDate>
+      <description>Generic Warning | Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has issued an Special Ice alert for areas along the Dauphin River and Anama Bay. Forecast conditions indicate the potential for frazil ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around Dauphin River and Anama Bay.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour</description>
+      <source>Manitoba</source>
     </item>
 
     <item>
@@ -237,19 +237,193 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1224492619.2026-1</guid>
-      <pubDate>2026-12-01T08:52:45-00:00</pubDate>
-      <description>Damaging winds are expected. Maximum wind gusts: northwesterly 90 km/h. Time span: ending this evening. Remarks: the strongest wind gusts are expected to occur along exposed areas of the coast this... | Areas: Antigonish County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0117299943.2026-1</guid>
+      <pubDate>2026-12-02T06:43:16-00:00</pubDate>
+      <description>Victoria County. Damaging winds are expected. Maximum wind gusts: northwesterly 90 km/h. Time span: winds will begin diminishing just before morning. Secure loose objects. | Areas: Victoria County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1881573848.2026-1</guid>
-      <pubDate>2026-12-01T03:08:58-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
-      <source>Nova Scotia</source>
+      <title>Bylhouwer</title>
+      <link>https://www.princeedwardisland.ca/en/employee/bylhouwer-anna</link>
+      <guid isPermaLink="false">81813 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 01 Dec 2026 22:32:59 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Bylhouwer&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;alandoucette&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-01T18:32:59-04:00" title="Tuesday, December 1, 2026 - 18:32"&gt;Tue, 12/01/2026 - 18:32&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Investigator&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Legislative Assembly&lt;/strong&gt;
+            &lt;div&gt;Office of the Information and Privacy Commissioner&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>PEI Federation of Agriculture AGM</title>
+      <link>https://www.princeedwardisland.ca/en/event/pei-federation-of-agriculture-agm</link>
+      <guid isPermaLink="false">81812 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 01 Dec 2026 19:14:59 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;PEI Federation of Agriculture AGM&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;slmacneil&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-01T15:14:59-04:00" title="Tuesday, December 1, 2026 - 15:14"&gt;Tue, 12/01/2026 - 15:14&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--onecol"&gt;
+    &lt;div class="layout__region layout__region--content"&gt;
+      &lt;div class="block block-layout-builder block-extra-field-blocknodeeventcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeeventlinks"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeeventbody"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;SAVE THE DATE! PEIFA AGM&lt;/p&gt;&lt;p&gt;Join PEIFA board, staff, and fellow members for our 86th Annual General Meeting on Friday, January 22nd, 2027 at Red Shores Racetrack &amp;amp; Casino in Charlottetown. Please register in advance to help us plan ahead, and stay tuned for our agenda announcement in January.&lt;/p&gt;&lt;p&gt;&lt;a href="https://PEIFA86AGM.eventbrite.com"&gt;Register &lt;/a&gt;for free today.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeeventfield-event-date"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-event-date field--type-daterange field--label-hidden field__item"&gt;&lt;time class="datetime" datetime="2027-01-22T12:30:00Z"&gt;January 22, 2027 8:30 am&lt;/time&gt;
+ to &lt;time class="datetime" datetime="2027-01-22T20:00:00Z"&gt;January 22, 2027 4:00 pm&lt;/time&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodeeventfield-event-address tw-pb-6 md:tw-pb-10"&gt;
+  
+    
+      
+&lt;div class="field field--name-field-event-address field--type-address field--label-hidden"&gt;
+          &lt;div class="field__item rich-text"&gt;&lt;p class="address"&gt;&lt;span class="given-name"&gt;Red Shores&lt;/span&gt; &lt;span class="family-name"&gt;Racetrack &amp;amp; Casino&lt;/span&gt;&lt;br /&gt;
+&lt;span class="address-line1"&gt;58 Kensington Road&lt;/span&gt;&lt;br /&gt;
+&lt;span class="locality"&gt;Charlottetown&lt;/span&gt; &lt;span class="administrative-area"&gt;PE&lt;/span&gt; &lt;span class="postal-code"&gt;C1A 9S8&lt;/span&gt;&lt;br /&gt;
+&lt;span class="country"&gt;Canada&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>World AIDS Day 2026</title>
+      <link>https://www.princeedwardisland.ca/en/news/world-aids-day-2026</link>
+      <guid isPermaLink="false">81808 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 01 Dec 2026 13:12:13 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;World AIDS Day 2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;ddgillis&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-01T09:12:13-04:00" title="Tuesday, December 1, 2026 - 09:12"&gt;Tue, 12/01/2026 - 09:12&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The Department of Health and Wellness and PEERS Alliance issued the following statement on World AIDS Day:&lt;/p&gt;&lt;p&gt;December 1 marks World AIDS Day, a time to remember those we have lost to AIDS, honour the resilience of those who lived through the most difficult years of the epidemic, and stand in solidarity with everyone living with HIV today.&lt;/p&gt;&lt;p&gt;This year's theme is, Ending AIDS Starts with Access. Advances in HIV treatment have transformed what was once considered a fatal diagnosis into a manageable chronic condition. People living with HIV who have access to effective treatment can live long, healthy lives, and treatment can reduce the virus to undetectable levels, meaning it cannot be sexually transmitted. Prevention options have expanded as well, including PrEP (pre-exposure prophylaxis) and PEP (post-exposure prophylaxis), giving people more tools than ever before to protect their health and wellbeing.&lt;/p&gt;&lt;p&gt;In Prince Edward Island access to HIV prevention, testing, treatment, and support remains an important part of our collective public health response. Through the provincial HIV Drug Program, eligible Islanders can access approved HIV treatment and prevention medications at no cost. Confidential HIV testing and support services are also available through healthcare providers and community organizations across the province.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"The story of HIV is one of remarkable progress, extraordinary courage, and hope. Today, we remember the people we have lost, honour those whose experiences have shaped the response to HIV, and recognize the progress that has been made through advances in treatment, prevention, and community support. We remain committed to ensuring that everyone in Prince Edward Island can access the care, support, and respect they deserve."&lt;/p&gt;&lt;p&gt;-Chief Public Health Officer Dr. Heather Morrison.&amp;nbsp;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Community organizations continue to play a vital role in supporting people living with HIV and helping to reduce stigma through education, advocacy, and peer support.&lt;/p&gt;&lt;p&gt;"Ending HIV requires more than medicine. It requires trust, inclusion, and communities that reject stigma and support people where they are. On World AIDS Day, we honour those we've lost, stand with those living with HIV, and reaffirm that everyone deserves to be treated with dignity, respect, and without judgment," said Gay Mens Health Coordinator&amp;nbsp;with PEERS Alliance Fadi Saada.&lt;/p&gt;&lt;p&gt;Together, we will continue building a province where everyone has access to the care they need, where stigma has no place, and where no one faces HIV alone.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media Contacts:&lt;/strong&gt;&lt;br /&gt;Autumn Tremere&lt;br /&gt;Department of Health and Wellness&lt;br /&gt;&lt;a href="mailto:agtremere@gov.pe.ca"&gt;agtremere@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Fadi Saada&lt;br /&gt;PEERS Alliance&lt;br /&gt;&lt;a href="mailto:fadi@peersalliance.ca"&gt;fadi@peersalliance.ca&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -691,275 +865,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
           
     &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/1e6b/20261124truwww.pdf"&gt;
               &lt;span&gt;20261124truwww.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>New program helps students learn life-saving CPR and AED skills</title>
-      <link>https://www.princeedwardisland.ca/en/news/new-program-helps-students-learn-life-saving-cpr-and-aed-skills</link>
-      <guid isPermaLink="false">81789 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 27 Nov 2026 15:29:53 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;New program helps students learn life-saving CPR and AED skills&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-11-27T11:29:53-04:00" title="Friday, November 27, 2026 - 11:29"&gt;Fri, 11/27/2026 - 11:29&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Minister of Education and Early Years Robin Croucher and Health Promotion Manager at Heart &amp;amp; Stroke PEI Sarah Crozier" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/29b8/CPR%20Training.jpg.webp?itok=lMmTKPw8" width="1000" /&gt;
-
-  
-
-
-        &lt;figcaption class="tw-text-sm tw-text-dark tw-font-normal tw-font-headers tw-tracking-tighter mt-2"&gt;
-      Minister of Education and Early Years Robin Croucher and Health Promotion Manager at Heart &amp;amp; Stroke PEI Sarah Crozier
-    &lt;/figcaption&gt;
-  &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;A new change to the intermediate physical education curriculum will help students learn cardiopulmonary resuscitation (CPR) and automated external defibrillator (AED) skills that could one day save a life.&lt;/p&gt;&lt;p&gt;To help bring this education into classrooms, the Department of Education and Early Years is endorsing Heart &amp;amp; Stroke’s CardiacCrash™. The interactive education program teaches students how to recognize and respond to cardiac arrest, including the importance of calling 9-1-1, performing CPR and using an AED.&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“As a paramedic I can’t emphasize enough how important this kind of education is for young people and how knowing these skills could be the difference between life and death. These are skills students will carry with them the rest of their lives, and it’s comforting to know that more Islanders will be able to respond in situations of cardiac arrest.”&lt;/p&gt;&lt;p&gt;-Minister of Education and Early Years Robin Croucher&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Free for schools and easy for teachers to facilitate, CardiacCrash™ uses a team-based, learning-game approach that places students in a realistic cardiac arrest scenario and requires them to make decisions and act as the situation unfolds.&lt;/p&gt;&lt;p&gt;“We applaud Minister Croucher for making CPR and AED education part of the intermediate physical education curriculum,” says manager of health policy and systems at Heart &amp;amp; Stroke Sarah Crozier. “Giving students the opportunity to learn lifesaving skills at school and build the confidence to step in during a cardiac arrest will help more young Islanders feel prepared to take action when every second counts.”&lt;/p&gt;&lt;p&gt;To learn more about the program, visit &lt;a href="https://cardiaccrash.ca/"&gt;CardiacCrash&lt;/a&gt;™&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Andrew Sprague&lt;br /&gt;Department of Education and Early Years&lt;br /&gt;&lt;a href="mailto:asgsprague@gov.pe.ca"&gt;asgsprague@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>French Language Services Act - 2025-2026 Annual Report</title>
-      <link>https://www.princeedwardisland.ca/en/publication/french-language-services-act-2025-2026-annual-report</link>
-      <guid isPermaLink="false">81788 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 27 Nov 2026 15:24:56 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;French Language Services Act - 2025-2026 Annual Report&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;mggardiner&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-11-27T11:24:56-04:00" title="Friday, November 27, 2026 - 11:24"&gt;Fri, 11/27/2026 - 11:24&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Report&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationbody"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The &lt;em&gt;French Language Services Act&lt;/em&gt; Annual Report is submitted by the Minister responsible for Acadian and Francophone Affairs to the Legislative Assembly each fiscal year. The report contains information on the activities of the Acadian and Francophone Affairs Secretariat and government institutions subject to the &lt;em&gt;Act&lt;/em&gt;, and on complaints made under the &lt;em&gt;Act&lt;/em&gt;. For more information on the &lt;em&gt;Act&lt;/em&gt;, visit the &lt;a href="https://www.princeedwardisland.ca/en/information/french-language-services-act"&gt;&lt;em&gt;French Language Services Act&lt;/em&gt; information page&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/aaad/Acadian%20and%20Francophone%20Affairs%20French%20Language%20Services%20Act%20Annual%20Report%202025-2026_EN_FINAL.pdf"&gt;
-              &lt;span&gt;Acadian and Francophone Affairs French Language Services Act Annual Report 2025-2026_EN_FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Orders in Council November 17, 2026 (1134)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-november-17-2026-1134</link>
-      <guid isPermaLink="false">81786 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 27 Nov 2026 13:09:43 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council November 17, 2026 (1134)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-11-27T09:09:43-04:00" title="Friday, November 27, 2026 - 09:09"&gt;Fri, 11/27/2026 - 09:09&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/b6a4/20261117truwww.pdf"&gt;
-              &lt;span&gt;20261117truwww.pdf&lt;/span&gt;
     
               &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
   
