@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:21:50 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -223,6 +223,15 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <pubDate>2026-12-04T18:58:27.759Z</pubDate>
       <description>Generic Warning | Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has issued an Special Ice alert for areas along the Waterhen River. Forecast conditions indicate the potential for frazil ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around the community of Waterhen.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour | Waterhen, Manitoba</description>
       <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>Quebec Emergency Alert</title>
+      <link>https://alerte.gouv.qc.ca/en</link>
+      <guid isPermaLink="false">14940</guid>
+      <pubDate></pubDate>
+      <description></description>
+      <source>Quebec</source>
     </item>
 
     <item>
