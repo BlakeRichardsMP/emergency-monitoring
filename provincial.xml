@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:25:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:19:04 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,27 +217,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>BE ALERT - YELLOW WARNING - BLIZZARD - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b14dda3720611436d290b6d</guid>
-      <pubDate>2026-12-06T20:16:58.968Z</pubDate>
-      <description>Blizzard Warning | Yellow Warning - Blizzard - In Effect | &lt;p&gt;Blizzard conditions continue this evening across northeastern Manitoba.
-
-Strong winds gusting up to 80 km/h combined with falling snow continue to give near-zero visibilities in blowing snow at York Factory this evening.
-
-Blizzard conditions are expected to end later this evening as snow moves off and winds weaken.
-
-
-
-Travel will likely be hazardous.
-
-Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
       <title>BE ALERT - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b0c593dd25c088e97ef098e</guid>
@@ -249,9 +228,9 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3934550734.2026-1</guid>
-      <pubDate>2026-12-07T01:13:59-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Monday night. Maximum wind gusts: southeasterly up to 120 km/h. Locations: Margaree Harbour to Bay St. Lawrence. | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2700752922.2026-1</guid>
+      <pubDate>2026-12-07T09:00:58-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: tonight until Tuesday morning. Maximum wind gusts: southeasterly up to 140 km/h. Locations: Margaree Harbour to Bay St... | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
