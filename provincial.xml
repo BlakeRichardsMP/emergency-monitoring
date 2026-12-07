@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:27:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:25:51 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -220,12 +220,12 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - YELLOW WARNING - BLIZZARD - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b14dda3720611436d290b6d</guid>
-      <pubDate>2026-12-06T13:28:53.015Z</pubDate>
-      <description>Blizzard Warning | Yellow Warning - Blizzard - In Effect | &lt;p&gt;Blizzard conditions with poor visibility in snow and blowing snow are expected today across northeastern Manitoba.
+      <pubDate>2026-12-06T20:16:58.968Z</pubDate>
+      <description>Blizzard Warning | Yellow Warning - Blizzard - In Effect | &lt;p&gt;Blizzard conditions continue this evening across northeastern Manitoba.
 
-Strong winds gusting up to 80 km/h combined with falling snow beginning this morning at Churchill and near noon at York Factory are expected to bring near-zero visibilities in blowing snow. 
+Strong winds gusting up to 80 km/h combined with falling snow continue to give near-zero visibilities in blowing snow at York Factory this evening.
 
-Blizzard conditions are expected to end this evening as snow moves off and winds weaken.
+Blizzard conditions are expected to end later this evening as snow moves off and winds weaken.
 
 
 
@@ -244,6 +244,15 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <pubDate>2026-12-04T18:58:27.759Z</pubDate>
       <description>Generic Warning | Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has issued an Special Ice alert for areas along the Waterhen River. Forecast conditions indicate the potential for frazil ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around the community of Waterhen.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour | Waterhen, Manitoba</description>
       <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3934550734.2026-1</guid>
+      <pubDate>2026-12-07T01:13:59-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Monday night. Maximum wind gusts: southeasterly up to 120 km/h. Locations: Margaree Harbour to Bay St. Lawrence. | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <source>Nova Scotia</source>
     </item>
 
     <item>
