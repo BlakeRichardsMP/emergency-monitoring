@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:27:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:02:39 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -208,11 +208,11 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Drinking Water (Cancelled)</title>
+      <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
-      <guid isPermaLink="false">3A213888-59E9-472C-89D5-D62FB6ABFE5C-1</guid>
-      <pubDate>2026-11-28T19:36:29-06:00</pubDate>
-      <description>A precautionary drinking water advisory has been issued for the Village of Pleasantdale. This advisory is for the entire community. This advisory is in effect until further notice. Boil water for... | Areas: Village of Pleasantdale | Level: advisory</description>
+      <guid isPermaLink="false">6DA7E653-09F5-4ADE-972B-C322ED96211B-1</guid>
+      <pubDate>2026-12-08T10:31:16-06:00</pubDate>
+      <description>Update for the precautionary drinking water advisory for the Village of Pleasantdale. This advisory is for the entire community. This advisory is in effect until further notice and the test results... | Areas: Village of Pleasantdale | Level: advisory</description>
       <source>Saskatchewan</source>
     </item>
 
@@ -232,6 +232,691 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <pubDate>2026-12-08T06:19:17-00:00</pubDate>
       <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>FINAL_W2026-27StandingTimberTender_21Dec2026</title>
+      <link>https://www.princeedwardisland.ca/en/publication/finalw2026-27standingtimbertender21dec2026</link>
+      <guid isPermaLink="false">81848 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 16:45:54 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;FINAL_W2026-27StandingTimberTender_21Dec2026&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T12:45:54-04:00" title="Tuesday, December 8, 2026 - 12:45"&gt;Tue, 12/08/2026 - 12:45&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/aa84/FINAL_W2026-27StandingTimberTender_21Dec2026.pdf"&gt;
+              &lt;span&gt;FINAL_W2026-27StandingTimberTender_21Dec2026.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>FINAL_MapPackageW2026-27StandingTimber</title>
+      <link>https://www.princeedwardisland.ca/en/publication/finalmappackagew2026-27standingtimber</link>
+      <guid isPermaLink="false">81847 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 16:42:31 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;FINAL_MapPackageW2026-27StandingTimber&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T12:42:31-04:00" title="Tuesday, December 8, 2026 - 12:42"&gt;Tue, 12/08/2026 - 12:42&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/a2d3/FINAL_MapPackageW2026-27StandingTimber.pdf"&gt;
+              &lt;span&gt;FINAL_MapPackageW2026-27StandingTimber.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>November 2026 Engage PEI Appointments</title>
+      <link>https://www.princeedwardisland.ca/en/information/executive-council-office/november-2026-engage-pei-appointments</link>
+      <guid isPermaLink="false">81845 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 14:42:26 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;November 2026 Engage PEI Appointments&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;emblue&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T10:42:26-04:00" title="Tuesday, December 8, 2026 - 10:42"&gt;Tue, 12/08/2026 - 10:42&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeinformationbody"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Here are the five people appointed or reappointed to three agencies, boards and commissions by Cabinet in November 2026.&amp;nbsp;&lt;/p&gt;&lt;h2&gt;Acadian and Francophone Community Advisory Committee&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Tara MacNally-MacPhee (reappointment) – Souris&lt;/li&gt;&lt;li&gt;Julie Gagnon – Charlottetown&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Poverty Elimination Council&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Treena Smith – Albany&lt;/li&gt;&lt;li&gt;Ewa Mebiri – Charlottetown&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Workers Compensation Board&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Gail Ellis (reappointment) – Richmond&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeinformationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Stop it Conversation Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/stop-it-conversation-handout</link>
+      <guid isPermaLink="false">81844 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:24:56 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Stop it Conversation Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:24:56-04:00" title="Tuesday, December 8, 2026 - 09:24"&gt;Tue, 12/08/2026 - 09:24&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/be14/Stop%20it%20Conversation%20FINAL.pdf"&gt;
+              &lt;span&gt;Stop it Conversation FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Please Change Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/please-change-handout</link>
+      <guid isPermaLink="false">81843 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:23:47 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Please Change Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:23:47-04:00" title="Tuesday, December 8, 2026 - 09:23"&gt;Tue, 12/08/2026 - 09:23&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/9097/Please%20Change%20FINAL.pdf"&gt;
+              &lt;span&gt;Please Change FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>I am Curious Conversation Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/i-am-curious-conversation-handout</link>
+      <guid isPermaLink="false">81842 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:22:39 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;I am Curious Conversation Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:22:39-04:00" title="Tuesday, December 8, 2026 - 09:22"&gt;Tue, 12/08/2026 - 09:22&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/318c/I%20am%20Curious%20Conversation%20FINAL.pdf"&gt;
+              &lt;span&gt;I am Curious Conversation FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Exit Strategies Conversation Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/exit-strategies-conversation-handout</link>
+      <guid isPermaLink="false">81841 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:21:13 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Exit Strategies Conversation Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:21:13-04:00" title="Tuesday, December 8, 2026 - 09:21"&gt;Tue, 12/08/2026 - 09:21&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/4964/Exit%20Strategies%20Conversation%20FINAL.pdf"&gt;
+              &lt;span&gt;Exit Strategies Conversation FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Examples of Behaviours and Recommended Resolutions Conversation Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/examples-of-behaviours-and-recommended-resolutions-conversation-handout</link>
+      <guid isPermaLink="false">81840 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:16:34 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Examples of Behaviours and Recommended Resolutions Conversation Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:16:34-04:00" title="Tuesday, December 8, 2026 - 09:16"&gt;Tue, 12/08/2026 - 09:16&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/ce83/Examples%20of%20Behaviours%20and%20Recommended%20Resolutions%20Conversation%20FINAL.pdf"&gt;
+              &lt;span&gt;Examples of Behaviours and Recommended Resolutions Conversation FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Best Practices Conversation Handout</title>
+      <link>https://www.princeedwardisland.ca/en/publication/best-practices-conversation-handout</link>
+      <guid isPermaLink="false">81838 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 08 Dec 2026 13:11:49 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Best Practices Conversation Handout&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:11:49-04:00" title="Tuesday, December 8, 2026 - 09:11"&gt;Tue, 12/08/2026 - 09:11&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/d4a3/Best%20Practices%20Conversation%20FINAL.pdf"&gt;
+              &lt;span&gt;Best Practices Conversation FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -313,698 +998,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
   &lt;/div&gt;</description>
       <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Government advances key priorities during fall legislative sitting</title>
-      <link>https://www.princeedwardisland.ca/en/news/government-advances-key-priorities-during-fall-legislative-sitting</link>
-      <guid isPermaLink="false">81834 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 04 Dec 2026 19:24:30 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Government advances key priorities during fall legislative sitting&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jpranahan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-04T15:24:30-04:00" title="Friday, December 4, 2026 - 15:24"&gt;Fri, 12/04/2026 - 15:24&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The provincial government took action on key priorities for Islanders, including healthcare, affordability, energy security and protecting Island land during the fall sitting of the Legislative Assembly, which closed today.&lt;/p&gt;&lt;p&gt;During the sitting, government passed the 2027-2028 Capital Budget, a $1.34 billion five-year plan focused on maintaining and renewing infrastructure and buildings. Nearly 60 per cent of that planned spending is dedicated to healthcare and education, while maintaining fiscal responsibility through a five-year plan that is $289 million lower than last year’s plan.&lt;/p&gt;&lt;p&gt;“As a government, our responsibility is to listen to Islanders, understand the challenges they are facing and take meaningful action to address them,” said Premier Rob Lantz. “The work of this sitting reflects a thoughtful approach to meeting the needs of our growing province, strengthening the services Islanders depend on and making responsible decisions about our future.”&lt;/p&gt;&lt;p&gt;The&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/finance-and-affordability/capital-budget"&gt;2027-2028 Capital Budget&lt;/a&gt; focuses on four key areas:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Action for Healthcare:&lt;/strong&gt; $418 million, including investments in the Three Rivers Health Campus, Mental Health Campus, primary care and long-term care.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Action for Education&lt;/strong&gt;: $380 million, including new schools, school expansions and improvements to existing schools.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Action for Communities&lt;/strong&gt;: $370 million, including investments in roads, bridges and protecting Island land and shorelines.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Action for Housing&lt;/strong&gt;: $60 million, including maintaining existing social housing and building additional units.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A significant legislative priority during the fall sitting was government’s&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/governments-response-to-the-independent-irac-review"&gt;response to the independent review of the Island Regulatory and Appeals Commission&lt;/a&gt; (IRAC), led by Commissioner Rory Francis – the first review of the commission since it was created in 1991&lt;/p&gt;&lt;p&gt;Legislation was passed to replace IRAC with the Appeals, Land and Regulatory Commission, made up of two specialized regulatory boards - the PEI Energy and Utilities Board and the PEI Land and Appeals Board - with stronger requirements for appointments, transparency and accountability. Additional legislation establishes an Electricity Consumer Advocate and makes the Residential Tenancy Office independent of the new commission.&lt;/p&gt;&lt;p&gt;Government also passed the &lt;em&gt;Performance-based Regulation Review Act&lt;/em&gt; to examine how Island electric utilities are regulated, with a focus on affordability, reliability, service quality and utility accountability.&lt;/p&gt;&lt;p&gt;In total, 25 pieces of government legislation were passed during the fall sitting, including:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;An Act to Amend the Farm Registration and Farm Organizations Funding Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Education Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Public Libraries Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Gasoline Tax Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Combative Sport Commissioner Act&lt;/li&gt;&lt;li&gt;An Act to Repeal the Denturists Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Registered Health Professions Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Health Information Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Consumer Reporting Act&lt;/li&gt;&lt;li&gt;Coroners Act&lt;/li&gt;&lt;li&gt;Correctional Services Act&lt;/li&gt;&lt;li&gt;Entry and Search Warrant Procedures Amendment Act&lt;/li&gt;&lt;li&gt;Good Samaritan Act&lt;/li&gt;&lt;li&gt;Government Reorganization Act (No. 2)&lt;/li&gt;&lt;li&gt;An Act to Amend the Securities Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Liquor Control Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Procurement of Goods Act&lt;/li&gt;&lt;li&gt;Appeals, Land and Regulatory Commission Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Municipal Government Act&lt;/li&gt;&lt;li&gt;Performance-based Regulation Review Act&lt;/li&gt;&lt;li&gt;Electricity Consumer Advocate Act&lt;/li&gt;&lt;li&gt;Health Facilities Licensing Act&lt;/li&gt;&lt;li&gt;An Act to Amend the Residential Tenancy Act&lt;/li&gt;&lt;li&gt;Appropriation Act (Capital Expenditures) 2027&lt;/li&gt;&lt;li&gt;Supplementary Appropriation Act (No. 2) 2026&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The fall sitting also marked the return of members of the Legislative Assembly to the historic Legislative Chamber at Province House for the first time since 2014, following more than a decade of restoration and conservation work.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“As we returned to Province House this fall, we were reminded of the generations of Islanders who have helped shape our province and the responsibility we have to those who will follow us. The decisions we make today must serve Islanders now and for generations to come. That means protecting what makes our province unique, investing in our people and communities, and building a stronger foundation for the future of Prince Edward Island.”&lt;/p&gt;&lt;p&gt;- &amp;nbsp;Premier Rob Lantz&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;For more information on the 2027-2028 Capital Budget, visit&lt;a href="https://www.princeedwardisland.ca/en/information/finance-and-affordability/capital-budget" title="Capital Budget"&gt;&amp;nbsp;PrinceEdwardIsland.ca/CapitalBudget.&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Sydney Gallant&lt;br /&gt;Office of the Premier&lt;br /&gt;&lt;a href="mailto:sydngallant@gov.pe.ca"&gt;sydngallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Orders in Council December 1, 2026 (1174-1176)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-december-1-2026-1174-1176</link>
-      <guid isPermaLink="false">81831 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 04 Dec 2026 15:44:54 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council December 1, 2026 (1174-1176)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-04T11:44:54-04:00" title="Friday, December 4, 2026 - 11:44"&gt;Fri, 12/04/2026 - 11:44&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/4578/20261201truwww.pdf"&gt;
-              &lt;span&gt;20261201truwww.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Further restrictions to cell phone use aim to improve outcomes for students</title>
-      <link>https://www.princeedwardisland.ca/en/news/further-restrictions-to-cell-phone-use-aim-to-improve-outcomes-for-students</link>
-      <guid isPermaLink="false">81830 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 04 Dec 2026 15:41:10 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Further restrictions to cell phone use aim to improve outcomes for students&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-04T11:41:10-04:00" title="Friday, December 4, 2026 - 11:41"&gt;Fri, 12/04/2026 - 11:41&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Island students and teachers in Grades 7 to 9 stand to benefit from stronger restrictions on the permitted use of cellphones in Island schools.&lt;/p&gt;&lt;p&gt;The changes are intended to add another layer to improve focus, attention, and overall learning outcomes while improving classroom management. They will come into effect on February 2, 2027, the halfway point of the school year. That will give staff, students, and parents time to prepare and adjust for the change.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Cellphones are proving to be a major distraction in Island classrooms, and it’s been made clear to me by school staff, parents, students, and by examining best practices and results in other jurisdictions, that further restricting their use could lead to better student achievement. I look forward to seeing these changes implemented so students can better focus on learning and pay more attention to the instruction they’re receiving in class.”&lt;/p&gt;&lt;p&gt;- Minister of Education and Early Years Robin Croucher&amp;nbsp;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The major change is the extension of the bell-to-bell restriction on the use of cellphones on school property to students in Grades 7 to 9. This restriction is already in place for students in elementary school.&lt;/p&gt;&lt;p&gt;Exceptions may be granted by school administrators for a variety of reasons, including health concerns, or special educational needs.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“Our goal is to ensure Island students have the best possible environment to maximize learning and get the most out of each class they attend,” added Minister Croucher. “I am confident these changes will improve student outcomes across the system.”&lt;/p&gt;&lt;p&gt;A new Ministerial Directive on Responsible Use of Information and Communication Technology, which outlines the permitted use of communication and information technology in schools, will be approved early in the New Year.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Andrew Sprague&lt;br /&gt;Department of Education and Early Years&lt;br /&gt;&lt;a href="mailto:asgsprague@gov.pe.ca"&gt;asgsprague@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Statement by Barb Ramsay on International Day of Persons with Disabilities</title>
-      <link>https://www.princeedwardisland.ca/en/news/statement-by-barb-ramsay-on-international-day-of-persons-with-disabilities</link>
-      <guid isPermaLink="false">81829 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 03 Dec 2026 18:53:43 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Statement by Barb Ramsay on International Day of Persons with Disabilities &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-03T14:53:43-04:00" title="Thursday, December 3, 2026 - 14:53"&gt;Thu, 12/03/2026 - 14:53&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Minister of Social Development and Seniors, Barb Ramsay issued the following statement to mark the International Day of Persons with Disabilities:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Each year on December 3, we recognize the United Nations’ International Day of Persons with Disabilities, celebrating the contributions, achievements, and experiences of Islanders with disabilities.&lt;/p&gt;&lt;p&gt;Our government remains committed to removing barriers and building a province where everyone feels welcomed, supported, and empowered to fully participate in everyday life.&lt;/p&gt;&lt;p&gt;In June, we were pleased to release the findings of the AccessAbility Supports Review and the Residential Services Review, helping inform the future of disability supports and services in PEI. Our actions focus on improving access to supports, increasing choice and flexibility, strengthening community services, and building a safer, more specialized system of care for Islanders.&lt;/p&gt;&lt;p&gt;That commitment is reflected in new initiatives across the province, from Cudmore’s Cab, an on-demand, wheelchair-accessible taxi service operated by Pat &amp;amp; The Elephant, to the recently launched &lt;em&gt;Service Dog Act.&lt;/em&gt; These are creating greater opportunities for independence, accessibility, and inclusion.&lt;/p&gt;&lt;p&gt;Building on this progress, we will continue working with Islanders with disabilities, community organizations, and service providers to make Prince Edward Island more accessible, inclusive, and welcoming.”&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Stacey Miller&lt;br /&gt;Department of Social Development and Seniors&lt;br /&gt;&lt;a href="mailto:Samiller@gov.pe.ca"&gt;Samiller@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Statement on National Day of Remembrance and Action on Violence Against Women</title>
-      <link>https://www.princeedwardisland.ca/en/news/statement-on-national-day-of-remembrance-and-action-on-violence-against-women</link>
-      <guid isPermaLink="false">81828 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 03 Dec 2026 18:40:02 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Statement on National Day of Remembrance and Action on Violence Against Women&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-03T14:40:02-04:00" title="Thursday, December 3, 2026 - 14:40"&gt;Thu, 12/03/2026 - 14:40&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Minister Responsible for the Status of Women Jenn Redmond issued the following statement today:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Every year on December 6, we join Canadians in observing the National Day of Remembrance and Action on Violence Against Women.&lt;/p&gt;&lt;p&gt;We remember the 14 women murdered at École Polytechnique in Montréal in 1989 and honour their lives and the futures that were taken from them.&lt;/p&gt;&lt;p&gt;We also remember the Island women whose lives were lost to gender-based violence, and the families, friends, and communities who continue to carry that loss.&amp;nbsp;&lt;/p&gt;&lt;p&gt;We stand with survivors and all those affected by violence.&lt;/p&gt;&lt;p&gt;This day is both a time for reflection and a call to action. Ending gender-based violence requires all of us to listen to survivors, challenge harmful behaviours, support one another, and help build communities where everyone can live in safety, dignity, and respect.&amp;nbsp;&lt;/p&gt;&lt;p&gt;I encourage Islanders to attend local memorial services taking place across the province to honour those lost and reaffirm our shared commitment to ending violence against women.&amp;nbsp;&lt;/p&gt;&lt;p&gt;During December 4 to 6, the Shaw Building in Charlottetown will be lit up in purple in remembrance of those affected by gender-based violence.&lt;/p&gt;&lt;p&gt;We remember. We mourn. And together, we recommit to action" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;April Gallant&lt;br /&gt;Department of Workforce and Advanced Learning&lt;br /&gt;&lt;a href="mailto:aldgallant@gov.pe.ca"&gt;aldgallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Backgrounder: &amp;nbsp;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;In-Person Memorial Services Open to the Public&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Friday, December 4, 2026&lt;/p&gt;&lt;p&gt;Charlottetown&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Candlelight Vigil&lt;ul&gt;&lt;li&gt;10:30 to 11:30 a.m.&lt;/li&gt;&lt;li&gt;UPEI Faculty of Sustainable Design Engineering (FSDE Building), Academic Staircase&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Memorial Service and Candle Lighting for Victims of Violence&lt;ul&gt;&lt;li&gt;12 noon to 1 p.m.&lt;/li&gt;&lt;li&gt;Memorial Hall, Confederation Centre of the Arts&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Summerside&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Candle Lighting for Victims of Violence&amp;nbsp;&lt;ul&gt;&lt;li&gt;12 p.m. (noon)&amp;nbsp;&lt;/li&gt;&lt;li&gt;Trinity United Church&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Public Libraries - Delays and Closures</title>
-      <link>https://www.princeedwardisland.ca/en/information/education-and-early-years/public-libraries-delays-and-closures</link>
-      <guid isPermaLink="false">81827 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 03 Dec 2026 14:46:19 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Public Libraries - Delays and Closures&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;gradawson&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-03T10:46:19-04:00" title="Thursday, December 3, 2026 - 10:46"&gt;Thu, 12/03/2026 - 10:46&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeinformationfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Library Closures Sign" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/3a0a/Library%20Closures%20ENG.jpg.webp?itok=zWnhTRFx" width="1000" /&gt;
-
-  
-
-
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeinformationbody"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;At times, public library locations may be temporarily closed or delayed opening due to emergencies, seasonal weather events or other disruptions.&amp;nbsp;&lt;/p&gt;&lt;p&gt;If any library &lt;a href="https://www.princeedwardisland.ca/en/information/education-and-early-years/public-libraries-locations-and-hours"&gt;location&lt;/a&gt; is closed for emergencies outside of their regular operating hours, that information will be listed below. Updates will also be posted on the PEI Public Library Service's social media platforms - i.e. &lt;a href="https://www.facebook.com/PEILibrary/"&gt;Facebook&lt;/a&gt; and &lt;a href="https://www.instagram.com/peilibrary/"&gt;Instagram&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The PEI Public Library Service is a part of the Provincial Government's Civil Service and as such, follows the Government's storm and severe weather delay and closure procedures. This information is posted on the home page of the Provincial Government's &lt;a href="https://www.princeedwardisland.ca"&gt;website&lt;/a&gt; as well as their &lt;a href="https://www.princeedwardisland.ca/en/information/executive-council-office/social-media"&gt;social media&lt;/a&gt; channels. The public can also subscribe to receive these updates through &lt;a href="https://www.princeedwardisland.ca/en/service/subscribe-to-government-subscription-service" title="Subscribe to Government Subscription Service"&gt;&lt;strong&gt;automated alerts&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;.&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Please note that the above alerts are only applicable during regular government working hours (Monday - Friday between 8:30 a.m. - 5:00 p.m.). The PEI Public Library Service determines and releases its own delay/closure announcements for locations with opening hours outside of this timeframe (i.e. evenings and weekends).&lt;/p&gt;&lt;p&gt;&lt;em&gt;Please see below for the most up-to-date list of public library closures and interruptions.&lt;/em&gt;&lt;/p&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Library Location&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Status&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.princeedwardisland.ca/en/information/education-and-early-years/public-libraries-locations-and-hours"&gt;All public libraries&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Open&lt;/strong&gt;: Normal operating hours in effect&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeinformationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeinformationfield-resources"&gt;
-  
-    
-      
-                        
-
-
-  &lt;div class="ew-card ew-card-quicklink-listing"&gt;
-                    
-                        &lt;h3 class="ew-card-quicklink-listing__title"&gt;
-            Resources
-          &lt;/h3&gt;
-              
-          &lt;div class="ew-card-quicklink-listing__content"&gt;
-                  &lt;ul class="tw-flex tw-flex-col tw-list-none tw-p-0"&gt;
-                          &lt;li&gt;
-                
-  	  
-
-
-
-          
-    &lt;a class="ew-button ew-button--tertiary" href="https://www.princeedwardisland.ca/en/information/education-and-early-years/public-libraries-locations-and-hours"&gt;
-              &lt;span&gt;Public Libraries - Locations and Hours&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-arrow-right"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-              &lt;/li&gt;
-                          &lt;li&gt;
-                
-  	  
-
-
-
-          
-    &lt;a class="ew-button ew-button--tertiary" href="https://pei.ent.sirsidynix.net/"&gt;
-              &lt;span&gt;Library Online Catalogue&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-arrow-right"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-              &lt;/li&gt;
-                          &lt;li&gt;
-                
-  	  
-
-
-
-          
-    &lt;a class="ew-button ew-button--tertiary" href="https://www.library.pe.ca"&gt;
-              &lt;span&gt;Library Website&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-arrow-right"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-              &lt;/li&gt;
-                      &lt;/ul&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-&lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Jeyaverasingam</title>
-      <link>https://www.princeedwardisland.ca/en/employee/jeyaverasingam-suresh</link>
-      <guid isPermaLink="false">81826 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 03 Dec 2026 01:22:24 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Jeyaverasingam&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;patrickmackay&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-02T21:22:24-04:00" title="Wednesday, December 2, 2026 - 21:22"&gt;Wed, 12/02/2026 - 21:22&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Product Manager&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Finance and Affordability&lt;/strong&gt;
-            &lt;div&gt;Application Programming Support&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Kelly</title>
-      <link>https://www.princeedwardisland.ca/en/employee/kelly-samantha</link>
-      <guid isPermaLink="false">81824 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 03 Dec 2026 00:37:42 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Kelly&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;DSMACKINNON&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-02T20:37:42-04:00" title="Wednesday, December 2, 2026 - 20:37"&gt;Wed, 12/02/2026 - 20:37&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Curator of History&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Fisheries, Rural Development and Tourism&lt;/strong&gt;
-            &lt;div&gt;Museum and Heritage Foundation&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Province moving forward with a draft provincial land use plan</title>
-      <link>https://www.princeedwardisland.ca/en/news/province-moving-forward-with-a-draft-provincial-land-use-plan</link>
-      <guid isPermaLink="false">81822 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Wed, 02 Dec 2026 18:13:28 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Province moving forward with a draft provincial land use plan&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;ddgillis&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-02T14:13:28-04:00" title="Wednesday, December 2, 2026 - 14:13"&gt;Wed, 12/02/2026 - 14:13&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Minister standing with copy of plan " height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/dd40/Pic-LandUse%20PLan_%20EJC06339-2_Dec2_2026_1.jpg.webp?itok=NvUyHNbC" width="1000" /&gt;
-
-  
-
-
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The province is moving forward with a draft provincial land use plan that sets a clear, long-term direction for how the Island grows, develops and protects its land.&lt;/p&gt;&lt;p&gt;A provincial land use plan provides a clear policy framework to guide decisions about growth, development, agriculture, housing, infrastructure and environmental protection.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Prince Edward Island is growing and changing, and we need to be deliberate about what that growth looks like. &amp;nbsp;Our land is finite, and the decisions we make today will have an impact for generations. It is time to establish clear provincial direction that protects what Islanders value while allowing our communities and economy to grow responsibly.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;-Premier Rob Lantz&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The draft land use plan establishes a provincial vision, principles and policies that guide future planning and development decisions across Prince Edward Island. It also provides greater consistency and certainty while recognizing the different needs of Island communities. The draft land use plan will be available for public consultation in the Winter of 2027.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;“We need to think beyond the development application in front of us today and make decisions based on what Prince Edward Island should look like 25 years from now,” said Minister of Land and Environment Darlene Compton. “That means planning for growth, protecting agricultural land and natural resources, supporting strong communities and making sure the decisions we make today work together toward a common vision.”&lt;/p&gt;&lt;p&gt;The interim report of the Independent Review of the Island Regulatory and Appeals Commission reinforced the need for government to establish clear policy direction on land use, with regulatory bodies responsible for applying that direction. &amp;nbsp;&lt;/p&gt;&lt;p&gt;Today, the province is also releasing the &lt;a href="https://www.princeedwardisland.ca/en/publication/what-we-heard-report-0"&gt;What We Heard Report&lt;/a&gt; on land use in PEI, which summarizes feedback received from Islanders during the province’s engagement on the future of land use planning. This input will be foundational to the next phase of the land use plan’s development.&lt;/p&gt;&lt;p&gt;For more information, visit &lt;a href="https://www.peilanduse.ca/"&gt;www.peilanduse.ca.&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contac&lt;/strong&gt;t:&lt;br /&gt;Sydney Gallant&lt;br /&gt;Office of the Premier&lt;br /&gt;&lt;a href="mailto:sydngallant@gov.pe.ca"&gt;sydngallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Morgan Martin&lt;br /&gt;Department of Land and Environment&lt;br /&gt;902-218-3430&lt;br /&gt;&lt;a href="mailto:mxmartin@gov.pe.ca"&gt;mxmartin@gov.pe.ca&lt;/a&gt;&lt;br /&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Premier McLeod on the Enbridge Line 21 Pipeline</title>
-      <link>https://www.gov.nt.ca/en/newsroom/news/premier-mcleod-enbridge-line-21-pipeline</link>
-      <guid isPermaLink="false">9422 at https://www.gov.nt.ca</guid>
-      <pubDate>Wed, 26 Sep 2018 23:05:28 +0000</pubDate>
-      <description>&lt;div class="field field-name-body field-type-text-with-summary field-label-hidden"&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;p&gt;&lt;strong&gt;YELLOWKNIFE&lt;/strong&gt; - Premier Bob McLeod issued the following statement on the Enbridge Line 21 pipeline today:&lt;/p&gt;
-
-&lt;p&gt;“I was pleased to learn that operations have resumed for Enbridge’s Line 21 pipeline after almost 2 years of no activity.&lt;/p&gt;
-
-&lt;p&gt;"Resource development has, and will continue to be, the backbone of our economy and is central to ensuring a good source of middle class jobs and business opportunities. Our territory has mineral and petroleum resources and the development of those resources can have a transformative effect on our people and economy.&lt;/p&gt;
-
-&lt;p&gt;"Sustainable economic development is key to the future of Northerners. With a strong resource development base, we will be able to support diversification of our local economies into emerging and established sectors.&lt;/p&gt;
-
-&lt;p&gt;"On behalf of the Government of the Northwest Territories I’d like to offer my congratulations to Imperial Oil, Enbridge the town of Norman Wells and other partners for getting this pipeline back up and running. I know the efforts and economic impacts of the pipeline have already begun to take shape in the community and will be felt for years to come. ”&lt;/p&gt;
-
-&lt;p&gt; &lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Charlotte Digness&lt;/strong&gt;&lt;br /&gt;
-	Media and Communications Coordinator&lt;br /&gt;
-	Cabinet Communications and Protocol&lt;br /&gt;
-	Government of the Northwest Territories&lt;br /&gt;
-	Ph: 867-767-9140 ext. 11092&lt;br /&gt;
-	Email: &lt;a href="mailto:charlotte_digness@gov.nt.ca"&gt;charlotte_digness@gov.nt.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-type field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;News Type:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/news-type/media-statement"&gt;Media Statement&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-department field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;Department:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/department/premier"&gt;Premier&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;ul class="links inline"&gt;&lt;li class="fr first last"&gt;&lt;a class="language-link" href="https://www.gov.nt.ca/fr/newsroom/le-premier-ministre-mcleod-se-r%C3%A9jouit-de-la-r%C3%A9ouverture-de-l%E2%80%99ol%C3%A9oduc-21-d%E2%80%99enbridge" xml:lang="fr"&gt;Français&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <source>Northwest Territories</source>
     </item>
 
   </channel>
