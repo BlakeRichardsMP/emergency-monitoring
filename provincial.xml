@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:44:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:46:41 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -226,12 +226,101 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Wind (Cancelled)</title>
+      <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1353343690.2026-1</guid>
-      <pubDate>2026-12-08T06:19:17-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3118918159.2026-1</guid>
+      <pubDate>2026-12-09T19:37:01-00:00</pubDate>
+      <description>A wintery mix to potentially affect Nova Scotia on Friday and into Saturday. Locations: parts of central, northern and eastern Nova Scotia. Potential snowfall: 10 to 30 cm Potential wind gusts: 60... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>PEI Childhood Immunization Schedule</title>
+      <link>https://www.princeedwardisland.ca/en/publication/pei-childhood-immunization-schedule</link>
+      <guid isPermaLink="false">81854 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 09 Dec 2026 18:58:02 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;PEI Childhood Immunization Schedule&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kjmcclintick&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-09T14:58:02-04:00" title="Wednesday, December 9, 2026 - 14:58"&gt;Wed, 12/09/2026 - 14:58&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/b7ba/PEI%20ChildScheduleLogo_%20Sept%202026%20FINAL.pdf"&gt;
+              &lt;span&gt;PEI ChildScheduleLogo_ Sept 2026 FINAL.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -920,84 +1009,30 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Funding helps reduce food insecurity in PEI communities</title>
-      <link>https://www.princeedwardisland.ca/en/news/funding-helps-reduce-food-insecurity-in-pei-communities</link>
-      <guid isPermaLink="false">81837 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Mon, 07 Dec 2026 17:11:11 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Funding helps reduce food insecurity in PEI communities&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-07T13:11:11-04:00" title="Monday, December 7, 2026 - 13:11"&gt;Mon, 12/07/2026 - 13:11&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+      <title>Premier McLeod on the Enbridge Line 21 Pipeline</title>
+      <link>https://www.gov.nt.ca/en/newsroom/news/premier-mcleod-enbridge-line-21-pipeline</link>
+      <guid isPermaLink="false">9422 at https://www.gov.nt.ca</guid>
+      <pubDate>Wed, 26 Sep 2018 23:05:28 +0000</pubDate>
+      <description>&lt;div class="field field-name-body field-type-text-with-summary field-label-hidden"&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;p&gt;&lt;strong&gt;YELLOWKNIFE&lt;/strong&gt; - Premier Bob McLeod issued the following statement on the Enbridge Line 21 pipeline today:&lt;/p&gt;
 
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
+&lt;p&gt;“I was pleased to learn that operations have resumed for Enbridge’s Line 21 pipeline after almost 2 years of no activity.&lt;/p&gt;
 
+&lt;p&gt;"Resource development has, and will continue to be, the backbone of our economy and is central to ensuring a good source of middle class jobs and business opportunities. Our territory has mineral and petroleum resources and the development of those resources can have a transformative effect on our people and economy.&lt;/p&gt;
 
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Image of food " height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/f088/Food%20Insecurity.jpg.webp?itok=hfhNY9pd" width="1000" /&gt;
+&lt;p&gt;"Sustainable economic development is key to the future of Northerners. With a strong resource development base, we will be able to support diversification of our local economies into emerging and established sectors.&lt;/p&gt;
 
-  
+&lt;p&gt;"On behalf of the Government of the Northwest Territories I’d like to offer my congratulations to Imperial Oil, Enbridge the town of Norman Wells and other partners for getting this pipeline back up and running. I know the efforts and economic impacts of the pipeline have already begun to take shape in the community and will be felt for years to come. ”&lt;/p&gt;
 
+&lt;p&gt; &lt;/p&gt;
 
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The province is continuing to address food insecurity by investing $150,000 to help community organizations provide food to Islanders who need it most.&lt;/p&gt;&lt;p&gt;This year, 37 organizations will receive funding through the&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/social-development-and-seniors/community-food-fund"&gt;Community Food Fund&lt;/a&gt;, including nine organizations receiving support for the first time.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“We’re proud to continue supporting organizations that are making a meaningful difference in addressing food insecurity across Prince Edward Island. No single organization can tackle these challenges alone. Through their dedication, compassion, and community leadership, we are working together to ensure Islanders have access to the food they need.”&lt;/p&gt;&lt;p&gt;- Minister of Social Development and Seniors Barb Ramsay&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The Community Food Fund helps organizations buy food for community fridges, cupboards, and hampers, including many holiday food hamper programs.&lt;/p&gt;&lt;p&gt;“No one should have to worry about where their next meal will come from. We know that asking for help is never easy, and every person who turns to our food bank deserves to be treated with dignity, respect and compassion,” said Brenda Perry, Co-President of St. Vincent de Paul, a non-denominational food bank serving Summerside and the surrounding communities. “This funding will help support us to continue working in partnerships with other local food banks to help&amp;nbsp;fight hunger and&amp;nbsp;support those in need.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;This year, the province is investing $9.1 million in food programs that help feed thousands of children, families, and individuals every day. Supported by these important investments, Prince Edward Island has the lowest rate of food insecurity in Atlantic Canada.&lt;/p&gt;&lt;p&gt;To learn more about the fund, visit&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/social-development-and-seniors/community-food-fund"&gt;Community Food Fund&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Stacey Miller&lt;br /&gt;Department of Social Development and Seniors&lt;br /&gt;&lt;a href="mailto:samiller@gov.pe.ca"&gt;samiller@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Backgrounder:&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;2026-2027 Community Food Fund recipients:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;BGC Prince County&amp;nbsp;&lt;/li&gt;&lt;li&gt;CHANCES&lt;/li&gt;&lt;li&gt;Charlottetown Library Learning Centre Foundation&amp;nbsp;&lt;/li&gt;&lt;li&gt;Comite Acadien and Francophone de l’Est (CAFÉ)&amp;nbsp;&lt;/li&gt;&lt;li&gt;Cornwall Society of St. Vincent de Paul&lt;/li&gt;&lt;li&gt;Families East Resource Center&amp;nbsp;&lt;/li&gt;&lt;li&gt;Generation XX Summerside Inc&lt;/li&gt;&lt;li&gt;Georgetown &amp;amp; Area Development Corporation&amp;nbsp;&lt;/li&gt;&lt;li&gt;Gifts From the Heart Inc.&lt;/li&gt;&lt;li&gt;Kensington and area Food Bank&amp;nbsp;&lt;/li&gt;&lt;li&gt;Kingsboro Baptist Church&amp;nbsp;&lt;/li&gt;&lt;li&gt;Lennox Island First Nation (The Shoppe)&lt;/li&gt;&lt;li&gt;Lennox Island Health Centre&amp;nbsp;&lt;/li&gt;&lt;li&gt;Loaves and Fishes Nourishment and Outreach&lt;/li&gt;&lt;li&gt;Meals on Wheels PEI&amp;nbsp;&lt;/li&gt;&lt;li&gt;Milton Community Hall Inc.&lt;/li&gt;&lt;li&gt;Municipality of Miminegash&lt;/li&gt;&lt;li&gt;Riverside Church&amp;nbsp;&lt;/li&gt;&lt;li&gt;Rural Municipality of Hunter River&amp;nbsp;&lt;/li&gt;&lt;li&gt;Rural Municipality of North Shore&lt;/li&gt;&lt;li&gt;Santa’s Angels Inc&lt;/li&gt;&lt;li&gt;Souris Food Bank&amp;nbsp;&lt;/li&gt;&lt;li&gt;South Shore Foodshare&lt;/li&gt;&lt;li&gt;Southern Kings and Queens Food Bank Inc.&amp;nbsp;&lt;/li&gt;&lt;li&gt;St. Peter’s Community Cupboard&amp;nbsp;&lt;/li&gt;&lt;li&gt;Stella Maris and Area Food Bank &amp;nbsp;&lt;/li&gt;&lt;li&gt;Summerside Trinity United Church&amp;nbsp;&lt;/li&gt;&lt;li&gt;Summerside Community Fridge&lt;/li&gt;&lt;li&gt;Summerside St. Vincent de Paul&lt;/li&gt;&lt;li&gt;The Adventure Group&amp;nbsp;&lt;/li&gt;&lt;li&gt;The Rural Municipality of Murray Harbour&amp;nbsp;&lt;/li&gt;&lt;li&gt;The Thoughtful Giver&amp;nbsp;&lt;/li&gt;&lt;li&gt;Town of Alberton&amp;nbsp;&lt;/li&gt;&lt;li&gt;Vernon River Belfast Community Food Pantry&lt;/li&gt;&lt;li&gt;West Prince Caring Cupboard&amp;nbsp;&lt;/li&gt;&lt;li&gt;West River Community Fridge &amp;nbsp;&lt;/li&gt;&lt;li&gt;Women’s Network&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
+&lt;p&gt;&lt;strong&gt;Charlotte Digness&lt;/strong&gt;&lt;br /&gt;
+	Media and Communications Coordinator&lt;br /&gt;
+	Cabinet Communications and Protocol&lt;br /&gt;
+	Government of the Northwest Territories&lt;br /&gt;
+	Ph: 867-767-9140 ext. 11092&lt;br /&gt;
+	Email: &lt;a href="mailto:charlotte_digness@gov.nt.ca"&gt;charlotte_digness@gov.nt.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-type field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;News Type:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/news-type/media-statement"&gt;Media Statement&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-department field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;Department:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/department/premier"&gt;Premier&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;ul class="links inline"&gt;&lt;li class="fr first last"&gt;&lt;a class="language-link" href="https://www.gov.nt.ca/fr/newsroom/le-premier-ministre-mcleod-se-r%C3%A9jouit-de-la-r%C3%A9ouverture-de-l%E2%80%99ol%C3%A9oduc-21-d%E2%80%99enbridge" xml:lang="fr"&gt;Français&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <source>Northwest Territories</source>
     </item>
 
   </channel>
