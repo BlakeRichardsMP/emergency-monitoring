@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:10:19 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -228,9 +228,9 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3118918159.2026-1</guid>
-      <pubDate>2026-12-09T19:37:01-00:00</pubDate>
-      <description>A wintery mix to potentially affect Nova Scotia on Friday and into Saturday. Locations: parts of central, northern and eastern Nova Scotia. Potential snowfall: 10 to 30 cm Potential wind gusts: 60... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245307816.2026-1</guid>
+      <pubDate>2026-12-10T08:46:04-00:00</pubDate>
+      <description>A wintery mix to affect Nova Scotia on Friday and into Saturday. Locations: parts of central, northern and eastern Nova Scotia. Potential snowfall: 10 to 30 cm Potential wind gusts: 60 to 80 km/h... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
