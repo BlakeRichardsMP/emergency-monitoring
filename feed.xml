@@ -5,7 +5,16 @@
     <link>https://github.com/BlakeRichardsMP/emergency-monitoring</link>
     <description>Normalized Government of Canada emergency-related feeds</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:21:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:46:19 +0000</lastBuildDate>
+
+    <item>
+      <title>Ministers Fraser and Anandasangaree to co-host Federal-Provincial-Territorial Meeting of Ministers Responsible for Justice and Public Safety</title>
+      <link>https://www.canada.ca/en/public-safety-canada/news/2026/12/ministers-fraser-and-anandasangaree-to-co-host-federal-provincial-territorial-meeting-of-ministers-responsible-for-justice-and-public-safety.html</link>
+      <guid isPermaLink="false">https://www.canada.ca/en/public-safety-canada/news/2026/12/ministers-fraser-and-anandasangaree-to-co-host-federal-provincial-territorial-meeting-of-ministers-responsible-for-justice-and-public-safety.html</guid>
+      <pubDate>2026-12-11T11:22:38-05:00</pubDate>
+      <description>The Honourable Sean Fraser, Minister of Justice and Attorney General of Canada and Minister responsible for the Atlantic Canada Opportunities Agency, and the Honourable Gary Anandasangaree, Minister of Public Safety, are co-hosting the Federal-Provincial-Territorial (FPT) Ministers Responsible for Justice and Public Safety Meeting, along with Michael Kerzner, Solicitor General of Ontario, and Doug Downey, Attorney General of Ontario.</description>
+      <source>Public Safety Canada</source>
+    </item>
 
     <item>
       <title>Government of Canada adds Samidoun alias Masar Badil to terrorist entity list</title>
@@ -85,15 +94,6 @@
       <guid isPermaLink="false">https://www.canada.ca/en/public-safety-canada/news/2026/10/government-of-canada-announces-funding-to-enhance-online-safety-for-indigenous-youth.html</guid>
       <pubDate>2026-10-15T10:01:38-04:00</pubDate>
       <description>Protecting children and youth from online exploitation requires prevention, education and strong community partnerships.</description>
-      <source>Public Safety Canada</source>
-    </item>
-
-    <item>
-      <title>Federal government invests in Canadian Red Cross to support Canadians during emergencies</title>
-      <link>https://www.canada.ca/en/public-safety-canada/news/2026/10/federal-government-invests-in-canadian-red-cross-to-support-canadians-during-emergencies.html</link>
-      <guid isPermaLink="false">https://www.canada.ca/en/public-safety-canada/news/2026/10/federal-government-invests-in-canadian-red-cross-to-support-canadians-during-emergencies.html</guid>
-      <pubDate>2026-10-09T12:36:11-04:00</pubDate>
-      <description>Today, the Honourable Eleanor Olszewski, Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada, announced more than $15.6 million through the Humanitarian Workforce Program to strengthen the Canadian Red Cross's readiness to respond when disasters occur. In May 2026, the Government renewed the Humanitarian Workforce Program and committed $108 million to strengthen Canada’s disaster response capacity. Today’s investment is the first project announced as part of that renewal, and additional projects will follow.</description>
       <source>Public Safety Canada</source>
     </item>
 
