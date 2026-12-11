@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:26:23 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -208,12 +208,86 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Freezing Rain (Issued)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1173274418.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1173274418.2026-1</guid>
+      <pubDate>2026-12-11T01:10:14-00:00</pubDate>
+      <description>Freezing rain causing ice build-up is expected tonight. Freezing rain will end by Friday morning. Be very careful if walking or driving. | Areas: Hwy 165 between hwys 2 and 914 including Pinehouse Lake, Lac la Ronge Prov. Park including La Ronge, Candle Lake Prov. Park and Narrow Hills Prov. Park, Montreal Lake and Molanosa, Prince Albert Nat. Park | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Snowfall (Updated)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.2608796447.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2155842725.2026-1</guid>
+      <pubDate>2026-12-10T23:38:12-00:00</pubDate>
+      <description>Snowfall is expected tonight and Friday, with total amounts of 10 to 20 cm. Snow will intensify tonight and continue through the day on Friday before tapering off Friday night. | Areas: Wollaston Lake - Collins Bay, Southend - Brabant Lake - Kinoosao | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Wind (Issued)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.3833123776.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3833123776.2026-1</guid>
+      <pubDate>2026-12-10T22:31:31-00:00</pubDate>
+      <description>Strong northwest winds with gusts to 90 km/h are expected Friday afternoon. Winds will weaken Friday evening. | Areas: City of Lloydminster, Co. of Two Hills near Two Hills and Brosseau, Co. of Two Hills near Myrnam and Derwent, Co. of Minburn near Innisfree Lavoy and Ranfurly, Co. of Minburn near Minburn and Mannville, Beaver Co. near Viking and Kinsella, Flagstaff Co. near Killam and Sedgewick, Flagstaff Co. near Lougheed and Hardisty, Flagstaff Co. near Alliance and Bellshill Lake, Co. of Vermilion River near Vermilion, Co. of Vermilion River near Islay and McNabb Sanctuary, Co. of Vermilion River near Dewberry and Clandonald, Co. of Vermilion River near Tulliby Lake, Co. of Vermilion River near Kitscoty and Marwayne, Co. of Vermilion River near Paradise Valley, M.D. of Wainwright near Irma, M.D. of Wainwright near Wainwright, M.D. of Wainwright near Edgerton and Koroluk Landslide, M.D. of Wainwright near Chauvin Dillberry Lake and Roros, M.D. of Provost near Hughenden Amisk and Kessler, M.D. of Provost near Czar Metiskow and Cadogan, M.D. of Provost near Provost and Hayter | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Wind (Issued)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1991891233.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1991891233.2026-1</guid>
+      <pubDate>2026-12-10T21:15:19-00:00</pubDate>
+      <description>Damaging winds are expected. Locations: Portions of western and southwestern Saskatchewan. Maximum wind gusts: North/northwesterly 90 km/h or higher. Time span: Friday morning until Friday evening... | Areas: R.M. of Deer Forks including Burstall and Estuary, R.M. of Happyland including Leader Prelate and Mendham, R.M. of Enterprise including Richmound, R.M. of Fox Valley including Fox Valley, R.M. of Big Stick including Golden Prairie, R.M. of Clinworth including Sceptre Lemsford and Portreeve, R.M. of Miry Creek including Abbey Lancer and Shackleton, R.M. of Pittville including Hazlet, R.M. of Piapot including Piapot, R.M. of Gull Lake including Gull Lake and Tompkins, R.M. of Carmichael including Carmichael, R.M. of Lacadena including Kyle Tyner and Sanctuary, R.M. of Victory including Beechy, R.M. of Canaan including Lucky Lake, R.M. of Riverside including Cabri Pennant and Success, R.M. of Saskatchewan Landing including Stewart Valley, R.M. of Webb including Webb and Antelope lake, R.M. of Swift Current including Swift Current and Wymark, R.M. of Lac Pelletier including Blumenhof, R.M. of Excelsior including Waldeck Rush Lake and Main Centre, R.M. of Morse including Herbert Morse Ernfold and Gouldtown, R.M. of Coulee including Neidpath and McMahon, R.M. of Lawtonia including Hodgeville, R.M. of Glen Bain including Glen Bain, R.M. of Whiska Creek including Vanguard Neville and Pambrun, R.M. of Maple Creek including Maple Creek, R.M. of Maple Creek including Cypress Hills Prov. Park, R.M. of Reno including Consul Robsart and Willow Creek, R.M. of Arlington including Dollard, R.M. of White Valley including Eastend and Ravenscrag, R.M. of Frontier including Frontier and Claydon, R.M. of Bone Creek including Simmie and Scotsguard, R.M. of Grassy Creek including Shaunavon, R.M. of Wise Creek including Cadillac and Admiral, R.M. of Lone Tree including Climax and Bracken, R.M. of Val Marie including Val Marie Orkney and Monchy, R.M. of Auvergne including Ponteix and Aneroid, R.M. of Pinto Creek including Kincaid and Hazenmore, R.M. of Glen McPherson west of Mankota, R.M. of Mankota including Mankota and Ferland, R.M. of Maple Bush including Riverhurst and Douglas Prov. Park, R.M. of Enfield including Central Butte, R.M. of Eyebrow including Eyebrow and Brownlee, R.M. of Chaplin including Chaplin, R.M. of Wheatlands including Mortlach and Parkbeg, R.M. of Shamrock including Shamrock and Kelstern, R.M. of Rodgers including Coderre and Courval, R.M. of Gravelbourg including Gravelbourg and Bateman, R.M. of Sutton including Mazenod Palmer and Vantage, R.M. of Wood River including Lafleche Woodrow and Melaval, R.M. of Stonehenge including Limerick and Congress, R.M. of Waverley including Glentworth and Fir Mountain, R.M. of Old Post including Wood Mountain and Killdeer, R.M. of Harris including Harris and Tessier, R.M. of Milden including Dinsmore Milden and Wiseton, R.M. of Fertile Valley including Conquest Macrorie and Bounty, R.M. of King George northwest of Lucky Lake, R.M. of Coteau including Birsay and Danielson Prov. Park, R.M. of Wilton including Lashburn Marshall and Lone Rock, R.M. of Manitou Lake including Marsden, R.M. of Hillsdale including Neilburg and Baldwinton, R.M. of Senlac including Senlac, R.M. of Round Valley including Unity, R.M. of Cut Knife including Cut Knife, R.M. of Buffalo including Phippen, R.M. of Eye Hill including Macklin Denzil and Evesham, R.M. of Grass Lake including Salvador and Reward, R.M. of Heart's Hill including Cactus Lake, R.M. of Progress including Kerrobert and Luseland, R.M. of Tramping Lake including Scott and Revenue, R.M. of Reford including Wilkie Landis and Leipzig, R.M. of Mariposa including Tramping Lake and Broadacres, R.M. of Grandview including Handel and Kelfield, R.M. of Rosemount including Cando and Traynor, R.M. of Biggar including Biggar and Springwater, R.M. of Antelope Park including Loverna and Hoosier, R.M. of Prairiedale including Major and Smiley, R.M. of Milton including Alsask and Marengo, R.M. of Oakdale including Coleville, R.M. of Winslow including Dodsland and Plenty, R.M. of Kindersley including Kindersley Brock and Flaxcombe, R.M. of Mountain View including Herschel and Stranraer, R.M. of Marriott south of Biggar, R.M. of Pleasant Valley including McGee and Fiske, R.M. of St Andrews including Rosetown and Zealandia, R.M. of Chesterfield including Eatonia and Mantario, R.M. of Newcombe including Glidden and Madison, R.M. of Monet including Elrose Wartime and Forgan, R.M. of Snipe Lake including Eston and Plato | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
       <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
       <guid isPermaLink="false">6DA7E653-09F5-4ADE-972B-C322ED96211B-1</guid>
       <pubDate>2026-12-08T10:31:16-06:00</pubDate>
       <description>Update for the precautionary drinking water advisory for the Village of Pleasantdale. This advisory is for the entire community. This advisory is in effect until further notice and the test results... | Areas: Village of Pleasantdale | Level: advisory</description>
       <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW WARNING - SNOWFALL - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b1a7bce9c87157fba21fde1</guid>
+      <pubDate>2026-12-10T23:39:52.189Z</pubDate>
+      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall is expected tonight and Friday, with total amounts of 10 to 20 cm. 
+
+Snow will intensify tonight and continue through the day on Friday before tapering off Friday night.
+
+
+
+Travel will likely be challenging. Visibility will likely be reduced at times.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to SKstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using SKStorm.&lt;/p&gt; | Moderate - possible threat | Immediate - act now</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW WARNING - SNOWFALL - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b1a7ce09c87157fba21ffa5</guid>
+      <pubDate>2026-12-10T20:28:46.657Z</pubDate>
+      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall with total amounts of 10 to 20 cm is expected through the weekend.
+
+Light snowfall will begin this evening and with amounts of 2 to 4 cm expected overnight. 
+
+Snowfall will intensify tomorrow morning, bringing another 10 to 20 cm through Saturday morning. 
+
+Snowfall will ease through the day on Sunday.
+
+
+
+Snowfall warnings are issued when significant impacts are expected due to snowfall accumulations.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
+      <source>Manitoba</source>
     </item>
 
     <item>
@@ -228,10 +302,354 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245307816.2026-1</guid>
-      <pubDate>2026-12-10T08:46:04-00:00</pubDate>
-      <description>A wintery mix to affect Nova Scotia on Friday and into Saturday. Locations: parts of central, northern and eastern Nova Scotia. Potential snowfall: 10 to 30 cm Potential wind gusts: 60 to 80 km/h... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3928682956.2026-1</guid>
+      <pubDate>2026-12-11T01:52:45-00:00</pubDate>
+      <description>A wintery mix to affect Nova Scotia on Friday and into Saturday. Locations: parts of central, northern and eastern Nova Scotia. Total snowfall: 5 to 15 cm, possibly more over higher terrain and... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Winter Storm (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3346253415.2026-1</guid>
+      <pubDate>2026-12-11T01:44:03-00:00</pubDate>
+      <description>Hazardous winter conditions are possible due to: - Snow - Blowing snow - Wind Significant snowfall, strong winds, and blowing snow to affect parts of Nova Scotia on Friday and into Saturday... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Premier Rob Lantz announces changes to senior management team</title>
+      <link>https://www.princeedwardisland.ca/en/news/premier-rob-lantz-announces-changes-to-senior-management-team-0</link>
+      <guid isPermaLink="false">81863 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 10 Dec 2026 20:26:21 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Premier Rob Lantz announces changes to senior management team&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-10T16:26:21-04:00" title="Thursday, December 10, 2026 - 16:26"&gt;Thu, 12/10/2026 - 16:26&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Premier Rob Lantz has announced changes to the province’s senior management team and thanked two long-serving deputy ministers for their years of service to Islanders as they move on to new opportunities outside the provincial public service.&lt;/p&gt;&lt;p&gt;Brian Matheson’s long career with the provincial government includes service as Deputy Minister of Agriculture and Land and, most recently, as Deputy Minister of Transportation and Infrastructure. After years of serving Islanders, he is taking a well-earned break as he looks ahead to his next chapter at the University of Prince Edward Island (UPEI) as Chief of Staff.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“Brian has helped Islanders stay connected to our land and guided the work that keeps our roads, bridges and public buildings in good shape,” said Premier Lantz. “I thank him for his dedicated service to Islanders and wish him every success in what comes next.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;Stefanie Corbett, Deputy Minister of Economic Development, Trade and Artificial Intelligence, and Chief Executive Officer of Finance PEI, will also leave the provincial public service to pursue a new professional opportunity at ACOA as Vice President.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“Stefanie has been a champion for Island entrepreneurs and businesses, from her time leading Innovation PEI to her leadership of our economic development department,” said Premier Lantz. “I’m grateful for all Stefanie has done to support Island businesses, and I wish her well in her new role.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;The following appointments will take effect on December 11, 2026:&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Jamie MacDonald&lt;/strong&gt;, Deputy Minister of Transportation and Infrastructure&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Steven Dowling&lt;/strong&gt;, Deputy Minister of Housing and Communities&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Norman MacDonald, CPA&lt;/strong&gt;, Deputy Minister of Economic Development, Trade and Artificial Intelligence, and Chief Executive Officer of Finance PEI&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Alex Godfrey&lt;/strong&gt; will assume the role of Deputy Minister of Justice and Public Safety and Deputy Attorney General on January 11, 2027.&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"This is a strong, experienced team with expertise in health care, law, finance and public administration. Each of them brings a deep understanding of public service and a clear focus on getting results for Islanders. I look forward to working with them as we continue building a strong future for Prince Edward Island."&lt;/p&gt;&lt;p&gt;- Premier Rob Lantz&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;strong&gt;Media contacts&lt;/strong&gt;:&lt;br /&gt;Sydney Gallant&lt;br /&gt;Office of the Premier&lt;br /&gt;&lt;a href="mailto:carleighmacleod@gov.pe.ca"&gt;sydngallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Backgrounder:&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jamie MacDonald, MBA, CHE&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Jamie MacDonald brings extensive leadership experience in government, most recently as Deputy Minister of Housing and Communities and, before that, as Deputy Minister of Social Development and Housing. She has also served as Chief Administrative Officer with Health PEI and Senior Director of Health Innovation with the Department of Health and Wellness, and has worked in executive positions in the public and private sectors in Canada and internationally. She holds an MBA from Tiffin University and a Bachelor of Science from Mount Saint Vincent University. Jamie lives in Charlottetown with her family.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Steven Dowling&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Steven Dowling has served as Acting Deputy Minister of Justice and Public Safety and Acting Deputy Attorney General since June 2026. He is a bilingual lawyer and CFA charterholder with more than 18 years of experience in law, finance and governance. He previously led the province's financial sector regulation as Director of Financial and Consumer Services. Steven grew up in PEI and holds a BA and an MBA from UPEI and a Juris Doctor from the University of Toronto.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Alex Godfrey&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Alex Godfrey has been Chief Federal Prosecutor for the Northwest Territories with the Public Prosecution Service of Canada since 2019. He joined the service in Yellowknife in 2010 and has also served as Acting General Counsel and as President of the Law Society of the Northwest Territories. A graduate of the University of New Brunswick Faculty of Law, he was called to the PEI Bar in 2004 and practised law in Charlottetown until 2010.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Norman MacDonald, CPA&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Norman MacDonald has been Chief Financial Officer of the Workers Compensation Board of PEI since 2019. Before that, he was Senior Director of Operations at the Queen Elizabeth Hospital, Chief Operating Officer of IT Shared Services, and Director of Lending Services with Innovation PEI and Finance PEI. He holds a Bachelor of Arts in Economics from UPEI and is a Chartered Professional Accountant with a Corporate Finance designation.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>General Rate Application (GRA) Frequently Asked Questions</title>
+      <link>https://www.princeedwardisland.ca/en/information/energy/general-rate-application-gra-frequently-asked-questions</link>
+      <guid isPermaLink="false">81861 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 10 Dec 2026 17:40:33 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;General Rate Application (GRA) Frequently Asked Questions&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tlpeters&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-10T13:40:33-04:00" title="Thursday, December 10, 2026 - 13:40"&gt;Thu, 12/10/2026 - 13:40&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeinformationbody"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;h2&gt;&lt;a class="ck-anchor" id="TOP"&gt;&lt;/a&gt;On this page:&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#whatis"&gt;What is a General Rate Application?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#who"&gt;Who is the regulator?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#What"&gt;What is considered in a GRA?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#Why"&gt;Why is a GRA necessary?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#Whathappens"&gt;What happens during the process?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#different"&gt;Is this process different?&amp;nbsp;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#proposedrate"&gt;How much is the proposed rate increase?&amp;nbsp;&lt;/a&gt;&lt;a class="ck-anchor" id="whatis"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#When"&gt;When will this come into effect?&lt;/a&gt;&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#public"&gt;Can the public participate?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#Howlong"&gt;How long does a GRA take?&lt;/a&gt;&lt;a class="ck-anchor" id="who"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.princeedwardisland.ca/en#reject"&gt;Why can't government simply reject a rate increase?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;What is a General Rate Application?&lt;/h3&gt;&lt;p&gt;A General Rate Application (GRA) is the formal process a regulated utility uses to ask its regulator for approval to change electricity rates and recover its costs.&lt;a class="ck-anchor" id="What"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Who is the regulator?&amp;nbsp;&lt;/h3&gt;&lt;p&gt;In Prince Edward Island, the regulator is the Island Regulatory and Appeals Commission.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;What is considered in a GRA?&lt;/h3&gt;&lt;p&gt;A General Rate Application reviews the utility's costs and determines whether electricity rates should change by looking at:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Proposed changes to customer rates and bills.&lt;/li&gt;&lt;li&gt;The cost of purchasing and producing electricity.&lt;/li&gt;&lt;li&gt;Expected electricity demand and sales.&lt;/li&gt;&lt;li&gt;The cost of operating and maintaining the electricity system.&lt;a class="ck-anchor" id="Why"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Planned investments in infrastructure.&lt;/li&gt;&lt;li&gt;The utility's financial requirements, including the return it is allowed to earn.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Why is a GRA necessary?&lt;/h3&gt;&lt;p&gt;A GRA helps ensure that:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Customers pay rates that are fair and reasonable.&lt;a class="ck-anchor" id="Whathappens"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The utility can safely operate and maintain the electricity system.&lt;/li&gt;&lt;li&gt;Necessary infrastructure investments can be made.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;What happens during the process?&lt;/h3&gt;&lt;p&gt;The regulator reviews the application and allows others to participate:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Utility files the application with the regulator.&lt;/li&gt;&lt;li&gt;Intervenors (government, consumer groups, large customers, etc.) can ask questions.&lt;/li&gt;&lt;li&gt;Regulator reviews the evidence.&lt;/li&gt;&lt;li&gt;Public hearings are held (in many cases).&lt;a class="ck-anchor" id="different"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Evidence and expert testimony are examined.&lt;/li&gt;&lt;li&gt;The regulator decides whether rates should increase, decrease, or remain unchanged.&lt;a class="ck-anchor" id="proposedrate"&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Is this process different?&amp;nbsp;&lt;/h3&gt;&lt;p&gt;No. This process will follow the same steps, with the PEI Energy Corporation participating as an intervenor during public hearings.&amp;nbsp;&lt;a class="ck-anchor" id="When"&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;How much is the proposed rate increase?&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;The proposed increase is 9.5% a year, for three years.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;When will this come into effect?&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;a class="ck-anchor" id="public"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;First, the regulator must review the evidence, hold public hearings and engage with intervenors. The regulator will decide whether rates should increase, decrease or remain the same. &lt;strong&gt;The proposed increase is not yet approved by the regulator.&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Can the public participate?&lt;/h3&gt;&lt;p&gt;Yes.&lt;/p&gt;&lt;p&gt;Members of the public, businesses, municipalities, and other interested groups may have opportunities to:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Review public information related to the application.&lt;/li&gt;&lt;li&gt;Submit comments and questions.&lt;a class="ck-anchor" id="Howlong"&gt;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Participate in hearings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The specific participation process depends on the regulator's rules. To submit your comments or feedback, you can email&amp;nbsp;&lt;a href="mailto:electricityinquiries@irac.pe.ca"&gt;electricityinquiries@irac.pe.ca&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;How long does a GRA take?&lt;a class="ck-anchor" id="reject"&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;The timeline varies depending on the size and complexity of the application.&lt;/p&gt;&lt;p&gt;A full review can take several months, as regulators must carefully examine evidence and allow time for public participation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Why can't government simply reject a rate increase?&lt;/h3&gt;&lt;p&gt;In a regulated electricity system, the regulator operates independently and is responsible for making decisions based on evidence presented during the rate review process.&lt;/p&gt;&lt;p&gt;This separation helps ensure decisions are transparent, evidence-based, and made through a consistent regulatory process.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Government of PEI is currently working with financial and regulatory experts to&amp;nbsp;review options that can be used to help protect Islanders from rate shock.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en#TOP"&gt;TOP&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeinformationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Canada and Prince Edward Island reach milestone on a number of projects that strengthen transportation infrastructure and support economic growth</title>
+      <link>https://www.princeedwardisland.ca/en/news/canada-and-prince-edward-island-reach-milestone-on-a-number-of-projects-that-strengthen</link>
+      <guid isPermaLink="false">81857 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 10 Dec 2026 15:32:43 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Canada and Prince Edward Island reach milestone on a number of projects that strengthen transportation infrastructure and support economic growth&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-10T11:32:43-04:00" title="Thursday, December 10, 2026 - 11:32"&gt;Thu, 12/10/2026 - 11:32&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The Government of Canada and the Province of Prince Edward Island are investing in transportation infrastructure that improves safety, strengthens key trade and travel corridors, and supports economic growth across the Island.&lt;/p&gt;&lt;p&gt;Through a joint federal and provincial investment of $26 million, major infrastructure projects have been completed or are underway, including the replacement of the Albany Y overpass, repairs to the piers of the Hillsborough Bridge, and the replacement of the Alaska and Coleman Corner bridges. New dedicated turning lanes in Stratford and Hazelbrook will help accommodate growing traffic volumes, reduce bottlenecks, and improve the safe and efficient movement of people and goods.&lt;/p&gt;&lt;p&gt;“Modern and resilient infrastructure helps build stronger communities,” said the Honourable Heath MacDonald, Minister of Agriculture and Agri-Food. “By working closely with the Province of Prince Edward Island, we are delivering projects that will improve everyday travel, increase reliability across the transportation network, and support opportunities for Islanders and local businesses. These investments will provide lasting benefits for communities across the province.”&lt;/p&gt;&lt;p&gt;These improvements support businesses moving products to market, connect Islanders to employment and services, and help visitors travel more reliably throughout the province. Beyond improving safety and traffic flow, these investments strengthen transportation links that support Prince Edward Island’s export-driven economy.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“These projects reflect our commitment to maintaining and improving the infrastructure Islanders rely on every day. Keeping our transportation system dependable and resilient supports the long-term needs of communities across the Island.”&lt;/p&gt;&lt;p&gt;- Minister of Transportation and Infrastructure Bloyce Thompson&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Rural roads and bridges are critical connections for the agriculture and fisheries sectors, helping Island products reach processing facilities, distribution centres, ports, and markets across Canada and around the world. By modernizing aging infrastructure and reducing the risk of disruptions, these projects help improve efficiency, support economic competitiveness, and keep communities connected.&lt;/p&gt;&lt;p&gt;The total investment in these shared projects is nearly $26.6 million, with a combined $13.32 million in funding provided by the Government of Canada and the Province of Prince Edward Island. The federal funding is provided through the Community stream of the Build Communities Strong Fund, the New Build Canada Fund, and the Investing in Canada Infrastructure Program.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&amp;nbsp;&lt;br /&gt;Hillary Proctor&amp;nbsp;&lt;br /&gt;Department of Transportation and Infrastructure&lt;br /&gt;&lt;a href="mailto:hproctor@gov.pe.ca"&gt;hproctor@gov.pe.ca&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Provincial Diabetes Program Referral Form</title>
+      <link>https://www.princeedwardisland.ca/en/form/provincial-diabetes-program-referral-form</link>
+      <guid isPermaLink="false">81856 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 10 Dec 2026 14:45:05 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Provincial Diabetes Program Referral Form&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;gemacdonald&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-10T10:45:05-04:00" title="Thursday, December 10, 2026 - 10:45"&gt;Thu, 12/10/2026 - 10:45&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeformfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/a7c0/Provincial_Diabetes_Program_Referral_Form.pdf"&gt;
+              &lt;span&gt;Provincial_Diabetes_Program_Referral_Form.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeformcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>How home-based care programs are helping seniors stay at home</title>
+      <link>https://www.princeedwardisland.ca/en/news/how-home-based-care-programs-are-helping-seniors-stay-at-home</link>
+      <guid isPermaLink="false">81855 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 10 Dec 2026 13:43:30 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;How home-based care programs are helping seniors stay at home&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-10T09:43:30-04:00" title="Thursday, December 10, 2026 - 09:43"&gt;Thu, 12/10/2026 - 09:43&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="two people eating at a table" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/dbb0/Home%20Based%20Programs%202.jpg.webp?itok=Sc0y1RDI" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;For 58 years, Mabel and Alan Crue have called the same house home. Once owned by Alan's grandparents, the house in Summerside, PEI is where they raised their two children, welcomed six grandchildren, and built a lifetime of memories together.&amp;nbsp;&lt;/p&gt;&lt;p&gt;After 64 years of marriage, there's nowhere else they'd rather be. &amp;nbsp;“I loved it when we moved here, and I still do,” Mabel says.&amp;nbsp;&lt;/p&gt;&lt;p&gt;But life at home looks a little different these days.&lt;/p&gt;&lt;p&gt;On New Year's Day in 2023, Alan suffered a stroke. Mabel remembers hearing a crash while they were working on a puzzle together. She found him lying on the floor and knew immediately that something wasn't right.&lt;/p&gt;&lt;p&gt;After receiving emergency treatment and completing rehabilitation, Alan was able to return home. Mabel was determined to make sure he had the care he needed. Having cared for her mother-in-law years earlier, she knew the value of home care assistance and reached out to the provincial &lt;a href="https://www.princeedwardisland.ca/en/information/health-pei/home-care-program"&gt;Home Care Program&lt;/a&gt; before Alan was discharged.&amp;nbsp;&lt;/p&gt;&lt;p&gt;She recalls explaining their needs at home as she prepared for his return.&amp;nbsp; &amp;nbsp;&lt;/p&gt;&lt;p&gt;“When he comes home, I'll need two things: somebody to help him with baths and somebody to keep him exercising because those are two things I can't control.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;After completing an assessment, support was arranged, and Mabel says the Home Care staff have been there for them ever since.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“They're a wonderful support. They're just lovely people,” she says.&lt;/p&gt;&lt;p&gt;Once a week, Alan also attends an &lt;a href="https://www.princeedwardisland.ca/en/information/health-pei/adult-day-programs"&gt;Adult Day Program&lt;/a&gt; where he enjoys games, activities and spending time with friends, both old and new. &amp;nbsp;“It's very interesting. There's all kinds of things to do,” Alan says.&lt;/p&gt;&lt;p&gt;Mabel says the program gives them both something to look forward to. “It's a break for him and it's a break for me.”&lt;/p&gt;&lt;p&gt;The couple also receive support through the &lt;a href="https://www.princeedwardisland.ca/en/information/health-and-wellness/at-home-caregiver-benefit"&gt;At Home Caregiver Benefit&lt;/a&gt;, which provides financial assistance to eligible people helping loved ones with high care needs remain at home.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Mabel says this financial aid is another important part of making life at home manageable for them.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“Maintaining a house comes with its own expenses, from yard work and snow removal to the extra help needed with household chores.”&lt;/p&gt;&lt;p&gt;Mabel has learned to adjust and ask for help when needed. “We’ve always made things work,” she says. &amp;nbsp;And they still do, with a little help from the people who care about them. Their daughter visits regularly from New Brunswick, and both of their children are ready to come whenever needed.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Friends check in, offer rides and lend a hand. One friend even arrives with homemade muffins, something Alan particularly enjoys. “I just love muffins,” he says, adding that he isn't too particular about what kind.&amp;nbsp;&lt;/p&gt;&lt;p&gt;It's these little things, along with the care and services they receive, that make a difference in their everyday lives.&lt;/p&gt;&lt;p&gt;After a lifetime of caring for others, including Alan's mother, Mabel knows how much it means to have that same support around them. &amp;nbsp;She never takes it for granted.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“I say to myself every day how blessed we are. We have such wonderful people around us, from our family and friends to the home care workers who come through our door. I don't know what we'd do without them.”&lt;/p&gt;&lt;p&gt;For Mabel and Alan, staying at home is about having the support they need to continue sharing their lives in a place that means so much to them. After 58 years, their house remains much more than a place to live.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“Even our grandchildren call it home,” Mabel says. “There are so many memories here. We love it.”&amp;nbsp; With the right support and a little help from the people around them, Mabel and Alan hope to keep making memories at home for as long as possible.&amp;nbsp;&lt;/p&gt;&lt;p&gt;While the last few years have brought new challenges, they have also reinforced what they’ve always known: there is no place like home.&lt;/p&gt;&lt;p&gt;For more information on these provincial government programs, visit &lt;a href="https://www.princeedwardisland.ca/en/information/health-and-wellness/at-home-caregiver-benefit"&gt;At Home Caregiver Benefit&lt;/a&gt;, &lt;a href="https://www.princeedwardisland.ca/en/information/health-pei/home-care-program"&gt;Home Care Program&lt;/a&gt; and &lt;a href="https://www.princeedwardisland.ca/en/information/health-pei/adult-day-programs"&gt;Adult Day Programs&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -565,401 +983,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
           
     &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/be14/Stop%20it%20Conversation%20FINAL.pdf"&gt;
               &lt;span&gt;Stop it Conversation FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Please Change Handout</title>
-      <link>https://www.princeedwardisland.ca/en/publication/please-change-handout</link>
-      <guid isPermaLink="false">81843 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 08 Dec 2026 13:23:47 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Please Change Handout&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:23:47-04:00" title="Tuesday, December 8, 2026 - 09:23"&gt;Tue, 12/08/2026 - 09:23&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/9097/Please%20Change%20FINAL.pdf"&gt;
-              &lt;span&gt;Please Change FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>I am Curious Conversation Handout</title>
-      <link>https://www.princeedwardisland.ca/en/publication/i-am-curious-conversation-handout</link>
-      <guid isPermaLink="false">81842 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 08 Dec 2026 13:22:39 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;I am Curious Conversation Handout&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:22:39-04:00" title="Tuesday, December 8, 2026 - 09:22"&gt;Tue, 12/08/2026 - 09:22&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/318c/I%20am%20Curious%20Conversation%20FINAL.pdf"&gt;
-              &lt;span&gt;I am Curious Conversation FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Exit Strategies Conversation Handout</title>
-      <link>https://www.princeedwardisland.ca/en/publication/exit-strategies-conversation-handout</link>
-      <guid isPermaLink="false">81841 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 08 Dec 2026 13:21:13 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Exit Strategies Conversation Handout&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:21:13-04:00" title="Tuesday, December 8, 2026 - 09:21"&gt;Tue, 12/08/2026 - 09:21&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/4964/Exit%20Strategies%20Conversation%20FINAL.pdf"&gt;
-              &lt;span&gt;Exit Strategies Conversation FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Examples of Behaviours and Recommended Resolutions Conversation Handout</title>
-      <link>https://www.princeedwardisland.ca/en/publication/examples-of-behaviours-and-recommended-resolutions-conversation-handout</link>
-      <guid isPermaLink="false">81840 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 08 Dec 2026 13:16:34 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Examples of Behaviours and Recommended Resolutions Conversation Handout&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:16:34-04:00" title="Tuesday, December 8, 2026 - 09:16"&gt;Tue, 12/08/2026 - 09:16&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/ce83/Examples%20of%20Behaviours%20and%20Recommended%20Resolutions%20Conversation%20FINAL.pdf"&gt;
-              &lt;span&gt;Examples of Behaviours and Recommended Resolutions Conversation FINAL.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Best Practices Conversation Handout</title>
-      <link>https://www.princeedwardisland.ca/en/publication/best-practices-conversation-handout</link>
-      <guid isPermaLink="false">81838 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 08 Dec 2026 13:11:49 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Best Practices Conversation Handout&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;caroledzeame&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-08T09:11:49-04:00" title="Tuesday, December 8, 2026 - 09:11"&gt;Tue, 12/08/2026 - 09:11&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/d4a3/Best%20Practices%20Conversation%20FINAL.pdf"&gt;
-              &lt;span&gt;Best Practices Conversation FINAL.pdf&lt;/span&gt;
     
               &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
   
