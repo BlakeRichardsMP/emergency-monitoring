@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:27:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:59:59 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -208,6 +208,42 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Freezing Rain (Cancelled)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1261453150.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1129899123.2026-1</guid>
+      <pubDate>2026-12-15T21:36:11-00:00</pubDate>
+      <description>Freezing rain | Areas: R.M. of Spiritwood including Spiritwood and Leoville, R.M. of Canwood including Debden and Big River Res., R.M. of Meeting Lake, R.M. of Leask including Leask Mistawasis Res. and Parkside, R.M. of Shellbrook including Sturgeon Lake Res., R.M. of Duck Lake including Duck Lake and Beardy's Res., District of Lakeland including Emma Lake and Anglin Lake, R.M. of Paddockwood including Candle Lake and Paddockwood, R.M. of Buckland including Wahpeton Res. and Spruce Home, R.M. of Garden River including Meath Park and Albertville, City of Prince Albert, R.M. of Prince Albert including Davis, R.M. of Birch Hills including Muskoday Res., R.M. of St Louis including One Arrow Res. and Domremy, R.M. of Frenchman Butte including St. Walburg, R.M. of Mervin including Turtleford Mervin and Spruce Lake, R.M. of Turtle River including Edam and Vawn, R.M. of Britannia including Hillmond, R.M. of Wilton including Lashburn Marshall and Lone Rock, R.M. of Eldon including Maidstone and Waseca, R.M. of Paynton including Paynton, R.M. of Manitou Lake including Marsden, R.M. of Hillsdale including Neilburg and Baldwinton, R.M. of Senlac including Senlac, R.M. of Round Valley including Unity, R.M. of Cut Knife including Cut Knife, R.M. of Battle River including Sweet Grass Res. and Delmas, R.M. of Buffalo including Phippen, R.M. of Parkdale including Glaslyn and Fairholme, R.M. of Medstead including Medstead Belbutte and Birch Lake, R.M. of Meota including Meota and The Battlefords Prov. Park, R.M. of Round Hill including Rabbit Lake and Whitkow, The Battlefords, R.M. of North Battleford northwest of The Battlefords, R.M. of Douglas including Speers Richard and Alticane, R.M. of Mayfield including Maymont Denholm and Fielding, R.M. of Glenside north of Biggar | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Updated)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1261453150.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1129899123.2026-2</guid>
+      <pubDate>2026-12-15T21:36:11-00:00</pubDate>
+      <description>Freezing rain continues. Periods of freezing rain mixed at times with snow has developed early Tuesday morning and will persist into the early evening. Freezing rain will gradually transition to... | Areas: R.M. of Torch River including Choiceland and White Fox, R.M. of Nipawin including Nipawin Aylsham and Pontrilas, R.M. of Moose Range including Carrot River and Tobin Lake, R.M. of Kinistino including Kinistino and James Smith Res., R.M. of Invergordon including Yellow Creek and Tarnopol, R.M. of Flett's Springs including Beatty Ethelton and Pathlow, R.M. of Three Lakes including Middle Lake and St Benedict, R.M. of Lake Lenore including St. Brieux, R.M. of Willow Creek including Gronlid and Fairy Glen, R.M. of Connaught including Ridgedale and New Osgoode, R.M. of Star City including Melfort and Star City, R.M. of Tisdale including Tisdale Eldersley and Sylvania, R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Arborfield including Arborfield and Zenon Park, R.M. of Bjorkdale including Greenwater Lake Prov. Park | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Cancelled)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.2190661078.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0967094368.2026-1</guid>
+      <pubDate>2026-12-15T20:52:57-00:00</pubDate>
+      <description>Freezing rain is no longer expected. | Areas: Hwy 165 between hwys 2 and 914 including Pinehouse Lake, Lac la Ronge Prov. Park including La Ronge, Candle Lake Prov. Park and Narrow Hills Prov. Park, Montreal Lake and Molanosa, Prince Albert Nat. Park | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Cancelled)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.2171109152.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1721749637.2026-1</guid>
+      <pubDate>2026-12-15T18:04:27-00:00</pubDate>
+      <description>Freezing rain | Areas: City of Lloydminster, Co. of Two Hills near Two Hills and Brosseau, Co. of Two Hills near Myrnam and Derwent, Co. of Minburn near Innisfree Lavoy and Ranfurly, Co. of Minburn near Minburn and Mannville, Beaver Co. near Viking and Kinsella, Flagstaff Co. near Killam and Sedgewick, Flagstaff Co. near Lougheed and Hardisty, Flagstaff Co. near Alliance and Bellshill Lake, Co. of Vermilion River near Vermilion, Co. of Vermilion River near Islay and McNabb Sanctuary, Co. of Vermilion River near Dewberry and Clandonald, Co. of Vermilion River near Tulliby Lake, Co. of Vermilion River near Kitscoty and Marwayne, Co. of Vermilion River near Paradise Valley, M.D. of Wainwright near Irma, M.D. of Wainwright near Wainwright, M.D. of Wainwright near Edgerton and Koroluk Landslide, M.D. of Wainwright near Chauvin Dillberry Lake and Roros, M.D. of Provost near Hughenden Amisk and Kessler, M.D. of Provost near Czar Metiskow and Cadogan, M.D. of Provost near Provost and Hayter | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
       <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
       <guid isPermaLink="false">6DA7E653-09F5-4ADE-972B-C322ED96211B-1</guid>
@@ -226,21 +262,396 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Weather (Updated)</title>
+      <title>Weather (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1159810122.2026-1</guid>
-      <pubDate>2026-12-15T01:31:23-00:00</pubDate>
-      <description>Wet and windy conditions across Nova Scotia Tuesday. Total rainfall: generally 30 to 45 mm. Possibly higher in southwest Nova Scotia. Maximum wind gusts: Potentially exceeding 90 km/h in Southwest... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1749801172.2026-1</guid>
+      <pubDate>2026-12-15T21:08:50-00:00</pubDate>
+      <description>Weather | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Wind (Updated)</title>
+      <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2661386562.2026-1</guid>
-      <pubDate>2026-12-15T01:22:45-00:00</pubDate>
-      <description>Damaging winds are expected. Locations: Southwest Nova Scotia and mainland Atlantic Coast. Maximum wind gusts: Southerly to 90 km/h. Time span: Tuesday morning until Tuesday night. Remarks: The... | Areas: Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Guysborough County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0735922593.2026-1</guid>
+      <pubDate>2026-12-15T21:03:28-00:00</pubDate>
+      <description>Damaging winds are no longer expected. | Areas: Halifax County - east of Porters Lake, Guysborough County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Weather (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3766721026.2026-1</guid>
+      <pubDate>2026-12-15T19:49:05-00:00</pubDate>
+      <description>Potential wind event for Nova Scotia. Timeframe Wednesday night into Thursday. Strong and gusty southwest to westerly winds for western Nova Scotia Remarks: A second low pressure system tracking... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Hants County, Halifax Metro and Halifax County West | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Hunting Vendors List</title>
+      <link>https://www.princeedwardisland.ca/en/publication/hunting-vendors-list-0</link>
+      <guid isPermaLink="false">81890 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 19:10:46 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hunting Vendors List&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-15T15:10:46-04:00" title="Tuesday, December 15, 2026 - 15:10"&gt;Tue, 12/15/2026 - 15:10&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/002a/Hunting%20Vendors%20List.pdf"&gt;
+              &lt;span&gt;Hunting Vendors List.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Funding available to help property owners reduce wildfire risk</title>
+      <link>https://www.princeedwardisland.ca/en/news/funding-available-to-help-property-owners-reduce-wildfire-risk</link>
+      <guid isPermaLink="false">81889 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 18:53:53 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Funding available to help property owners reduce wildfire risk&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-15T14:53:53-04:00" title="Tuesday, December 15, 2026 - 14:53"&gt;Tue, 12/15/2026 - 14:53&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="Image of firewood " height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/21ec/Wildfires%20Image.jpg.webp?itok=Ylwn6uGM" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Island property owners can now apply for funding to reduce wildfire risk and better protect their homes, cottages, and other eligible buildings.&lt;/p&gt;&lt;p&gt;Through the provincial government’s &lt;a href="https://www.princeedwardisland.ca/en/service/community-wildfire-prevention-and-mitigation-program-community-wildfire-resilience"&gt;Community Wildfire Prevention and Mitigation Program&lt;/a&gt;, &amp;nbsp;property owners can receive funding for&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/land-and-environment/firesmart"&gt;FireSmart&lt;/a&gt; activities in the home ignition zone, the area immediately surrounding a building where wildfire risk can be reduced. The program may cover up to 100 per cent of approved eligible project costs, subject to available funding and program limits.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Preparation is one of the most effective ways to reduce wildfire risk, and it starts at home. By supporting property owners in taking practical steps, such as completing a &lt;a href="https://www.princeedwardisland.ca/en/information/land-and-environment/firesmart"&gt;FireSmart&lt;/a&gt; assessment and reducing risk around their buildings, we are helping protect Island families, neighbours and communities."&lt;/p&gt;&lt;p&gt;- Minister of Land and Environment Darlene Compton&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Funding is available for activities such as removing dead vegetation, trimming and thinning trees and shrubs, creating defensible space around buildings, installing ember-resistant vent screens, and replacing flammable landscaping materials.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Eligible expenses include contractor and arborist fees, equipment rentals, disposal and hauling, &lt;a href="https://www.princeedwardisland.ca/en/information/land-and-environment/firesmart"&gt;FireSmart&lt;/a&gt; assessment costs and materials.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Applicants must complete a &lt;a href="https://www.princeedwardisland.ca/en/information/land-and-environment/firesmart"&gt;FireSmart&lt;/a&gt; home assessment as part of the application.&lt;/p&gt;&lt;p&gt;For program details and application information, visit: &lt;a href="https://www.princeedwardisland.ca/en/service/property-owner-wildfire-resiliency-fund"&gt;Property Owner Wildfire Resiliency Fund | Government of Prince Edward Island.&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Morgan Martin&lt;br /&gt;Department of Land and Environment&lt;br /&gt;902-218-3430&lt;br /&gt;&lt;a href="mailto:mxmartin@gov.pe.ca"&gt;mxmartin@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Improving services and accountability for children in care and foster families</title>
+      <link>https://www.princeedwardisland.ca/en/news/improving-services-and-accountability-for-children-in-care-and-foster-families</link>
+      <guid isPermaLink="false">81888 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 15:46:56 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Improving services and accountability for children in care and foster families&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-15T11:46:56-04:00" title="Tuesday, December 15, 2026 - 11:46"&gt;Tue, 12/15/2026 - 11:46&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The provincial government will act on recommendations from the Auditor General’s performance audit to strengthen supports and oversight for children in care and foster families.&lt;/p&gt;&lt;p&gt;The audit identified areas requiring improvement and made 14 recommendations. The Department of Social Development and Seniors is committed to addressing these findings, strengthening service delivery for children, youth, families, and foster parents, and reporting publicly on its progress.&lt;/p&gt;&lt;p&gt;Children in care are among Prince Edward Island’s most vulnerable residents. They need safe, high-quality services delivered with dignity, respect, and accountability. Strong oversight and clear documentation are essential to fulfilling that responsibility and maintaining public confidence in the child protection system.&lt;/p&gt;&lt;p&gt;During the audit period, the department was implementing the new Child, Youth and Family Services Act, which introduced major improvements to child and family services in PEI. The department also continues to enhance policies, training, and case management practices to support compliance with legislative requirements and better outcomes for children and families.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Next steps will be guided by the Auditor General’s recommendations and carried out in consultation with Indigenous partners and the Office of the Child and Youth Advocate.&lt;/p&gt;&lt;p&gt;For more information, visit &lt;a href="https://www.princeedwardisland.ca/en/information/social-development-and-seniors/child-and-family-services-audit-response"&gt;Child and Family Services: Audit Response&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Stacey Miller&lt;br /&gt;Department of Social Development and Seniors&lt;br /&gt;&lt;a href="mailto:samiller@gov.pe.ca"&gt;samiller@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>McIsaac</title>
+      <link>https://www.princeedwardisland.ca/en/employee/mcisaac-john</link>
+      <guid isPermaLink="false">81887 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 15:32:22 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;McIsaac&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;stevengallant&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-15T11:32:22-04:00" title="Tuesday, December 15, 2026 - 11:32"&gt;Tue, 12/15/2026 - 11:32&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Soil and Water Engineer in Training&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Agriculture&lt;/strong&gt;
+            &lt;div&gt;Sustainable Agriculture&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Wildfire Resiliency Funding Guidelines</title>
+      <link>https://www.princeedwardisland.ca/en/publication/wildfire-resiliency-funding-guidelines</link>
+      <guid isPermaLink="false">81886 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 12:17:18 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Wildfire Resiliency Funding Guidelines&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;gwydionmorris&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-15T08:17:18-04:00" title="Tuesday, December 15, 2026 - 08:17"&gt;Tue, 12/15/2026 - 08:17&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/5376/wildfire_resiliency_funding_guidelines.pdf"&gt;
+              &lt;span&gt;wildfire_resiliency_funding_guidelines.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -514,369 +925,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
           &lt;div class="layout__region layout__region--second"&gt;
         
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Statement from Minister of Acadian and Francophone Affairs on Acadian Remembrance Day</title>
-      <link>https://www.princeedwardisland.ca/en/news/statement-from-minister-of-acadian-and-francophone-affairs-on-acadian-remembrance-day</link>
-      <guid isPermaLink="false">81877 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 19:49:23 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Statement from Minister of Acadian and Francophone Affairs on Acadian Remembrance Day&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T15:49:23-04:00" title="Friday, December 11, 2026 - 15:49"&gt;Fri, 12/11/2026 - 15:49&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Honourable Zack Bell, Minister responsible for Acadian and Francophone Affairs issued the following statement on Acadian Remembrance Day:&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Every year on December 13, as we observe Acadian Remembrance Day, we pause in reflection to remember and honour the thousands of Acadians lost in the tragic events of the Great Deportation.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Acadian families were uprooted, communities were torn apart, and countless lives were lost. Yet despite this profound tragedy, the Acadian community of Prince Edward Island persists today. While they continue to remember the hardship and loss of the past, the Acadian spirit was never broken.&lt;/p&gt;&lt;p&gt;The Acadian people demonstrate incredible resilience and show us every day how they carry on through their living heritage and vibrant culture. This resilience and determination ensure that PEI’s Acadian community remains distinct, unique, and ever present in the Island’s social identity.&lt;/p&gt;&lt;p&gt;This weekend, Acadian families and community organizations will come together to honour the past and show up for one another in the way that the Island’s Acadian and francophone community does to recognize the enduring contributions of Acadians across our province.&lt;/p&gt;&lt;p&gt;I encourage all Island residents to attend the Société acadienne et francophone de l'Île (SAF'Île)’s event at Skmaqn–Port-la-Joye–Fort-Amherst to learn more about this pivotal chapter of PEI’s Acadian heritage.”&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;strong&gt;Media Contact:&lt;/strong&gt;&lt;br /&gt;Vicki Tse&lt;br /&gt;Bilingual Senior Communications Officer&lt;br /&gt;&lt;a href="mailto:vickitse@gov.pe.ca"&gt;vickitse@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Province invests in Island artists through Arts Grants program</title>
-      <link>https://www.princeedwardisland.ca/en/news/province-invests-in-island-artists-through-arts-grants-program</link>
-      <guid isPermaLink="false">81872 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 15:15:03 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Province invests in Island artists through Arts Grants program&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T11:15:03-04:00" title="Friday, December 11, 2026 - 11:15"&gt;Fri, 12/11/2026 - 11:15&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="two people holding a shirt" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/4492/Arts%20Grants.jpg.webp?itok=I7EHDErc" width="1000" /&gt;
-
-  
-
-
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The Government of Prince Edward Island is investing $100,000 through the PEI Arts Grants program to support 23 artists in creating, presenting, and developing professional artistic work.&lt;/p&gt;&lt;p&gt;PEI artists strengthen our communities, share our stories, and contribute to the province's cultural and economic vitality. Through investments in local artists, the province is helping foster a vibrant and growing arts sector.&lt;/p&gt;&lt;p&gt;Applications to PEI Arts Grants are accepted twice a year through three grant streams that help artists advance their practice and build careers in the arts and creative sector.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"Artists play an important role in shaping Prince Edward Island's identity and enriching life in communities across the province. Their creativity helps tell our stories, bring people together, and contribute to a vibrant cultural sector. We're proud to support their work and help create opportunities for artists to grow and succeed."&lt;/p&gt;&lt;p&gt;-Zack Bell, Minister of Economic Development, Trade and Artificial Intelligence&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;One of this year's grant recipients, Jolene Rolle, said:&amp;nbsp;&lt;br /&gt;"As an Inuk artist, my work is a way for me to stay connected to my culture and traditions. Receiving this grant means so much to me, as the cost of materials can often be a barrier. Having this financial support will allow me to grow as an artist, build on my skills, and continue doing what I’m passionate about while preserving and sharing Inuit culture.”&lt;/p&gt;&lt;p&gt;Applications for the next intake of PEI Arts Grants will open in spring 2027.&lt;/p&gt;&lt;p&gt;Current and aspiring professional artists are encouraged to learn more about eligibility and application requirements by visiting&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding"&gt;PEI Arts Grants funding&lt;/a&gt;.&lt;br /&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Jill Edwards&lt;br /&gt;Department of Economic Development, Trade and Artificial Intelligence&lt;br /&gt;&lt;a href="mailto:Jedwards@gov.pe.ca"&gt;Jedwards@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Backgrounder:&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;PEI Arts Grants Recipients&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jane Whitten and Jamielynn Wilson&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Learn, $902.80&lt;/strong&gt;&lt;br /&gt;Experimental basket maker and knitter Jane Whitten and ceramic artist Jamilynn Wilson are initiating a long-term collaboration exploring PEI seaweed as a shared medium to artistic creation. They will work with local marine biologist Dr. Irene Novaczek to learn about local species, their properties, and ethical and sustainable collection practices. This research will lay the groundwork for future experimentation, bringing together ceramics and basketry to explore new possibilities for locally sourced materials.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Julie Bull&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;Artist Julie Bull will curate and edit a community anthology with members of the 2SLGBTQIA+ community of Prince Edward Island. This book will feature intergenerational exchange and expression from rainbow elders, youth, and adults. It will be a living legacy of the local queer community and an important collaboration with Queer Poetry Club (a club co-founded by Julie Bull and Elena Deagle).&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Hélène Lebon&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;Manger le sauvage (Eating the Wild) is a hybrid essay that weaves together poetry, photography, archival materials, personal testimonies, and recipes featuring wild plants. Through the lens of her experience as an immigrant woman, the granddaughter of settlers, and a Francophone living in a minority-language context, Hélène Lebon explores the connections between food, territory and terroir, family memory, and belonging. This polyphonic narrative charts an intimate cartography of her rootedness in Prince Edward Island and her relationship with the living world through a transformative, almost thaumaturgic practice.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Millefiore Clarkes&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Learn, $1,000&lt;/strong&gt;&lt;br /&gt;Filmmaker Millefiore Clarkes will attend the Ross Creek Centre for the Arts’ Artist Residency for two weeks in February of 2027. While there, she will bring the lyrical documentary, Cumulus, from assembly to a further stage of completion. It is currently a two-hour rough assembly, culled from material collected over four years of ‘research with a camera’. The artist will now enter production in the edit suite to create a 70-90-minute documentary. Attending the Ross Creek Residency for two weeks will allow her the time and space required to focus on editing, experiment with form, and learn from fellow artists.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Adam Gallant&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Learn, $2,500&lt;/strong&gt;&lt;br /&gt;Adam Gallant, a PEI-based recording engineer, producer and mixer, will attend the Banff Audio Recording Engineer: BMiR Professional Training Program from January 6 to February 3, 2027. This winter season will be guided by Canadian producer/engineer Howard Billerman (Leonard Cohen, The Weather Station). The program will challenge established techniques and deepen his approach to capturing musical performance and expression. He will apply this learning to his artistic practice, expand his national network and explore larger-scale recording projects that create new opportunities for PEI musicians.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Reequal Smith&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Learn, $2,500&lt;/strong&gt;&lt;br /&gt;Bahamian-born choreographer and Artistic Director of Oshun Dance Studios, Reequal Smith will participate in Toronto’s inaugural Immersion Festival, facilitating three Bahamian Folk Dance workshops while engaging in professional development, artistic exchange, and cultural dialogue. This opportunity will strengthen her choreographic practice, amplify Caribbean cultural representation, and inspire new pathways for equitable artistic growth and community engagement in Prince Edward Island.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Alexandro Manzon&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;Composer Alexandro Manzon will create an original live score for Alfred Hitchcock's The Birds with the ten-musician Charlottetown Improvisers Orchestra. Inspired by the crow roost at Victoria Park, the work will combine written music with conducted improvisation, allowing the ensemble to respond to the film in real time. Performances are planned for Charlottetown and Summerside in October 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Andreas Fobes&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;Artist Andreas Fobes is creating a hand-drawn animated film imagining his dog's dreams. Animated with coloured pencils on paper, the visuals will shift from abstract shapes to recognizable objects of canine interest. The imagery will be driven by the soundtrack, collaged from recordings of his dog grumbling, snoring and barking. The film will be a portrait of a specific dog as well as a rumination on the intense and mysterious interspecies bond between pet-owners and their animals.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monica Lacey&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,500&lt;/strong&gt;&lt;br /&gt;Soundings is a short-length video poem by Monica Lacey using water as a map for grief and midlife. The project regards place as collaborator and emotional states as geography, and will be created from a mixture of hand-cut collage, stop-motion animation, PEI landscape footage, and underwater footage with original poetry as narration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Alexis Bulman&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $6,500&lt;/strong&gt;&lt;br /&gt;In "Unfolding: Studio Experimentation", PEI artist Alexis Bulman explores transformation, adaptation, and resilience through drawing and material experimentation. Building on work inspired by webbing lawn chairs and changing coastal landscapes, she will develop new chair and landscape drawings while testing sustainable ways of working ahead of her invited AdMare residency, "et nous construirons des cabanes", in the Magdalen Islands, Quebec, from May 9 to June 5, 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jessica Gallant and Noah Malcolm&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $8,000&lt;/strong&gt;&lt;br /&gt;"Silly the Goose" is an original Canadian musical for young audiences written by Jessica Gallant with music by Noah Malcolm. It is about flapping to the beat of your own wings and learning to love what makes you different.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Peggy Sue Payne&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $2,500&lt;/strong&gt;&lt;br /&gt;Peggy Sue Payne will take courses with Alicia Tormey to experiment with encaustic. This training opportunity will then inform the creation of a series of encaustic landscapes and seascapes on wood panels using beeswax harvested from her own apiary. Combining this wax with pigments, alcohol inks, oil paint, image transfers, and shellac burns, Payne will explore tidal rhythms, refracted light, shifting flora and local weather. Inspired by the coastal places where her honeybees live and forage, the work will capture the luminous, ephemeral beauty of the natural world.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Xin Liu&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $4,500&lt;/strong&gt;&lt;br /&gt;Blue Hockey Live is an artistic research project by PEI visual artist Xin Liu. Through painting and experimental processes, he will explore how time and relationships actively shape the creation of images. The project investigates the influence of materials, movement, space and human presence, producing new paintings, documented experiments and insights that may inform future artistic presentations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jay Whitehead&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $6,000&lt;/strong&gt;&lt;br /&gt;Die, Die, Lavinia is an autobiographical theatrical memoir exploring queer identity, Mormon upbringing, shame, and self-invention through 1980s pop culture. Written by Jay Whitehead, the work blends humour, puppetry, shadow play, and theatrical illusion. Development includes a residency at Ross Creek Centre for the Arts, culminating in a Charlottetown premiere in March 2027 and a presentation at Halifax's OutFest in April 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lauren Lawlor&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;With support from this grant, Lauren Jean Lawlor will attend the Domaine des Lignes Artist-in-Resident program in Quebec, using her time at the residency to develop a feature length script, approximately 90-120 pages in length, that explores the boundaries between different realities and shared history in an inter-family drama.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Katie Strongman&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $3,900&lt;/strong&gt;&lt;br /&gt;Artist Katie Strongman is working on a series of textile pieces using embroidery, applique, and quilting. The works are based on the native plants of Prince Edward Island. The goal of these works is to explore the plants of PEI with the visual language of textile design in a reaction to the prevalence of invasive species in Island design objects.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jolene Rolle&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,000&lt;/strong&gt;&lt;br /&gt;Through her participation in "Inuit Ingenuity: Our World of Clothing" in Kalaallit Nunaat, Inuk artist Jolene will deepen her knowledge of Inuit clothing traditions, explore new techniques, and learn to create garments such as the traditional amautik. Funding will support the purchase of fabrics, fur, and embellishments, allowing her to bring new skills, materials, and inspiration home to Prince Edward Island to enrich her sewing practice and continue celebrating Inuit clothing traditions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Noah Malcom&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $5,500&lt;/strong&gt;&lt;br /&gt;"Love, God and Groceries" is a full-length album project by Noah Malcolm, including videos, a live studio recording, photography, multi-purpose graphic design, CD and vinyl remastering, and CD manufacturing. This cohesive initiative covers digital and physical outputs, strengthens Noah's artistic identity, expands audience engagement, generates promotional content, and increases opportunities for press, radio, AV synchronization, and bookings for festivals and live performances.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Les Cooper&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $7,197.20&lt;/strong&gt;&lt;br /&gt;With support from this grant, Les Cooper will create his second solo album "Quiet", inspired by the new life he has found with his family on PEI. The calm, quiet and soft beauty, alongside its striking cliffs and open coastline, have deeply influenced the sound he envisions for this album. The project brings together vulnerability and exposed vocals set against film score-style string arrangements that reflect both the gentleness and dramatic contrasts of the landscape. "Quiet" will be a nine-song album of original music written and arranged by Les Cooper.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Scott Childe (Scott Alan)&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Learn, $1,000&lt;/strong&gt;&lt;br /&gt;Scott Alan will learn projection mapping through mentorship with local PEI artist Evan Furness, exploring how light can reveal the textures, contours and shadows of natural spaces. Through guided experiments and a small prototype, they will develop skills for an outdoor installation and a future proposal for Art in the Open.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Christopher Corrigan (The Electric Trains)&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $3,500&lt;/strong&gt;&lt;br /&gt;With support from this grant, The Electric Trains will record and produce six pieces of music over six sessions during February 2027, working with recording engineer James Carrier at his studio in Crapaud, PEI.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Jeana MacIsaac&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Share, $2,000&lt;/strong&gt;&lt;br /&gt;In February 2027, PEI producer/director Jeana MacIsaac and writer/director Rich Knox are bringing "Pa'tato &amp;amp; the Tot" to a free public screening in Charlottetown. Made for Island families, this accessible screening is a chance to watch the series together, in the community it celebrates. Audiences will get to see all three episodes, The Woodlot, The SpudPark and The Wharf, with musicians from the series joining live at the event.&lt;br /&gt;&lt;br /&gt;&lt;strong&gt;Benton Hartley&lt;/strong&gt;&lt;br /&gt;&lt;strong&gt;Create, $7,000&lt;/strong&gt;&lt;br /&gt;With support from this grant, the Desert Island Theatre Company will produce two new Canadian one-act plays written by and starring Kassinda Bulger and Benton Hartley. These scripts will be presented at an Evening of One-Act Plays at The Arts Guild in January 2027&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>PF.Wellington Centre PID1007665.2026Dec</title>
-      <link>https://www.princeedwardisland.ca/en/publication/pfwellington-centre-pid10076652026dec</link>
-      <guid isPermaLink="false">81870 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 14:54:42 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;PF.Wellington Centre PID1007665.2026Dec&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T10:54:42-04:00" title="Friday, December 11, 2026 - 10:54"&gt;Fri, 12/11/2026 - 10:54&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/9942/PF.Wellington%20Centre%20PID1007665.2026Dec.pdf"&gt;
-              &lt;span&gt;PF.Wellington Centre PID1007665.2026Dec.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Service PEI website helps Islanders prepare before visiting Access PEI</title>
-      <link>https://www.princeedwardisland.ca/en/news/service-pei-website-helps-islanders-prepare-before-visiting-access-pei</link>
-      <guid isPermaLink="false">81869 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 14:07:23 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Service PEI website helps Islanders prepare before visiting Access PEI &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T10:07:23-04:00" title="Friday, December 11, 2026 - 10:07"&gt;Fri, 12/11/2026 - 10:07&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Know before you go poster " height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/9d1a/Know%20before%20you%20go%202.jpg.webp?itok=hWoSfkyH" width="1000" /&gt;
-
-  
-
-
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Islanders are reminded that using the online information and tools available on the Service PEI website can help make their visits to Access PEI faster and easier.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Know Before You Go material online at&amp;nbsp;&lt;a href="https://servicepei.princeedwardisland.ca/access-pei"&gt;Service PEI&lt;/a&gt; helps people prepare for high-volume services by highlighting the documents they need to bring, publishing location wait times, and promoting visit-planning tools and appointment booking options.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“We want Islanders to have the information they need before they leave home. When people know what to bring and what to expect before visiting an Access PEI site, they can complete their business with fewer delays and avoid unnecessary repeat visits.”&amp;nbsp;&lt;/p&gt;&lt;p&gt;- Transportation and Infrastructure Minister Bloyce Thompson&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Know Before You Go includes three main planning tools:&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Check eligibility and required documents&amp;nbsp;&lt;/strong&gt;helps clients confirm eligibility requirements, identify the documents they need to bring and check service availability before leaving home.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;View live wait times&lt;/strong&gt; allows clients to view estimated wait times and monitor service volumes at Access PEI locations before travelling.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Services by appointment&lt;/strong&gt; lets clients schedule services in advance where appointments are offered.&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The initiative is part of the government's ongoing commitment to delivering accessible, people-centred services by ensuring Islanders can&amp;nbsp;make informed decisions before leaving home.&lt;/p&gt;&lt;p&gt;“By providing information about service requirements, appointments and wait times in one place, clients can better plan visits around work, family and other commitments,” said Service PEI’s chief citizen experience officer Mark Arsenault. “Many repeat visits occur because clients arrive without proper documentation or visit during peak periods. Having information available online for people to review beforehand will help reduce that.”&lt;/p&gt;&lt;p&gt;To learn more, visit&amp;nbsp;&lt;a href="https://servicepei.princeedwardisland.ca/access-pei"&gt;Service PEI&lt;/a&gt;.&amp;nbsp; &amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Dan Hodgson&amp;nbsp;&lt;br /&gt;Department of Transportation and Infrastructure&amp;nbsp;&lt;br /&gt;902-218-4069&amp;nbsp;&lt;br /&gt;&lt;a href="mailto:danmhodgson@gov.pe.ca"&gt;danmhodgson@gov.pe.ca&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Announcing the 2026 King’s Counsel appointments</title>
-      <link>https://www.princeedwardisland.ca/en/news/announcing-the-2026-kings-counsel-appointments</link>
-      <guid isPermaLink="false">81868 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 14:00:07 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Announcing the 2026 King’s Counsel appointments &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T10:00:07-04:00" title="Friday, December 11, 2026 - 10:00"&gt;Fri, 12/11/2026 - 10:00&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Robin K. Aitken and Cynthia A. Taylor are this year’s King’s Counsel appointments.&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“We rely on legal professionals in so many facets of our society, whether in business, in family law, in criminal justice or other areas. It is great that we can recognize those who excel in this profession and I extend my congratulations to this year’s recipients.”&lt;/p&gt;&lt;p&gt;- Minister of Justice and Public Safety and Attorney General Bloyce Thompson&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The tradition of King’s Counsel, formerly known as Queen’s Counsel, dates back to the 16&lt;sup&gt;th&lt;/sup&gt; century when one or two barristers of the English High Court would be selected to provide legal counsel to the Crown. This annual tradition has continued for over four centuries across many Commonwealth countries to recognize exemplary lawyers for their contributions to the field of law, leadership, professionalism, as well as their public and social contributions to improve the lives of all residents.&lt;/p&gt;&lt;p&gt;The Honourable Dr. Wassim Salamoun, Lieutenant Governor of Prince Edward Island will host a formal ceremony for the 2026 King’s Counsel recipients in the new year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Katie Cudmore&lt;br /&gt;Department of Justice and Public Safety&lt;br /&gt;902-314-3996&lt;br /&gt;&lt;a href="mailto:katiecudmore@gov.pe.ca"&gt;katiecudmore@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Backgrounder:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Robin K. Aitken&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Robin K. Aitken is a partner in the Charlottetown office of Cox &amp;amp; Palmer. She earned a Bachelor of Arts in Philosophy from the University of Prince Edward Island in 2001 and a Bachelor of Laws (LL.B.) from the University of New Brunswick in 2004. She was called to the Nova Scotia Bar in 2005 and the Prince Edward Island Bar in 2008.&lt;/p&gt;&lt;p&gt;Robin's practice focuses on estate and trust planning, estate administration and probate, corporate and commercial law, real estate transactions, and adult guardianship and committee applications. She also holds the Trust and Estate Practitioner (TEP) designation from the Society of Trust and Estate Practitioners.&lt;/p&gt;&lt;p&gt;Robin has demonstrated a commitment to professional and community service. She served as a Board Member of Stars for Life and held several leadership positions within the legal profession, including Chair of the Canadian Bar Association's Prince Edward Island Wills, Estates and Trusts Section and President of the PEI Branch of the Canadian Bar Association.&lt;/p&gt;&lt;p&gt;Robin has also presented to the PEI Law Society on legislative updates to the Power of Attorney and Personal Directives Act, and various wills and estate matters. She has delivered estate planning presentations for the federal civil service retirement school and has also served as a regular lecturer for the PEI Bar Admission Course in Estate Planning and Administration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cynthia A. Taylor&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cynthia A. Taylor is from Summerside, Prince Edward Island, currently working in Charlottetown office of Key Murray Law. She obtained a Bachelor of Arts from the University of Prince Edward Island in 2003 and a Bachelor of Laws (LL.B.) from the University of New Brunswick Law School in 2007.&amp;nbsp;She was called to the Bar in Prince Edward Island in 2008.&lt;/p&gt;&lt;p&gt;Cynthia has concentrated her practice in litigation and dispute resolution, personal injury law, and property and real estate matters. Cynthia has represented clients before the Supreme Court of Prince Edward Island and Prince Edward Island Court of Appeal.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Cynthia has been actively involved in the legal community through extensive volunteer and leadership work. She is a past President of both the Atlantic Provinces Trial Lawyers Association and the PEI Branch of the Canadian Bar Association.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Currently, Cynthia serves as a Council member for Prince Edward Island with the Federation of Law Societies of Canada, the national association of the fourteen law societies mandated by the provinces and territories to regulate Canada’s legal profession in the public interest, and she remains actively engaged with the Law Society of Prince Edward Island.&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
