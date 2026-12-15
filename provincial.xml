@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:26:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:27:20 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,39 +217,150 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>BE ALERT - YELLOW WARNING - BLIZZARD - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b1f01db58ce7f8ca1050c19</guid>
-      <pubDate>2026-12-14T01:06:02.814Z</pubDate>
-      <description>Blizzard Warning | Yellow Warning - Blizzard - In Effect | &lt;p&gt;Blizzard conditions with poor visibility in blowing snow are expected.
-
-Location: Churchill and York.
-
-Hazard: Blizzard conditions with near-zero visibility in snow and blowing snow.
-
-Time span: Sunday afternoon through to Monday afternoon. 
-
-Remarks: Strong, northerly winds with gusts of 70 to 80 km/h combined with falling snow will lead to blizzard conditions with near-zero visibility in blowing snow. Conditions will begin to improve Monday afternoon as winds gradually diminish. 
-
-Plan ahead for possible school or activity cancellations.  Consider postponing all non-essential travel. If you do need to travel, prepare for difficult conditions and always travel with an emergency communications device and a GPS that is in working order.
-
-
-
-Travel will likely be hazardous.
-
-Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
       <title>BE ALERT - UPDATE - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b0c593dd25c088e97ef098e</guid>
       <pubDate>2026-12-11T13:33:38.356Z</pubDate>
       <description>Generic Warning | Update - Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has updated the Special Ice alert for areas along the Waterhen River. Forecast conditions indicate the potential for further ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around the community of Waterhen.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour | Waterhen, Manitoba</description>
       <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>Weather (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1159810122.2026-1</guid>
+      <pubDate>2026-12-15T01:31:23-00:00</pubDate>
+      <description>Wet and windy conditions across Nova Scotia Tuesday. Total rainfall: generally 30 to 45 mm. Possibly higher in southwest Nova Scotia. Maximum wind gusts: Potentially exceeding 90 km/h in Southwest... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2661386562.2026-1</guid>
+      <pubDate>2026-12-15T01:22:45-00:00</pubDate>
+      <description>Damaging winds are expected. Locations: Southwest Nova Scotia and mainland Atlantic Coast. Maximum wind gusts: Southerly to 90 km/h. Time span: Tuesday morning until Tuesday night. Remarks: The... | Areas: Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Guysborough County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Bishop-Rayner</title>
+      <link>https://www.princeedwardisland.ca/en/employee/bishop-rayner-shani</link>
+      <guid isPermaLink="false">81884 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Tue, 15 Dec 2026 00:31:54 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Bishop-Rayner&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-14T20:31:54-04:00" title="Monday, December 14, 2026 - 20:31"&gt;Mon, 12/14/2026 - 20:31&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Human Rights Officer&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                  &lt;div&gt;Human Rights Commission&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Ward</title>
+      <link>https://www.princeedwardisland.ca/en/employee/ward-alycia</link>
+      <guid isPermaLink="false">81882 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Mon, 14 Dec 2026 18:17:45 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ward&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;gemacdonald&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-14T14:17:45-04:00" title="Monday, December 14, 2026 - 14:17"&gt;Mon, 12/14/2026 - 14:17&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Vision Care Administrative Officer&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-subtitle"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base tw-mb-3"&gt;
+      &lt;span class="field__item text-base"&gt;Chronic Disease Prevention Management&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Health PEI&lt;/strong&gt;
+            &lt;div&gt;Primary Care, Chronic Disease and Renew&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -766,132 +877,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
 
   &lt;/div&gt;
 
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>MacDonald</title>
-      <link>https://www.princeedwardisland.ca/en/employee/macdonald-norman-1</link>
-      <guid isPermaLink="false">81867 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 13:39:30 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;MacDonald&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tlpeters&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T09:39:30-04:00" title="Friday, December 11, 2026 - 09:39"&gt;Fri, 12/11/2026 - 09:39&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Chief Executive Officer&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Finance PEI&lt;/strong&gt;
-            &lt;div&gt;CEO's Office&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-biography"&gt;
-  
-    
-      
-            &lt;div class="clearfix tw-text-formatted rich-text field field--name-field-biography field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Norman MacDonald has been Chief Financial Officer of the Workers Compensation Board of PEI since 2019. Before that, he was Senior Director of Operations at the Queen Elizabeth Hospital, Chief Operating Officer of IT Shared Services, and Director of Lending Services with Innovation PEI and Finance PEI. He holds a Bachelor of Arts in Economics from UPEI and is a Chartered Professional Accountant with a Corporate Finance designation.&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>MacDonald</title>
-      <link>https://www.princeedwardisland.ca/en/employee/macdonald-norman-0</link>
-      <guid isPermaLink="false">81866 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 11 Dec 2026 13:34:20 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;MacDonald&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tlpeters&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-11T09:34:20-04:00" title="Friday, December 11, 2026 - 09:34"&gt;Fri, 12/11/2026 - 09:34&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Deputy Minister&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Economic Development, Trade and Artificial Intelligence&lt;/strong&gt;
-            &lt;div&gt;Minister's Office&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-biography"&gt;
-  
-    
-      
-            &lt;div class="clearfix tw-text-formatted rich-text field field--name-field-biography field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Norman MacDonald has been Chief Financial Officer of the Workers Compensation Board of PEI since 2019. Before that, he was Senior Director of Operations at the Queen Elizabeth Hospital, Chief Operating Officer of IT Shared Services, and Director of Lending Services with Innovation PEI and Finance PEI. He holds a Bachelor of Arts in Economics from UPEI and is a Chartered Professional Accountant with a Corporate Finance designation.&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
