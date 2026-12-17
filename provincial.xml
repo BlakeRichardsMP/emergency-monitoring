@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:37:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:21:13 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -226,20 +226,11 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0330168270.2026-1</guid>
-      <pubDate>2026-12-17T11:28:40-00:00</pubDate>
-      <description>Wind | Areas: Halifax County - east of Porters Lake, Guysborough County, Richmond County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0330168270.2026-2</guid>
-      <pubDate>2026-12-17T11:28:40-00:00</pubDate>
-      <description>Damaging winds are expected. Maximum wind gusts: near 90 km/h. Locations: Victoria County. Time span: until early this afternoon. Remarks: the strongest wind gusts are expected to be over coastal... | Areas: Victoria County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1568460833.2026-1</guid>
+      <pubDate>2026-12-17T18:25:17-00:00</pubDate>
+      <description>Damaging winds are expected. Maximum wind gusts: northwest near 90 km/h. Locations: Victoria County. Time span: until this afternoon. Remarks: the strongest wind gusts are expected to be over... | Areas: Victoria County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
@@ -250,6 +241,237 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <pubDate>2026-12-17T10:21:39-00:00</pubDate>
       <description>Damaging winds are no longer expected. | Areas: Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Prince Edward Island recognized among Canada's top travel destinations</title>
+      <link>https://www.princeedwardisland.ca/en/news/prince-edward-island-recognized-among-canadas-top-travel-destinations</link>
+      <guid isPermaLink="false">81915 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 17 Dec 2026 17:46:21 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prince Edward Island recognized among Canada's top travel destinations&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jpranahan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T13:46:21-04:00" title="Thursday, December 17, 2026 - 13:46"&gt;Thu, 12/17/2026 - 13:46&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Prince Edward Island has earned another national tourism honour as one of the best places to visit in Canada and receiving a Gold Award in the 2026–2027 U.S. News &amp;amp; World Report Best Vacations rankings.&lt;/p&gt;&lt;p&gt;The annual rankings recognize leading vacation destinations based on an evaluation of attractions, culture, accommodations, accessibility, value, and traveller feedback.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"Islanders have always known how special this place is, and it's great to see others recognize it too. From our beaches and red cliffs to our food, culture and communities, there is so much here to be proud of and to share. Every visitor who comes to our Island supports local businesses and jobs across the province, and many leave with a connection to the Island that brings them back year after year. This honour belongs to all Islanders, and we look forward to welcoming even more people to experience everything that makes Prince Edward Island home."&lt;/p&gt;&lt;p&gt;- Premier Rob Lantz&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The latest recognition follows several other tourism awards for Prince Edward Island, including:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;North America's Best Cruise Destination at the 2026 World Cruise Awards.&lt;/li&gt;&lt;li&gt;Recognition in the Condé Nast Traveler 2026 Readers' Choice Awards.&lt;/li&gt;&lt;li&gt;Inclusion in Lonely Planet's Best in Travel 2027 list.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Together, these honours reflect the quality and diversity of tourism experiences available across Prince Edward Island and the contributions of local operators, businesses, and communities who welcome visitors each year.&lt;/p&gt;&lt;p&gt;“This recognition is a tribute not only to our beautiful province, but most importantly to the people who work in our tourism industry,” said Minister of Fisheries, Rural Development and Tourism Ernie Hudson. “Their dedication and professionalism help ensure visitors experience genuine Island hospitality, create lasting memories and leave wanting to return. It's wonderful to see those efforts recognized, and I congratulate everyone across the industry who contributes to making Prince Edward Island such a special place to visit.”&lt;/p&gt;&lt;p&gt;Islanders are encouraged to explore the many experiences available close to home this winter, including seasonal packages offered by local tourism operators.&amp;nbsp;For information and getaway ideas, visit&amp;nbsp;&lt;a href="https://www.tourismpei.com/"&gt;TourismPEI.com&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Janice Fogarty&lt;br /&gt;Department of Fisheries, Rural Development and Tourism&lt;br /&gt;&lt;a href="mailto:jefogarty@gov.pe.ca"&gt;jefogarty@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Pharmacy Plus PEI adds assessment and treatment for ear and sinus conditions</title>
+      <link>https://www.princeedwardisland.ca/en/news/pharmacy-plus-pei-adds-assessment-and-treatment-for-ear-and-sinus-conditions</link>
+      <guid isPermaLink="false">81913 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 17 Dec 2026 16:27:09 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Pharmacy Plus PEI adds assessment and treatment for ear and sinus conditions&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T12:27:09-04:00" title="Thursday, December 17, 2026 - 12:27"&gt;Thu, 12/17/2026 - 12:27&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="people standing in front of a pharmacy" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/039b/Pharmacy.jpeg.webp?itok=LT2yU1b1" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Islanders can now receive assessment and treatment for common ear and sinus conditions at participating community pharmacies across the province.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Pharmacy Plus PEI program was recently expanded to include treatment for middle ear infections, swimmer's ear and sinus infections. While community pharmacies implement these services through the coming weeks, availability of assessments may vary by location. Depending on a patient’s symptoms and the severity or complexity of their condition, pharmacists may provide treatment or refer them to another health care provider for further evaluation and care.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Pharmacists are highly trained and trusted health care providers that have strong relationships with the people in their communities. By expanding Pharmacy Plus PEI, Islanders can receive care closer to home for common ear and sinus conditions, helping to ease pressure on primary care providers, walk-in clinics, and emergency departments across the province.”&lt;/p&gt;&lt;p&gt;- Minister of Health and Wellness Cory Deagle&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;This change builds on earlier expansions of pharmacist-delivered services, including the ability to assess and treat strep throat.&lt;/p&gt;&lt;p&gt;The PEI Pharmacy Association and the PEI College of Pharmacy continue to support the growing role of pharmacists in delivering accessible, community-based care across Prince Edward Island.&lt;/p&gt;&lt;p&gt;“The addition of common ear and sinus infections to the Pharmacy Plus Program will provide another solution for families who are in need of timely assessment and treatment of these often painful conditions,” said executive director of the PEI Pharmacy Association Erin MacKenzie.&lt;/p&gt;&lt;p&gt;As the regulator of pharmacy practice in the province, the PEI College of Pharmacy helps ensure pharmacists meet the education, competency, and professional standards required to provide safe patient care.&lt;/p&gt;&lt;p&gt;"The addition of the assessment of ear and sinus conditions to pharmacist scope of practice gives Islanders another option for care close to home. Pharmacists are trained to assess and safely treat these conditions, while recognizing when a patient needs a referral for further care,” said PEI College of Pharmacy registrar Michelle Wyand.&lt;/p&gt;&lt;p&gt;Pharmacy Plus PEI makes it easier for Islanders to access care by offering prescription renewals and treatment for 38 common ailments and conditions at participating community pharmacies.&lt;/p&gt;&lt;p&gt;Islanders are encouraged to connect with their local pharmacy to learn how to access the services available through the Pharmacy Plus PEI program.&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;p&gt;For a complete listing of participating pharmacies and information about the program, visit&amp;nbsp;&lt;a href="https://pharmacypluspei.princeedwardisland.ca/"&gt;Pharmacy Plus PEI&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Maureen Coulter&lt;br /&gt;Department of Health and Wellness&lt;br /&gt;902-316-1323&lt;br /&gt;&lt;a href="mailto:maureencoulter@gov.pe.ca"&gt;maureencoulter@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Orders in Council December 10, 2026 (1178-1246)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-december-10-2026-1178-1246</link>
+      <guid isPermaLink="false">81911 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council December 10, 2026 (1178-1246)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T11:14:45-04:00" title="Thursday, December 17, 2026 - 11:14"&gt;Thu, 12/17/2026 - 11:14&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/7419/20261210truwww.pdf"&gt;
+              &lt;span&gt;20261210truwww.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -629,174 +851,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       
 &lt;div class="tw-text-dark tw-text-base"&gt;
       &lt;span class="field__item tw-text-xl"&gt;Nursery Staff&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Field Services&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Gavin</title>
-      <link>https://www.princeedwardisland.ca/en/employee/gavin-daniel</link>
-      <guid isPermaLink="false">81903 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 02:03:49 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Gavin&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-16T22:03:49-04:00" title="Wednesday, December 16, 2026 - 22:03"&gt;Wed, 12/16/2026 - 22:03&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Private Forest Technician&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Field Services&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Kelly</title>
-      <link>https://www.princeedwardisland.ca/en/employee/kelly-allan</link>
-      <guid isPermaLink="false">81902 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 02:02:20 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Kelly&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-16T22:02:20-04:00" title="Wednesday, December 16, 2026 - 22:02"&gt;Wed, 12/16/2026 - 22:02&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Private Forest Technician&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Field Services&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Hicken</title>
-      <link>https://www.princeedwardisland.ca/en/employee/hicken-darien-0</link>
-      <guid isPermaLink="false">81901 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 02:01:13 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hicken&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-16T22:01:13-04:00" title="Wednesday, December 16, 2026 - 22:01"&gt;Wed, 12/16/2026 - 22:01&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Nursery Foreman&lt;/span&gt;
   &lt;/div&gt;
 
   &lt;/div&gt;
