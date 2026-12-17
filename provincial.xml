@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:47:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:17:33 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,24 +217,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Freezing Rain (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1261453150.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1289446254.2026-1</guid>
-      <pubDate>2026-12-15T23:43:44-00:00</pubDate>
-      <description>Freezing rain is no longer expected. | Areas: R.M. of Torch River including Choiceland and White Fox, R.M. of Nipawin including Nipawin Aylsham and Pontrilas, R.M. of Moose Range including Carrot River and Tobin Lake, R.M. of Kinistino including Kinistino and James Smith Res., R.M. of Invergordon including Yellow Creek and Tarnopol, R.M. of Flett's Springs including Beatty Ethelton and Pathlow, R.M. of Three Lakes including Middle Lake and St Benedict, R.M. of Lake Lenore including St. Brieux, R.M. of Willow Creek including Gronlid and Fairy Glen, R.M. of Connaught including Ridgedale and New Osgoode, R.M. of Star City including Melfort and Star City, R.M. of Tisdale including Tisdale Eldersley and Sylvania, R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Arborfield including Arborfield and Zenon Park, R.M. of Bjorkdale including Greenwater Lake Prov. Park | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
-      <title>Freezing Rain (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.2190661078.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0967094368.2026-1</guid>
-      <pubDate>2026-12-15T20:52:57-00:00</pubDate>
-      <description>Freezing rain is no longer expected. | Areas: Hwy 165 between hwys 2 and 914 including Pinehouse Lake, Lac la Ronge Prov. Park including La Ronge, Candle Lake Prov. Park and Narrow Hills Prov. Park, Montreal Lake and Molanosa, Prince Albert Nat. Park | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
       <title>BE ALERT - UPDATE - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b0c593dd25c088e97ef098e</guid>
@@ -246,8 +228,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2961038544.2026-1</guid>
-      <pubDate>2026-12-16T14:31:57-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3739939627.2026-1</guid>
+      <pubDate>2026-12-16T19:49:35-00:00</pubDate>
       <description>Damaging winds are expected. Maximum wind gusts: near 90 km/h. Locations: Atlantic Coast of Nova Scotia from Halifax County - East of Porters Lake to Victoria County. Time span: overnight tonight... | Areas: Halifax County - east of Porters Lake, Guysborough County, Richmond County, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
@@ -255,8 +237,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3803299397.2026-1</guid>
-      <pubDate>2026-12-16T14:31:37-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1317343452.2026-1</guid>
+      <pubDate>2026-12-16T19:49:15-00:00</pubDate>
       <description>Damaging winds are expected. Maximum wind gusts: near 90 km/h. Locations: Digby County, Yarmouth County, the South Shore, and western Halifax County. Time span: late this evening and overnight... | Areas: Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
@@ -267,24 +249,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.2833191035.2026-1</guid>
       <pubDate>2026-12-16T08:55:52-00:00</pubDate>
       <description>Weather | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Hants County, Halifax Metro and Halifax County West | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Weather (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1749801172.2026-1</guid>
-      <pubDate>2026-12-15T21:08:50-00:00</pubDate>
-      <description>Weather | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0735922593.2026-1</guid>
-      <pubDate>2026-12-15T21:03:28-00:00</pubDate>
-      <description>Damaging winds are no longer expected. | Areas: Halifax County - east of Porters Lake, Guysborough County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
