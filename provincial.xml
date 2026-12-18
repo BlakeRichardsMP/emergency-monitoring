@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:01:08 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -218,6 +218,24 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Freezing Rain (Updated)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1848592339.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245915368.2026-1</guid>
+      <pubDate>2026-12-18T22:55:54-00:00</pubDate>
+      <description>Freezing rain is occurring along a slow moving narrow band over Saskatoon. There has been reports of ice covered roads west of Saskatoon. Freezing rain warnings may need to be expanded east. Be... | Areas: City of Saskatoon, R.M. of Corman Park northeast of the Yellowhead Highway incl. Martensville Warman and Langham, R.M. of Corman Park southwest of the Yellowhead Highway | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Cancelled)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1848592339.2026</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245915368.2026-2</guid>
+      <pubDate>2026-12-18T22:55:54-00:00</pubDate>
+      <description>R.M. of Vanscoy including Delisle Asquith and Vanscoy. | Areas: R.M. of Vanscoy including Delisle Asquith and Vanscoy | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
       <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
       <guid isPermaLink="false">2F7F3CF3-E3D1-4A26-A1FC-130FD9C683D4-1</guid>
@@ -236,12 +254,93 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Wind (Cancelled)</title>
+      <title>Weather (Issued)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3094498277.2026-1</guid>
-      <pubDate>2026-12-17T19:30:18-00:00</pubDate>
-      <description>Victoria County. Damaging winds are no longer expected. | Areas: Victoria County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2800539966.2026-1</guid>
+      <pubDate>2026-12-18T20:08:42-00:00</pubDate>
+      <description>Significant snowfall is possible. Locations: parts of Cape Breton. Potential snowfall amounts: 15 cm or more. Time span: beginning Sunday evening and tapering off Monday morning. Remarks: An... | Areas: Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Expanded cell phone ban aims to improve focus in Island classrooms</title>
+      <link>https://www.princeedwardisland.ca/en/news/expanded-cell-phone-ban-aims-to-improve-focus-in-island-classrooms</link>
+      <guid isPermaLink="false">81927 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 20:23:23 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Expanded cell phone ban aims to improve focus in Island classrooms&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T16:23:23-04:00" title="Friday, December 18, 2026 - 16:23"&gt;Fri, 12/18/2026 - 16:23&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="image of kids in school" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/5474/students%20in%20a%20school.jpg.webp?itok=364Rr7FV" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;An updated minister’s directive approved today provides details about the bell-to-bell cell phone ban in Island schools that will expand to Grades 7 to 9 on February 2, 2027.&lt;/p&gt;&lt;p&gt;The changes in the directive are intended to help improve focus, attention, and overall learning outcomes while improving classroom management. A similar ban already exists for students in elementary schools.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“It is vital that we take continuous steps to improve the learning environment for students and teachers across the province. I believe that expanding the bell-to-bell ban on cell phone use on school grounds to Grades 7 to 9 will have profoundly positive impact on teachers’ ability to connect with students, and on students’ ability to learn.”&lt;/p&gt;&lt;p&gt;-Minister of Education and Early Years Robin Croucher&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The updated Ministerial Directive on Responsible Use of Information and Communication Technology contains several changes to the previous directive, including:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;An outline of the types of devices included in the ban, such as cellphones, laptops, smartwatches, smart glasses, tablets, gaming devices, wireless headphones connected to personal mobile devices, and similar technology.&lt;/li&gt;&lt;li&gt;Directions for students in Grades 7 to 9 to store all personally owned mobile devices out of view, set to silent mode, and not physically on them for the duration of the school day.&lt;/li&gt;&lt;li&gt;Exceptions that can be made by school administrators for special educational needs, or for health and medical purposes.&lt;/li&gt;&lt;li&gt;A reminder to school staff to model and demonstrate appropriate and responsible use of personally owned mobile devices during the school day.&lt;/li&gt;&lt;li&gt;A requirement that all digital communications or interactions between school employees and students will occur within an approved school licensed digital platform.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Detailed information will be shared with school staff, students, and parents in the coming weeks.&lt;/p&gt;&lt;p&gt;The directive also notes that the approach being taken with cell phones in Grades 10 to 12 is under review and further changes may be made.&lt;/p&gt;&lt;p&gt;To view the updated ministerial directive, visit &lt;a href="https://www.princeedwardisland.ca/en/information/education-and-early-years/ministers-directives-and-guidelines"&gt;Minister’s Directives and Guidelines&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Andrew Sprague&lt;br /&gt;Department of Education and Early Years&lt;br /&gt;&lt;a href="mailto:asgsprague@gov.pe.ca"&gt;asgsprague@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -265,13 +364,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
           &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
       &lt;/div&gt;
 
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationbody"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;This&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      
   &lt;/div&gt;
 &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
   
@@ -537,6 +629,95 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Employer Advisor December 2026 Newsletter</title>
+      <link>https://www.princeedwardisland.ca/en/publication/employer-advisor-december-2026-newsletter</link>
+      <guid isPermaLink="false">81922 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 14:42:02 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Employer Advisor December 2026 Newsletter&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;nataleesmith&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T10:42:02-04:00" title="Friday, December 18, 2026 - 10:42"&gt;Fri, 12/18/2026 - 10:42&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Newsletter&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/b9e4/Employer%20Advisor%20December%202026%20Newsletter.pdf"&gt;
+              &lt;span&gt;Employer Advisor December 2026 Newsletter.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
       <title>MacDonald</title>
       <link>https://www.princeedwardisland.ca/en/employee/macdonald-tracy</link>
       <guid isPermaLink="false">81920 at https://www.princeedwardisland.ca</guid>
@@ -751,114 +932,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
           &lt;div class="layout__region layout__region--second"&gt;
         
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Richardson</title>
-      <link>https://www.princeedwardisland.ca/en/employee/richardson-jedd-0</link>
-      <guid isPermaLink="false">81916 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 23:56:33 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Richardson&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T19:56:33-04:00" title="Thursday, December 17, 2026 - 19:56"&gt;Thu, 12/17/2026 - 19:56&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Justice and Public Safety&lt;/strong&gt;
-            &lt;div&gt;Family Law Section&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Prince Edward Island recognized among Canada's top travel destinations</title>
-      <link>https://www.princeedwardisland.ca/en/news/prince-edward-island-recognized-among-canadas-top-travel-destinations</link>
-      <guid isPermaLink="false">81915 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 17:46:21 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prince Edward Island recognized among Canada's top travel destinations&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jpranahan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T13:46:21-04:00" title="Thursday, December 17, 2026 - 13:46"&gt;Thu, 12/17/2026 - 13:46&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Prince Edward Island has earned another national tourism honour as one of the best places to visit in Canada and receiving a Gold Award in the 2026–2027 U.S. News &amp;amp; World Report Best Vacations rankings.&lt;/p&gt;&lt;p&gt;The annual rankings recognize leading vacation destinations based on an evaluation of attractions, culture, accommodations, accessibility, value, and traveller feedback.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"Islanders have always known how special this place is, and it's great to see others recognize it too. From our beaches and red cliffs to our food, culture and communities, there is so much here to be proud of and to share. Every visitor who comes to our Island supports local businesses and jobs across the province, and many leave with a connection to the Island that brings them back year after year. This honour belongs to all Islanders, and we look forward to welcoming even more people to experience everything that makes Prince Edward Island home."&lt;/p&gt;&lt;p&gt;- Premier Rob Lantz&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;The latest recognition follows several other tourism awards for Prince Edward Island, including:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;North America's Best Cruise Destination at the 2026 World Cruise Awards.&lt;/li&gt;&lt;li&gt;Recognition in the Condé Nast Traveler 2026 Readers' Choice Awards.&lt;/li&gt;&lt;li&gt;Inclusion in Lonely Planet's Best in Travel 2027 list.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Together, these honours reflect the quality and diversity of tourism experiences available across Prince Edward Island and the contributions of local operators, businesses, and communities who welcome visitors each year.&lt;/p&gt;&lt;p&gt;“This recognition is a tribute not only to our beautiful province, but most importantly to the people who work in our tourism industry,” said Minister of Fisheries, Rural Development and Tourism Ernie Hudson. “Their dedication and professionalism help ensure visitors experience genuine Island hospitality, create lasting memories and leave wanting to return. It's wonderful to see those efforts recognized, and I congratulate everyone across the industry who contributes to making Prince Edward Island such a special place to visit.”&lt;/p&gt;&lt;p&gt;Islanders are encouraged to explore the many experiences available close to home this winter, including seasonal packages offered by local tourism operators.&amp;nbsp;For information and getaway ideas, visit&amp;nbsp;&lt;a href="https://www.tourismpei.com/"&gt;TourismPEI.com&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Janice Fogarty&lt;br /&gt;Department of Fisheries, Rural Development and Tourism&lt;br /&gt;&lt;a href="mailto:jefogarty@gov.pe.ca"&gt;jefogarty@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
