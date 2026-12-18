@@ -5,7 +5,17 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:53:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:30:08 +0000</lastBuildDate>
+
+    <item>
+      <title>This is an Alberta Emergency Alert.</title>
+      <link>https://www.alberta.ca/data/aea/cap/2026/12/18/2026-12-18T11_49_16-06_00=TownofStrathmore=15AC08FD-6C0A-4A76-B5E7-00867C0C555A.xml</link>
+      <guid isPermaLink="false">https://www.alberta.ca/data/aea/rss/2026-12-18T11_49_16-06_00=TownofStrathmore=15AC08FD-6C0A-4A76-B5E7-00867C0C555A</guid>
+      <pubDate>2026-12-18T11:49:16-06:00</pubDate>
+      <description>A break in the East Calgary Regional Waterline has disrupted the incoming water supply to Strathmore. This is the only water source into town. Reservoir levels are declining. All residents must conserve water to ensure enough supply remains for firefighting operations and essential services. 
+Area: (The Town of Strathmore has issued a Water Supply Alert.)</description>
+      <source>Alberta</source>
+    </item>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,11 +227,11 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>BE ALERT - UPDATE - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
+      <title>BE ALERT - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b0c593dd25c088e97ef098e</guid>
-      <pubDate>2026-12-11T13:33:38.356Z</pubDate>
-      <description>Generic Warning | Update - Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has updated the Special Ice alert for areas along the Waterhen River. Forecast conditions indicate the potential for further ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around the community of Waterhen.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour | Waterhen, Manitoba</description>
+      <guid isPermaLink="false">6b255d069d0f0ce3ba2f1ba2</guid>
+      <pubDate>2026-12-18T16:19:16.225Z</pubDate>
+      <description>Generic Warning | Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has issued an Special Ice alert for areas along the Dauphin River and Anama Bay. Forecast conditions indicate the potential for frazil ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around Dauphin River and Anama Bay.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour</description>
       <source>Manitoba</source>
     </item>
 
@@ -235,13 +245,170 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Johnston</title>
-      <link>https://www.princeedwardisland.ca/en/employee/johnston-allan</link>
-      <guid isPermaLink="false">81921 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 18 Dec 2026 09:14:57 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Johnston&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kmprajapati&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T05:14:57-04:00" title="Friday, December 18, 2026 - 05:14"&gt;Fri, 12/18/2026 - 05:14&lt;/time&gt;
+      <title>MD 2026-07 Responsible Use of Information and Communication Technology (replaces MD 2026-03)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/md-2026-07-responsible-use-of-information-and-communication-technology-replaces-md-2026</link>
+      <guid isPermaLink="false">81926 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 19:08:54 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;MD 2026-07 Responsible Use of Information and Communication Technology (replaces MD 2026-03)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;lawalker&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T15:08:54-04:00" title="Friday, December 18, 2026 - 15:08"&gt;Fri, 12/18/2026 - 15:08&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationbody"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;This&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/3016/md_2026-07.pdf"&gt;
+              &lt;span&gt;md_2026-07.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Statement from Minister of Energy on commitment to energy reform</title>
+      <link>https://www.princeedwardisland.ca/en/news/statement-from-minister-of-energy-on-commitment-to-energy-reform</link>
+      <guid isPermaLink="false">81925 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 18:49:35 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Statement from Minister of Energy on commitment to energy reform &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T14:49:35-04:00" title="Friday, December 18, 2026 - 14:49"&gt;Fri, 12/18/2026 - 14:49&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;The Minister of Energy Jill Burridge issued the following statement:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"The recent decision by the Island Regulatory and Appeals Commission underscores the serious electricity challenges facing PEI. The Island needs more reliable electricity capacity, and meeting that need comes at a substantial cost.&lt;/p&gt;&lt;p&gt;I recognize that Islanders have serious questions about a $353 million investment in diesel generation. They should. Investments of this type and scale require the highest level of scrutiny, particularly when households and businesses are already facing significant affordability pressures.&amp;nbsp;&lt;/p&gt;&lt;p&gt;PEI's electricity system is at an important turning point, presenting opportunities and challenges for the future. Growing demand, and rising costs require a more coordinated, long-term approach to planning and investment. I have already started that work.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The past approach to electricity planning is no longer sufficient. Major investments cannot be considered in isolation. We need a clear understanding of what capacity is required, when it is needed and how different options can meet those needs at a reasonable cost.&lt;/p&gt;&lt;p&gt;Since becoming Minister, I have taken concrete steps to strengthen how we plan and manage PEI's electricity future&lt;/p&gt;&lt;ul&gt;&lt;li&gt;I have formally asked Maritime Electric to bring key partners together to begin Integrated Resource Planning.&amp;nbsp;&lt;/li&gt;&lt;li&gt;We have introduced the &lt;em&gt;Performance-Based Regulation Review Act&lt;/em&gt; and the &lt;em&gt;Electricity Consumer Advocate Act&lt;/em&gt; to strengthen utility accountability and give consumers a stronger voice.&lt;/li&gt;&lt;li&gt;We are issuing an RFP for the preliminary development of a 20 MW utility-scale battery storage system.&lt;/li&gt;&lt;li&gt;We have developed demand-response initiatives to help reduce costly peak demand.&amp;nbsp;&lt;/li&gt;&lt;li&gt;We are beginning full reviews of the &lt;em&gt;Electric Power Act and the Renewable Energy Act&amp;nbsp;&lt;/em&gt;with public consultations, and&lt;em&gt; &amp;nbsp;&lt;/em&gt;&lt;/li&gt;&lt;li&gt;We are reviewing the governance and decision-making structures of the PEI Energy Corporation.&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;We are also working with our Maritime neighbours to strengthen regional electricity planning and explore shared infrastructure investments that can improve reliability and help manage long-term costs.&lt;/p&gt;&lt;p&gt;These are not separate initiatives. They are part of a deliberate shift toward a more coordinated, transparent and forward-looking approach to electricity planning, that PEI needs and deserves.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Every dollar invested in our electricity system must be justified, every option carefully considered and every decision made with Islanders' long-term interests in mind. Our responsibility is to make sure we are not simply responding to the next challenge but planning ahead to meet it."&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media Contact:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;Rebecca Gass&lt;br /&gt;Department of Energy&amp;nbsp;&lt;br /&gt;&lt;a href="mailto:rjgass@gov.pe.ca"&gt;rjgass@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Arsenault</title>
+      <link>https://www.princeedwardisland.ca/en/employee/arsenault-madeline</link>
+      <guid isPermaLink="false">81924 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 18:12:00 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Arsenault&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;stevengallant&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T14:12:00-04:00" title="Friday, December 18, 2026 - 14:12"&gt;Fri, 12/18/2026 - 14:12&lt;/time&gt;
 &lt;/span&gt;
   &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
 
@@ -251,7 +418,7 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
       
 &lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Tree Improvement Foreman&lt;/span&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Bilingual Customer Services Representative&lt;/span&gt;
   &lt;/div&gt;
 
   &lt;/div&gt;
@@ -259,7 +426,7 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
   
     
       
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;Je parle français&lt;/div&gt;
       
   &lt;/div&gt;
 &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
@@ -268,8 +435,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       
 &lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
       &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Forests, Fish and Wildlife&lt;/div&gt;
+                    &lt;strong&gt;Transportation and Infrastructure&lt;/strong&gt;
+            &lt;div&gt;Access PEI Tignish&lt;/div&gt;
     &lt;/li&gt;
   &lt;/ul&gt;
 
@@ -284,6 +451,85 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
           &lt;div class="layout__region layout__region--second"&gt;
         
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Eastern District MSP Tender - 2027</title>
+      <link>https://www.princeedwardisland.ca/en/publication/eastern-district-msp-tender-2027</link>
+      <guid isPermaLink="false">81923 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Fri, 18 Dec 2026 15:05:53 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Eastern District MSP Tender - 2027&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T11:05:53-04:00" title="Friday, December 18, 2026 - 11:05"&gt;Fri, 12/18/2026 - 11:05&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/1e15/Eastern%20District%20MSP%20Tender%20-%202027.pdf"&gt;
+              &lt;span&gt;Eastern District MSP Tender - 2027.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
@@ -617,267 +863,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
   &lt;/div&gt;</description>
       <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Pharmacy Plus PEI adds assessment and treatment for ear and sinus conditions</title>
-      <link>https://www.princeedwardisland.ca/en/news/pharmacy-plus-pei-adds-assessment-and-treatment-for-ear-and-sinus-conditions</link>
-      <guid isPermaLink="false">81913 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 16:27:09 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Pharmacy Plus PEI adds assessment and treatment for ear and sinus conditions&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T12:27:09-04:00" title="Thursday, December 17, 2026 - 12:27"&gt;Thu, 12/17/2026 - 12:27&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="people standing in front of a pharmacy" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/039b/Pharmacy.jpeg.webp?itok=LT2yU1b1" width="1000" /&gt;
-
-  
-
-
-    &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Islanders can now receive assessment and treatment for common ear and sinus conditions at participating community pharmacies across the province.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Pharmacy Plus PEI program was recently expanded to include treatment for middle ear infections, swimmer's ear and sinus infections. While community pharmacies implement these services through the coming weeks, availability of assessments may vary by location. Depending on a patient’s symptoms and the severity or complexity of their condition, pharmacists may provide treatment or refer them to another health care provider for further evaluation and care.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Pharmacists are highly trained and trusted health care providers that have strong relationships with the people in their communities. By expanding Pharmacy Plus PEI, Islanders can receive care closer to home for common ear and sinus conditions, helping to ease pressure on primary care providers, walk-in clinics, and emergency departments across the province.”&lt;/p&gt;&lt;p&gt;- Minister of Health and Wellness Cory Deagle&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;This change builds on earlier expansions of pharmacist-delivered services, including the ability to assess and treat strep throat.&lt;/p&gt;&lt;p&gt;The PEI Pharmacy Association and the PEI College of Pharmacy continue to support the growing role of pharmacists in delivering accessible, community-based care across Prince Edward Island.&lt;/p&gt;&lt;p&gt;“The addition of common ear and sinus infections to the Pharmacy Plus Program will provide another solution for families who are in need of timely assessment and treatment of these often painful conditions,” said executive director of the PEI Pharmacy Association Erin MacKenzie.&lt;/p&gt;&lt;p&gt;As the regulator of pharmacy practice in the province, the PEI College of Pharmacy helps ensure pharmacists meet the education, competency, and professional standards required to provide safe patient care.&lt;/p&gt;&lt;p&gt;"The addition of the assessment of ear and sinus conditions to pharmacist scope of practice gives Islanders another option for care close to home. Pharmacists are trained to assess and safely treat these conditions, while recognizing when a patient needs a referral for further care,” said PEI College of Pharmacy registrar Michelle Wyand.&lt;/p&gt;&lt;p&gt;Pharmacy Plus PEI makes it easier for Islanders to access care by offering prescription renewals and treatment for 38 common ailments and conditions at participating community pharmacies.&lt;/p&gt;&lt;p&gt;Islanders are encouraged to connect with their local pharmacy to learn how to access the services available through the Pharmacy Plus PEI program.&amp;nbsp;&amp;nbsp;&lt;/p&gt;&lt;p&gt;For a complete listing of participating pharmacies and information about the program, visit&amp;nbsp;&lt;a href="https://pharmacypluspei.princeedwardisland.ca/"&gt;Pharmacy Plus PEI&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Maureen Coulter&lt;br /&gt;Department of Health and Wellness&lt;br /&gt;902-316-1323&lt;br /&gt;&lt;a href="mailto:maureencoulter@gov.pe.ca"&gt;maureencoulter@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Orders in Council December 10, 2026 (1178-1246)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-december-10-2026-1178-1246</link>
-      <guid isPermaLink="false">81911 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council December 10, 2026 (1178-1246)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T11:14:45-04:00" title="Thursday, December 17, 2026 - 11:14"&gt;Thu, 12/17/2026 - 11:14&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/7419/20261210truwww_0.pdf"&gt;
-              &lt;span&gt;20261210truwww.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Ordinan</title>
-      <link>https://www.princeedwardisland.ca/en/employee/ordinan-reymar</link>
-      <guid isPermaLink="false">81910 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Thu, 17 Dec 2026 13:38:29 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ordinan&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tlpeters&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T09:38:29-04:00" title="Thursday, December 17, 2026 - 09:38"&gt;Thu, 12/17/2026 - 09:38&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Wastewater Treatment Operator West &lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-subtitle"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base tw-mb-3"&gt;
-      &lt;span class="field__item text-base"&gt;250 Mill Road, Route 136 Woodstock&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                  &lt;div&gt;Environmental Industrial Services Inc&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Premier McLeod on the Enbridge Line 21 Pipeline</title>
-      <link>https://www.gov.nt.ca/en/newsroom/news/premier-mcleod-enbridge-line-21-pipeline</link>
-      <guid isPermaLink="false">9422 at https://www.gov.nt.ca</guid>
-      <pubDate>Wed, 26 Sep 2018 23:05:28 +0000</pubDate>
-      <description>&lt;div class="field field-name-body field-type-text-with-summary field-label-hidden"&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;p&gt;&lt;strong&gt;YELLOWKNIFE&lt;/strong&gt; - Premier Bob McLeod issued the following statement on the Enbridge Line 21 pipeline today:&lt;/p&gt;
-
-&lt;p&gt;“I was pleased to learn that operations have resumed for Enbridge’s Line 21 pipeline after almost 2 years of no activity.&lt;/p&gt;
-
-&lt;p&gt;"Resource development has, and will continue to be, the backbone of our economy and is central to ensuring a good source of middle class jobs and business opportunities. Our territory has mineral and petroleum resources and the development of those resources can have a transformative effect on our people and economy.&lt;/p&gt;
-
-&lt;p&gt;"Sustainable economic development is key to the future of Northerners. With a strong resource development base, we will be able to support diversification of our local economies into emerging and established sectors.&lt;/p&gt;
-
-&lt;p&gt;"On behalf of the Government of the Northwest Territories I’d like to offer my congratulations to Imperial Oil, Enbridge the town of Norman Wells and other partners for getting this pipeline back up and running. I know the efforts and economic impacts of the pipeline have already begun to take shape in the community and will be felt for years to come. ”&lt;/p&gt;
-
-&lt;p&gt; &lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Charlotte Digness&lt;/strong&gt;&lt;br /&gt;
-	Media and Communications Coordinator&lt;br /&gt;
-	Cabinet Communications and Protocol&lt;br /&gt;
-	Government of the Northwest Territories&lt;br /&gt;
-	Ph: 867-767-9140 ext. 11092&lt;br /&gt;
-	Email: &lt;a href="mailto:charlotte_digness@gov.nt.ca"&gt;charlotte_digness@gov.nt.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-type field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;News Type:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/news-type/media-statement"&gt;Media Statement&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="field field-name-field-news-department field-type-taxonomy-term-reference field-label-above"&gt;&lt;div class="field-label"&gt;Department:&amp;nbsp;&lt;/div&gt;&lt;div class="field-items"&gt;&lt;div class="field-item even"&gt;&lt;a href="https://www.gov.nt.ca/en/department/premier"&gt;Premier&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;ul class="links inline"&gt;&lt;li class="fr first last"&gt;&lt;a class="language-link" href="https://www.gov.nt.ca/fr/newsroom/le-premier-ministre-mcleod-se-r%C3%A9jouit-de-la-r%C3%A9ouverture-de-l%E2%80%99ol%C3%A9oduc-21-d%E2%80%99enbridge" xml:lang="fr"&gt;Français&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <source>Northwest Territories</source>
     </item>
 
   </channel>
