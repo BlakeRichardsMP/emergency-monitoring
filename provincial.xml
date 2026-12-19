@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:11:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:54:10 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -245,10 +245,10 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Weather (Issued)</title>
+      <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2800539966.2026-1</guid>
-      <pubDate>2026-12-18T20:08:42-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2547050424.2026-1</guid>
+      <pubDate>2026-12-19T02:27:40-00:00</pubDate>
       <description>Significant snowfall is possible. Locations: parts of Cape Breton. Potential snowfall amounts: 15 cm or more. Time span: beginning Sunday evening and tapering off Monday morning. Remarks: An... | Areas: Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
