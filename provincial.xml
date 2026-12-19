@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:08:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:17:15 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -236,6 +236,34 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>BE ALERT - YELLOW WATCH - WINTER STORM - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b26e9114a2940df66715c3e</guid>
+      <pubDate>2026-12-19T20:29:02.757Z</pubDate>
+      <description>Severe Winter Weather Warning | Yellow Watch - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions are possible due to:
+- Snow
+- Blowing snow
+
+
+An intensifying low pressure system will bring a period of prolonged snowfall and moderate to strong winds to Western Manitoba Monday and Tuesday.  
+
+Total snowfall amounts to be expected are in the 15 to 25 cm range by Tuesday end of day.  
+
+Moderate to strong easterly winds gusting 60 to 70 km/h will result in significantly reduced visibilities in falling and blowing snow primarily on Monday afternoon and evening.  Conditions will improve by monday night as winds ease.
+
+The winter storm watch may be upgraded to various weather warnings as the event nears and confidence increases.
+
+
+
+Roads and walkways may be difficult to navigate.
+
+Winter Storm Watches are issued when hazardous winter weather conditions are possible.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future | Merridale, Roblin, Manitoba</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
       <title>BE ALERT - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b255d069d0f0ce3ba2f1ba2</guid>
@@ -247,10 +275,75 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1669999052.2026-1</guid>
-      <pubDate>2026-12-19T14:47:17-00:00</pubDate>
-      <description>Significant snowfall is possible. Locations: Cape Breton. Potential snowfall amounts: 15 cm or more. Time span: beginning Sunday evening and tapering off Monday morning. Remarks: An intense area of... | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3533158247.2026-1</guid>
+      <pubDate>2026-12-19T19:37:07-00:00</pubDate>
+      <description>Significant snowfall is possible. Locations: Antigonish County, Guysborough County and Cape Breton. Potential snowfall amounts: 15 cm, with possibly 25 or more for parts of Cape Breton. Time span:... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Weather (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.4275524692.2026-1</guid>
+      <pubDate>2026-12-19T19:32:50-00:00</pubDate>
+      <description>Significant snowfall possible on Sunday. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: beginning Sunday morning and tapering to scattered... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>McLennan</title>
+      <link>https://www.princeedwardisland.ca/en/employee/mclennan-alan</link>
+      <guid isPermaLink="false">81929 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Sat, 19 Dec 2026 20:40:31 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;McLennan&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kmprajapati&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-19T16:40:31-04:00" title="Saturday, December 19, 2026 - 16:40"&gt;Sat, 12/19/2026 - 16:40&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Eastern Habitat Joint Venture Program Coordinator&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
+            &lt;div&gt;Fish and Wildlife&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -837,61 +930,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       
 &lt;div class="tw-text-dark tw-text-base"&gt;
       &lt;span class="field__item tw-text-xl"&gt;Acting Admininstrative Assistant&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                  &lt;div&gt;PEI Liquor Control Commission&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Ellsworth</title>
-      <link>https://www.princeedwardisland.ca/en/employee/ellsworth-alex</link>
-      <guid isPermaLink="false">81917 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 18 Dec 2026 00:51:50 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ellsworth&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T20:51:50-04:00" title="Thursday, December 17, 2026 - 20:51"&gt;Thu, 12/17/2026 - 20:51&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Acting Liquor Inspector&lt;/span&gt;
   &lt;/div&gt;
 
   &lt;/div&gt;
