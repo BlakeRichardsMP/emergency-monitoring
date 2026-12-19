@@ -5,14 +5,14 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:52:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:08:38 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
-      <link>https://www.alberta.ca/data/aea/cap/2026/12/18/2026-12-18T11_49_16-06_00=TownofStrathmore=15AC08FD-6C0A-4A76-B5E7-00867C0C555A.xml</link>
-      <guid isPermaLink="false">https://www.alberta.ca/data/aea/rss/2026-12-18T11_49_16-06_00=TownofStrathmore=15AC08FD-6C0A-4A76-B5E7-00867C0C555A</guid>
-      <pubDate>2026-12-18T11:49:16-06:00</pubDate>
-      <description>A break in the East Calgary Regional Waterline has disrupted the incoming water supply to Strathmore. This is the only water source into town. Reservoir levels are declining. All residents must conserve water to ensure enough supply remains for firefighting operations and essential services. 
+      <link>https://www.alberta.ca/data/aea/cap/2026/12/19/2026-12-19T09_34_13-06_00=TownofStrathmore=CDF0E6C2-FE8F-4158-BDCD-E2891DFB6DF1.xml</link>
+      <guid isPermaLink="false">https://www.alberta.ca/data/aea/rss/2026-12-19T09_34_13-06_00=TownofStrathmore=CDF0E6C2-FE8F-4158-BDCD-E2891DFB6DF1</guid>
+      <pubDate>2026-12-19T09:34:13-06:00</pubDate>
+      <description>A break in the East Calgary Regional Waterline has disrupted the incoming water supply to Strathmore. This is the only water source into town. Reservoir levels are declining. All residents must conserve water to ensure enough supply remains for firefighting operations and essential services.
 Area: (The Town of Strathmore has issued a Water Supply Alert.)</description>
       <source>Alberta</source>
     </item>
@@ -247,8 +247,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0535289547.2026-1</guid>
-      <pubDate>2026-12-19T08:47:55-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1669999052.2026-1</guid>
+      <pubDate>2026-12-19T14:47:17-00:00</pubDate>
       <description>Significant snowfall is possible. Locations: Cape Breton. Potential snowfall amounts: 15 cm or more. Time span: beginning Sunday evening and tapering off Monday morning. Remarks: An intense area of... | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
