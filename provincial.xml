@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:11:19 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -218,20 +218,11 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Freezing Rain (Updated)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1848592339.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245915368.2026-1</guid>
-      <pubDate>2026-12-18T22:55:54-00:00</pubDate>
-      <description>Freezing rain is occurring along a slow moving narrow band over Saskatoon. There has been reports of ice covered roads west of Saskatoon. Freezing rain warnings may need to be expanded east. Be... | Areas: City of Saskatoon, R.M. of Corman Park northeast of the Yellowhead Highway incl. Martensville Warman and Langham, R.M. of Corman Park southwest of the Yellowhead Highway | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
       <title>Freezing Rain (Cancelled)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1848592339.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2245915368.2026-2</guid>
-      <pubDate>2026-12-18T22:55:54-00:00</pubDate>
-      <description>R.M. of Vanscoy including Delisle Asquith and Vanscoy. | Areas: R.M. of Vanscoy including Delisle Asquith and Vanscoy | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2124233950.2026-1</guid>
+      <pubDate>2026-12-18T23:50:26-00:00</pubDate>
+      <description>Freezing rain is no longer expected. | Areas: City of Saskatoon, R.M. of Corman Park northeast of the Yellowhead Highway incl. Martensville Warman and Langham, R.M. of Aberdeen including Aberdeen | Level: advisory</description>
       <source>Saskatchewan</source>
     </item>
 
