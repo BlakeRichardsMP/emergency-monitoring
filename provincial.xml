@@ -5,14 +5,14 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:18:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:45:28 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
-      <link>https://www.alberta.ca/data/aea/cap/2026/12/19/2026-12-19T09_34_13-06_00=TownofStrathmore=CDF0E6C2-FE8F-4158-BDCD-E2891DFB6DF1.xml</link>
-      <guid isPermaLink="false">https://www.alberta.ca/data/aea/rss/2026-12-19T09_34_13-06_00=TownofStrathmore=CDF0E6C2-FE8F-4158-BDCD-E2891DFB6DF1</guid>
-      <pubDate>2026-12-19T09:34:13-06:00</pubDate>
-      <description>A break in the East Calgary Regional Waterline has disrupted the incoming water supply to Strathmore. This is the only water source into town. Reservoir levels are declining. All residents must conserve water to ensure enough supply remains for firefighting operations and essential services.
+      <link>https://www.alberta.ca/data/aea/cap/2026/12/20/2026-12-20T07_45_13-06_00=TownofStrathmore=6C385BEB-178F-448E-85D1-6869DDA66F6A.xml</link>
+      <guid isPermaLink="false">https://www.alberta.ca/data/aea/rss/2026-12-20T07_45_13-06_00=TownofStrathmore=6C385BEB-178F-448E-85D1-6869DDA66F6A</guid>
+      <pubDate>2026-12-20T07:45:13-06:00</pubDate>
+      <description>A break in the East Calgary Regional Waterline has disrupted the incoming water supply to Strathmore. This is the only water source into town. Reservoir levels are declining. All residents must continue to conserve water to ensure enough supply remains for firefighting operations and essential services.
 Area: (The Town of Strathmore has issued a Water Supply Alert.)</description>
       <source>Alberta</source>
     </item>
@@ -229,14 +229,42 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>BE ALERT - YELLOW WATCH - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b26e9114a2940df66715c3e</guid>
-      <pubDate>2026-12-20T09:12:48.110Z</pubDate>
+      <guid isPermaLink="false">6b27f1f727efb47badf88d14</guid>
+      <pubDate>2026-12-20T15:21:30.374Z</pubDate>
       <description>Severe Winter Weather Warning | Yellow Watch - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions are possible due to:
 - Snow
 - Blowing snow
 
 
-An intensifying low pressure system will bring a period of prolonged snowfall and moderate winds to Western Manitoba Monday afternoon into Tuesday.
+An intensifying low pressure system will bring a period of prolonged snowfall and moderate winds to Western Manitoba Monday evening into Tuesday.
+
+Total snowfall amounts to be expected are in the 15 to 25 cm range by Tuesday end of day.  
+
+Blowing snow may be an issue at times.
+
+The winter storm watch may be upgraded to various weather warnings as the event nears and confidence increases.
+
+
+
+Roads and walkways may be difficult to navigate.
+
+Winter Storm Watches are issued when hazardous winter weather conditions are possible.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW WATCH - WINTER STORM - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b26e9114a2940df66715c3e</guid>
+      <pubDate>2026-12-20T15:21:22.641Z</pubDate>
+      <description>Severe Winter Weather Warning | Yellow Watch - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions are possible due to:
+- Snow
+- Blowing snow
+
+
+An intensifying low pressure system will bring a period of prolonged snowfall and moderate winds to Western Manitoba Monday evening into Tuesday.
 
 Total snowfall amounts to be expected are in the 15 to 25 cm range by Tuesday end of day.  
 
@@ -264,20 +292,20 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Weather (Updated)</title>
+      <title>Snowfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1115793038.2026-1</guid>
-      <pubDate>2026-12-20T08:57:54-00:00</pubDate>
-      <description>Snowfall expected today. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: beginning this morning and tapering to scattered flurries overnight... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1479716021.2026-1</guid>
+      <pubDate>2026-12-20T14:46:42-00:00</pubDate>
+      <description>Total snowfall: 15 to 30 cm, except higher over the Highlands. Locations: Antigonish County, Guysborough County, and Cape Breton. Time span: beginning this afternoon and ending near noon Monday... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Snowfall (Issued)</title>
+      <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1296799569.2026-1</guid>
-      <pubDate>2026-12-20T08:54:56-00:00</pubDate>
-      <description>Total snowfall: 15 to 25 cm, except higher over the Highlands. Locations: Antigonish County, Guysborough County, and Cape Breton. Time span: beginning this afternoon and ending near noon Monday... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0308428928.2026-1</guid>
+      <pubDate>2026-12-20T14:45:56-00:00</pubDate>
+      <description>Snowfall expected today. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: today and tonight. Remarks: A band of snow associated with a deepening... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
