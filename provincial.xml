@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:57:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:23:31 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -218,15 +218,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Freezing Rain (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.1848592339.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2124233950.2026-1</guid>
-      <pubDate>2026-12-18T23:50:26-00:00</pubDate>
-      <description>Freezing rain is no longer expected. | Areas: City of Saskatoon, R.M. of Corman Park northeast of the Yellowhead Highway incl. Martensville Warman and Langham, R.M. of Aberdeen including Aberdeen | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
       <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
       <guid isPermaLink="false">2F7F3CF3-E3D1-4A26-A1FC-130FD9C683D4-1</guid>
@@ -275,19 +266,75 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3533158247.2026-1</guid>
-      <pubDate>2026-12-19T19:37:07-00:00</pubDate>
-      <description>Significant snowfall is possible. Locations: Antigonish County, Guysborough County and Cape Breton. Potential snowfall amounts: 15 cm, with possibly 25 or more for parts of Cape Breton. Time span:... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1160694510.2026-1</guid>
+      <pubDate>2026-12-20T02:21:30-00:00</pubDate>
+      <description>Significant snowfall is possible. Locations: Antigonish County, Guysborough County, and Cape Breton. Potential snowfall amounts: 15 cm, with possibly 25 or more for parts of Cape Breton. Time span:... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Weather (Issued)</title>
+      <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.4275524692.2026-1</guid>
-      <pubDate>2026-12-19T19:32:50-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3934491672.2026-1</guid>
+      <pubDate>2026-12-20T02:12:48-00:00</pubDate>
       <description>Significant snowfall possible on Sunday. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: beginning Sunday morning and tapering to scattered... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Kauzlarick</title>
+      <link>https://www.princeedwardisland.ca/en/employee/kauzlarick-adam</link>
+      <guid isPermaLink="false">81930 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Sun, 20 Dec 2026 04:20:58 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Kauzlarick&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;CDMURNAGHAN&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-20T00:20:58-04:00" title="Sunday, December 20, 2026 - 00:20"&gt;Sun, 12/20/2026 - 00:20&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Intern Building Official&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
+            &lt;div&gt;Inspection Services&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -875,61 +922,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       
 &lt;div class="tw-text-dark tw-text-base"&gt;
       &lt;span class="field__item tw-text-xl"&gt;Acting Director, Human Resources and Employee Wellness&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                  &lt;div&gt;PEI Liquor Control Commission&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Lambe</title>
-      <link>https://www.princeedwardisland.ca/en/employee/lambe-brodie</link>
-      <guid isPermaLink="false">81918 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 18 Dec 2026 00:53:10 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Lambe&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;bjones&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-17T20:53:10-04:00" title="Thursday, December 17, 2026 - 20:53"&gt;Thu, 12/17/2026 - 20:53&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Acting Admininstrative Assistant&lt;/span&gt;
   &lt;/div&gt;
 
   &lt;/div&gt;
