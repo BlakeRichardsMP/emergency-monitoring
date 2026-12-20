@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:45:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:48:18 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -292,20 +292,20 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
+      <title>Weather (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3319505659.2026-1</guid>
+      <pubDate>2026-12-20T19:46:02-00:00</pubDate>
+      <description>Snowfall expected today. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: today and tonight. Remarks: A band of snow associated with a deepening... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
       <title>Snowfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.1479716021.2026-1</guid>
       <pubDate>2026-12-20T14:46:42-00:00</pubDate>
       <description>Total snowfall: 15 to 30 cm, except higher over the Highlands. Locations: Antigonish County, Guysborough County, and Cape Breton. Time span: beginning this afternoon and ending near noon Monday... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Weather (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0308428928.2026-1</guid>
-      <pubDate>2026-12-20T14:45:56-00:00</pubDate>
-      <description>Snowfall expected today. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: today and tonight. Remarks: A band of snow associated with a deepening... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
