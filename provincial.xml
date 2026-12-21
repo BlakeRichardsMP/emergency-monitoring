@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:03:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:53:33 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -248,7 +248,7 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - YELLOW WATCH - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b27f1f727efb47badf88d14</guid>
-      <pubDate>2026-12-20T15:21:30.374Z</pubDate>
+      <pubDate>2026-12-21T06:51:19.964Z</pubDate>
       <description>Severe Winter Weather Warning | Yellow Watch - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions are possible due to:
 - Snow
 - Blowing snow
@@ -276,7 +276,7 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <title>BE ALERT - YELLOW WATCH - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b26e9114a2940df66715c3e</guid>
-      <pubDate>2026-12-20T15:21:22.641Z</pubDate>
+      <pubDate>2026-12-21T06:51:17.937Z</pubDate>
       <description>Severe Winter Weather Warning | Yellow Watch - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions are possible due to:
 - Snow
 - Blowing snow
@@ -310,20 +310,20 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Snowfall (Updated)</title>
+      <title>Weather (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3375153572.2026-1</guid>
-      <pubDate>2026-12-20T19:47:44-00:00</pubDate>
-      <description>Total snowfall: 15 to 30 cm, possibly higher over the Highlands. Locations: Antigonish County, Guysborough County, and Cape Breton. Time span: ending near noon Monday. Ending later Monday afternoon... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3644441406.2026-1</guid>
+      <pubDate>2026-12-21T07:11:45-00:00</pubDate>
+      <description>Weather | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Weather (Updated)</title>
+      <title>Snowfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3319505659.2026-1</guid>
-      <pubDate>2026-12-20T19:46:02-00:00</pubDate>
-      <description>Snowfall expected today. Locations: portions of mainland Nova Scotia. Potential snowfall amounts: 10 cm or more. Time span: today and tonight. Remarks: A band of snow associated with a deepening... | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3577040403.2026-1</guid>
+      <pubDate>2026-12-21T02:38:20-00:00</pubDate>
+      <description>Total snowfall: 15 to 30 cm, possibly higher over the Highlands. Locations: Antigonish County, Guysborough County, and Cape Breton. Time span: ending near noon Monday. Ending later Monday afternoon... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
