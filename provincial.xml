@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:39:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:02:15 +0000</lastBuildDate>
 
     <item>
       <title>This is an Alberta Emergency Alert.</title>
@@ -247,46 +247,46 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>BE ALERT - YELLOW WARNING - SNOWFALL - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b28f364aab6d8e490452676</guid>
-      <pubDate>2026-12-21T09:37:38.887Z</pubDate>
-      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall, with total amounts of 10 to 20 cm is expected.
-
-Heavy snow expected Monday afternoon to Tuesday .
-
-A winter storm will hit southwestern Manitoba on Monday.  Snow, heavy at times, will move into western parts of the province on Monday afternoon. The heavy snow is expected to subside Tuesday.
-
-Blowing snow is expected in some parts of the warning area primarily for Monday evening as wind gusting up to 60 km/h combine with falling heavy snow.
-
-By the time snow ends Tuesday afternoon, 15 to 25 cm of snow will have fallen. Higher local amounts are possible over the Manitoba Parkland Region.
-
-
-
-Travel will likely be challenging. Visibility will likely be reduced at times.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future | Merridale, Roblin, Manitoba</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
-      <title>BE ALERT - YELLOW WARNING - SNOWFALL - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b28f3630839d322e7f1559c</guid>
-      <pubDate>2026-12-21T09:37:36.910Z</pubDate>
-      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall, with total amounts of 10 to 20 cm is expected.
+      <pubDate>2026-12-21T18:51:55.278Z</pubDate>
+      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall, with total amounts of 15 to 25 cm is expected.
 
-Heavy snow expected Monday afternoon to Tuesday .
+Heavy snow expected through Tuesday .
 
-A winter storm will hit southwestern Manitoba on Monday.  Snow, heavy at times, will move into western parts of the province on Monday afternoon. The heavy snow is expected to subside Tuesday.
+A winter storm will hit southwestern Manitoba today and tomorrow  Snow, heavy at times, has moved into western parts of the province and is expected to subside Tuesday.
 
-Blowing snow is expected in some parts of the warning area primarily for Monday evening as wind gusting up to 60 km/h combine with falling heavy snow.
+Blowing snow is expected in some parts of the warning area, primarily this evening, as winds gusting up to 60 km/h will combine with falling heavy snow.
 
-By the time snow ends Tuesday afternoon, 15 to 25 cm of snow will have fallen. Higher local amounts are possible over the Manitoba Parkland Region.
+By the time snow ends Tuesday afternoon, 15 to 25 cm of snow will have fallen. Higher local amounts are possible over the Parkland Region.
 
 
 
 Travel will likely be challenging. Visibility will likely be reduced at times.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW WARNING - SNOWFALL - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b28f364aab6d8e490452676</guid>
+      <pubDate>2026-12-21T18:51:53.047Z</pubDate>
+      <description>Blizzard Warning | Yellow Warning - Snowfall - In Effect | &lt;p&gt;Snowfall, with total amounts of 15 to 25 cm is expected.
+
+Heavy snow expected through Tuesday .
+
+A winter storm will hit southwestern Manitoba today and tomorrow  Snow, heavy at times, has moved into western parts of the province and is expected to subside Tuesday.
+
+Blowing snow is expected in some parts of the warning area, primarily this evening, as winds gusting up to 60 km/h will combine with falling heavy snow.
+
+By the time snow ends Tuesday afternoon, 15 to 25 cm of snow will have fallen. Higher local amounts are possible over the Parkland Region.
+
+
+
+Travel will likely be challenging. Visibility will likely be reduced at times.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future | Merridale, Roblin, Manitoba</description>
       <source>Manitoba</source>
     </item>
 
@@ -300,20 +300,20 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Snowfall (Cancelled)</title>
+      <title>Weather (Issued)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2237219638.2026-1</guid>
-      <pubDate>2026-12-21T14:33:48-00:00</pubDate>
-      <description>Inverness County - south of Mabou. | Areas: Inverness County - south of Mabou | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2695771520.2026-1</guid>
+      <pubDate>2026-12-21T20:19:22-00:00</pubDate>
+      <description>Heavy rain and strong southerly winds expected Thursday night and Friday. Locations: western Nova Scotia Time span: beginning in the evening on Christmas Eve and extending into Christmas Day... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Snowfall (Updated)</title>
+      <title>Snowfall (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2237219638.2026-2</guid>
-      <pubDate>2026-12-21T14:33:48-00:00</pubDate>
-      <description>Additional snowfall: 2 to 5 cm except 15 or more over the Highlands. Locations: northern Cape Breton. Time span: Scattered flurries are expected in most coastal areas. Accumulating snow will... | Areas: Inverness County - Mabou and north, Victoria County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3784236792.2026-1</guid>
+      <pubDate>2026-12-21T19:55:35-00:00</pubDate>
+      <description>Significant snowfall is no longer expected. | Areas: Inverness County - Mabou and north, Victoria County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
@@ -324,6 +324,95 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <pubDate>2026-12-21T07:11:45-00:00</pubDate>
       <description>Weather | Areas: Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Red Tape 24-Month Burden Reduction Report (2024–2026)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/red-tape-24-month-burden-reduction-report-2024-2026</link>
+      <guid isPermaLink="false">81934 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Mon, 21 Dec 2026 18:39:01 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Red Tape 24-Month Burden Reduction Report (2024–2026)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jklorch&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-21T14:39:01-04:00" title="Monday, December 21, 2026 - 14:39"&gt;Mon, 12/21/2026 - 14:39&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Report&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/a657/RedTape_24-Month%20Burden%20Reduction%20Report.pdf"&gt;
+              &lt;span&gt;RedTape_24-Month Burden Reduction Report.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -981,85 +1070,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     
           &lt;div class="layout__region layout__region--second"&gt;
         
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Eastern District MSP Tender - 2027</title>
-      <link>https://www.princeedwardisland.ca/en/publication/eastern-district-msp-tender-2027</link>
-      <guid isPermaLink="false">81923 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Fri, 18 Dec 2026 15:05:53 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Eastern District MSP Tender - 2027&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kfarrar&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-18T11:05:53-04:00" title="Friday, December 18, 2026 - 11:05"&gt;Fri, 12/18/2026 - 11:05&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/1e15/Eastern%20District%20MSP%20Tender%20-%202027.pdf"&gt;
-              &lt;span&gt;Eastern District MSP Tender - 2027.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
