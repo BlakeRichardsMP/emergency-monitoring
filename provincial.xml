@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:02:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:41:19 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -208,15 +208,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Winter Storm (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0895878719.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3119391461.2026-1</guid>
-      <pubDate>2026-12-22T19:32:13-00:00</pubDate>
-      <description>Winter storm conditions are no longer expected. | Areas: R.M. of Hudson Bay including Shoal Lake and Red Earth Reserves, R.M. of Hudson Bay including Hudson Bay and Reserve, R.M. of Porcupine including Porcupine Plain and Weekes, R.M. of Hazel Dell including Lintlaw and Hazel Dell, R.M. of Preeceville including Preeceville and Sturgis, R.M. of Invermay including Invermay and Rama, R.M. of Buchanan including Buchanan Amsterdam and Tadmore, R.M. of Insinger including Theodore and Sheho, R.M. of Good Lake including Canora and Good Spirit Lake Prov. Park, R.M. of Keys including The Key Res., R.M. of St Philips including Pelly and St Philips, R.M. of Sliding Hills including Veregin Mikado and Hamton, R.M. of Cote including Kamsack Togo and Duck Mountain Prov. Park, R.M. of Clayton including Norquay Stenen and Swan Plain, R.M. of Livingston including Arran, City of Saskatoon, R.M. of Meeting Lake, R.M. of Leask including Leask Mistawasis Res. and Parkside, R.M. of Duck Lake including Duck Lake and Beardy's Res., R.M. of Garden River including Meath Park and Albertville, City of Prince Albert, R.M. of Prince Albert including Davis, R.M. of Birch Hills including Muskoday Res., R.M. of St Louis including One Arrow Res. and Domremy, R.M. of Torch River including Choiceland and White Fox, R.M. of Nipawin including Nipawin Aylsham and Pontrilas, R.M. of Moose Range including Carrot River and Tobin Lake, R.M. of Kinistino including Kinistino and James Smith Res., R.M. of Invergordon including Yellow Creek and Tarnopol, R.M. of Flett's Springs including Beatty Ethelton and Pathlow, R.M. of Three Lakes including Middle Lake and St Benedict, R.M. of Lake Lenore including St. Brieux, R.M. of Willow Creek including Gronlid and Fairy Glen, R.M. of Connaught including Ridgedale and New Osgoode, R.M. of Star City including Melfort and Star City, R.M. of Tisdale including Tisdale Eldersley and Sylvania, R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Arborfield including Arborfield and Zenon Park, R.M. of Bjorkdale including Greenwater Lake Prov. Park, R.M. of Redberry including Hafford and Krydor, R.M. of Blaine Lake including Blaine Lake, R.M. of Great Bend including Radisson and Borden, R.M. of Laird including Waldheim Hepburn and Laird, R.M. of Rosthern including Rosthern Hague and Carlton, R.M. of Eagle Creek including Arelee and Sonningdale, R.M. of Perdue including Perdue and Kinley, R.M. of Vanscoy including Delisle Asquith and Vanscoy, R.M. of Corman Park northeast of the Yellowhead Highway incl. Martensville Warman and Langham, R.M. of Corman Park southwest of the Yellowhead Highway, R.M. of Aberdeen including Aberdeen, R.M. of Fish Creek including Alvena, R.M. of Hoodoo including Wakaw and Cudworth, R.M. of Grant including Vonda Prud'homme and Smuts, R.M. of Bayne including Bruno Peterson and Dana, R.M. of Colonsay including Colonsay and Meacham, R.M. of Viscount including Viscount and Plunkett, R.M. of Blucher including Allan Clavet Bradwell and Elstow, R.M. of Humboldt including Humboldt Carmel and Fulda, R.M. of St Peter including Muenster and Lake Lenore, R.M. of Wolverine including Burr, R.M. of Leroy including Leroy, R.M. of Spalding including Spalding, R.M. of Ponass Lake including Rose Valley Fosston and Nora, R.M. of Lakeside including Watson and Quill Lake, R.M. of Lakeview including Wadena and Clair, R.M. of Usborne including Lanigan Drake and Guernsey, R.M. of Prairie Rose including Jansen and Esk, R.M. of Wreford including Nokomis and Venn, R.M. of Mount Hope including Semans, R.M. of Last Mountain Valley including Govan and Duval, R.M. of Big Quill including Wynyard Dafoe and Kandahar, R.M. of Elfros including Elfros Leslie and Mozart, R.M. of Kutawa including Raymore Punnichy and Poorman Res., R.M. of Emerald including Wishart and Bankend, R.M. of Touchwood including Serath and Touchwood Hills Prov. Park, R.M. of Kellross including Kelliher and Lestock, R.M. of Kelvington including Yellowquill Res., R.M. of Sasman including Margo Kylemore and Nut Mountain, R.M. of Foam Lake including Foam Lake and Fishing Lake Res., R.M. of Ituna Bon Accord including Ituna and Hubbard | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
       <title>Drinking Water (Updated)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/3A213888-59E9-472C-89D5-D62FB6ABFE5C</link>
       <guid isPermaLink="false">2F7F3CF3-E3D1-4A26-A1FC-130FD9C683D4-1</guid>
@@ -226,11 +217,11 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>BE ALERT - YELLOW WARNING - WINTER STORM - IN EFFECT</title>
+      <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-23T11:27:03.346Z</pubDate>
-      <description>Severe Winter Weather Warning | Yellow Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm beginning this afternoon and continuing into Friday.
+      <pubDate>2026-12-23T16:01:07.983Z</pubDate>
+      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm beginning this afternoon and continuing into Friday.
 
 What:
 Total snowfall of 30 to 50 cm.
@@ -241,13 +232,13 @@ When:
 Beginning this afternoon and continuing into Friday.
 
 Additional information:
-There is still uncertainty with the track of this system, which could affect the total snowfall amounts.
+The worst conditions are expected from late tonight into Friday. Snow may continue into Saturday, but should become lighter.
 
 
 
-Travel will likely be hazardous. Visibility will likely be suddenly reduced to near-zero at times.
+Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times.
 
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour</description>
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
       <source>Manitoba</source>
     </item>
 
@@ -295,10 +286,80 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     <item>
       <title>Weather (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0916175505.2026-1</guid>
-      <pubDate>2026-12-23T09:17:54-00:00</pubDate>
-      <description>Heavy rain and strong southerly winds expected Christmas Day. Potential rainfall: 30 to 50 mm, possibly higher over western Nova Scotia. Potential wind gusts: southerly 80 to 110 km/h. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3178268026.2026-1</guid>
+      <pubDate>2026-12-23T20:00:08-00:00</pubDate>
+      <description>Heavy rain and strong southerly winds expected Christmas Day. Potential rainfall: 30 to 50 mm, possibly higher over western Nova Scotia. Potential wind gusts: southerly 80 to 100 km/h. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3692744904.2026-1</guid>
+      <pubDate>2026-12-23T19:49:54-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning until Friday evening. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay... | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>New measures strengthen protections for foreign workers in Prince Edward Island</title>
+      <link>https://www.princeedwardisland.ca/en/news/new-measures-strengthen-protections-for-foreign-workers-in-prince-edward-island</link>
+      <guid isPermaLink="false">81939 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 23 Dec 2026 14:40:15 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;New measures strengthen protections for foreign workers in Prince Edward Island&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;ddgillis&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-23T10:40:15-04:00" title="Wednesday, December 23, 2026 - 10:40"&gt;Wed, 12/23/2026 - 10:40&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;On January 31, new measures to strengthen protections for foreign workers in Prince Edward will come into effect.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Phase 2 of the Temporary Foreign Worker Protection Act establishes mandatory registration for employers and introduces additional measures to ensure compliance with the law. Developed through public consultation, these regulations help enhance protection for foreign workers, improve transparency, and increase accountability for employers and recruiters operating in the province.&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&amp;nbsp;“Prince Edward Island is committed to making sure every worker, no matter where they come from, is treated fairly and has access to safe and transparent employment opportunities. Temporary foreign workers play an important role in communities and workplaces across the Island. These new measures strengthen protections for workers while ensuring employers and recruiters are held to clear and consistent standards. Together, they help create a fair, transparent and accountable system for everyone involved.”&lt;/p&gt;&lt;p&gt;-Minister of Workforce and Advanced Learning Jenn Redmond&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Under the new requirements, employers who recruit or employ foreign nationals in Prince Edward Island must obtain a provincial certificate of registration, unless an exemption applies. The registry will help the province identify employers who hire foreign nationals, better understand recruitment practices, verify the use of licensed recruiters, and make sure employers are following provincial employment laws.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Phase 2 also introduces employer recordkeeping requirements and administrative penalties for violations of the Act. These changes will improve the province's ability to monitor recruitment and employment practices and respond when the rules are not followed.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The employer registration requirement takes effect on January 31, 2027. Employers who are required to register will have until April 1, 2027, to do so. Information about how to register and any applicable exemptions is available&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;at&amp;nbsp;&lt;a href="https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/information-for-employers-of-foreign-workers"&gt;Information for Employers of Foreign Workers&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Temporary Foreign Worker Protection Act was introduced in two phases. Phase 1 took effect on April 1, 2025, requiring recruiters of foreign workers in Prince Edward Island to be licensed and increasing oversight of the recruitment industry. With Phase 2 now proclaimed, the Act is fully in force.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contac&lt;/strong&gt;t:&lt;br /&gt;Emily Blue&lt;br /&gt;Executive Council Office&lt;br /&gt;&lt;a href="mailto:emblue@gov.pe.ca"&gt;emblue@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -944,62 +1005,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       &lt;li&gt;
                     &lt;strong&gt;Land and Environment&lt;/strong&gt;
             &lt;div&gt;Inspection Services&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>McLennan</title>
-      <link>https://www.princeedwardisland.ca/en/employee/mclennan-alan</link>
-      <guid isPermaLink="false">81929 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Sat, 19 Dec 2026 20:40:31 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;McLennan&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;kmprajapati&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-19T16:40:31-04:00" title="Saturday, December 19, 2026 - 16:40"&gt;Sat, 12/19/2026 - 16:40&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Eastern Habitat Joint Venture Program Coordinator&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Fish and Wildlife&lt;/div&gt;
     &lt;/li&gt;
   &lt;/ul&gt;
 
