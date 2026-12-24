@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:50:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:28:12 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,16 +217,41 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
+      <pubDate>2026-12-24T20:21:47.558Z</pubDate>
+      <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with very poor visibility in snow and blowing snow are expected.
+
+Blizzard conditions continue in Churchill.
+
+Hazards: 70-80 km/h wind gusts, up to 10 cm of snowfall, near-zero visibility.
+
+Timing:  Continuing through to Saturday morning.
+
+Strong northeasterly winds, gusting as high as 80 km/h, combined with falling snow, will lead to blizzard conditions for Churchill.  The snow and strong winds will begin this evening, lasting through Friday, and ending Saturday morning. 10 cm of additional snowfall is expected between this evening and Saturday morning.
+
+
+
+Travel will be dangerous and likely impossible due to near-zero visibility.
+
+Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Extreme - extraordinary threat | Future - act in near future</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-24T11:11:54.821Z</pubDate>
+      <pubDate>2026-12-24T17:01:46.202Z</pubDate>
       <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm continues.
 
 What:
 Total snowfall of 30 to 50 cm.
 Strong wind gusts up to 70 km/h.
-Significantly reduced visibility in heavy snow and blowing snow.
+Near zero visibility in heavy snow and blowing snow.
 
 When:
 Continuing into Friday.
@@ -243,31 +268,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
-      <pubDate>2026-12-24T09:26:34.120Z</pubDate>
-      <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with very poor visibility in snow and blowing snow are expected.
-
-Blizzard conditions will begin this evening in Churchill.
-
-Hazards: 70-80 km/h wind gusts, up to 10 cm of snowfall, near-zero visibility.
-
-Timing:  This evening through to Saturday morning.
-
-Strong northeasterly winds, gusting as high as 80 km/h, combined with falling snow, will lead to blizzard conditions for Churchill.  The snow and strong winds will begin this evening, lasting through Friday, and ending Saturday morning. 10 cm of additional snowfall is expected between this evening and Saturday morning.
-
-
-
-Travel will be dangerous and likely impossible due to near-zero visibility.
-
-Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Extreme - extraordinary threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
       <title>BE ALERT - SPECIAL ICE ALERT ISSUED BY HYDROLOGIC FORECAST CENTRE</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b255d069d0f0ce3ba2f1ba2</guid>
@@ -277,55 +277,10 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Rainfall (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3848422224.2026-1</guid>
-      <pubDate>2026-12-24T14:41:59-00:00</pubDate>
-      <description>Rain, at times heavy, is expected for Christmas Day. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm. Time span: beginning late tonight until Friday night. Remarks: Rainfall... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2162722646.2026-1</guid>
-      <pubDate>2026-12-24T14:40:27-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay St. Lawrence. Secure... | Areas: Inverness County - Mabou and north | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0890830593.2026-1</guid>
-      <pubDate>2026-12-24T14:40:23-00:00</pubDate>
-      <description>Strong winds are expected for Christmas Day. Locations: western and central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h. Time span: overnight tonight until Friday evening. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1813807810.2026-1</guid>
-      <pubDate>2026-12-24T14:38:27-00:00</pubDate>
-      <description>Damaging winds are expected. Strong winds are expected for Christmas Day. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h. Time span: Friday morning until late Friday... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Coastal Flooding (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0168670714.2026-1</guid>
-      <pubDate>2026-12-24T14:36:53-00:00</pubDate>
-      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Higher than normal water levels Locations: South facing coastlines extending from... | Areas: Coastline of Halifax Metro and Halifax County West, Coastline of Lunenburg County, Coastline of Queens County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
       <title>High Water Level (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2264210549.2026-1</guid>
-      <pubDate>2026-12-24T14:35:23-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1062117537.2026-1</guid>
+      <pubDate>2026-12-24T20:20:48-00:00</pubDate>
       <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Very large waves - Very high tides - Higher than normal water levels Locations: South-facing... | Areas: Grand Manan, Lurcher - eastern half, Southwestern Shore - eastern half, Southwestern Shore - western half | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
@@ -333,9 +288,54 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     <item>
       <title>Coastal Flooding (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1592015273.2026-1</guid>
-      <pubDate>2026-12-24T14:34:15-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3434046617.2026-1</guid>
+      <pubDate>2026-12-24T20:11:24-00:00</pubDate>
+      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Higher than normal water levels Locations: South facing coastlines extending from... | Areas: Coastline of Halifax Metro and Halifax County West, Coastline of Lunenburg County, Coastline of Queens County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Coastal Flooding (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1649122783.2026-1</guid>
+      <pubDate>2026-12-24T20:08:24-00:00</pubDate>
       <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Very high tides - Higher than normal water levels Locations: South facing... | Areas: Coastline of Shelburne County, Coastline of Yarmouth County, Coastline of Digby County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2526880829.2026-1</guid>
+      <pubDate>2026-12-24T19:37:17-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay St. Lawrence. Secure... | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1808311153.2026-1</guid>
+      <pubDate>2026-12-24T19:36:47-00:00</pubDate>
+      <description>Damaging winds are expected. Strong winds are expected for Christmas Day. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h. Time span: Friday morning until late Friday... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0658459322.2026-1</guid>
+      <pubDate>2026-12-24T19:35:29-00:00</pubDate>
+      <description>Strong winds are expected for Christmas Day. Locations: western and central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h. Time span: overnight tonight until Friday evening. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Rainfall (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1993107222.2026-1</guid>
+      <pubDate>2026-12-24T19:33:23-00:00</pubDate>
+      <description>Rain, at times heavy, is expected for Christmas Day. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm. Time span: beginning late tonight until Friday night. Remarks: Rainfall... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
