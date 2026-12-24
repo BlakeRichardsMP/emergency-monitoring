@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:50:31 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -220,8 +220,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-23T21:20:09.734Z</pubDate>
-      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm beginning tonight and continuing into Friday.
+      <pubDate>2026-12-24T11:11:54.821Z</pubDate>
+      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm continues.
 
 What:
 Total snowfall of 30 to 50 cm.
@@ -229,10 +229,10 @@ Strong wind gusts up to 70 km/h.
 Significantly reduced visibility in heavy snow and blowing snow.
 
 When:
-Beginning tonight and continuing into Friday.
+Continuing into Friday.
 
 Additional information:
-The worst conditions are expected from late tonight into Friday. Snow may continue into Saturday, but should become lighter.
+Snow will continue today. Strong winds will develop this evening and continue into Friday, significantly reducing visibility in blowing snow. Snow may continue into Saturday, but should become lighter.
 
 
 
@@ -246,18 +246,16 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
-      <pubDate>2026-12-23T21:08:04.677Z</pubDate>
+      <pubDate>2026-12-24T09:26:34.120Z</pubDate>
       <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with very poor visibility in snow and blowing snow are expected.
 
-Blizzard conditions will begin Thursday evening in Churchill due to an intense low pressure system over Hudson Bay.
+Blizzard conditions will begin this evening in Churchill.
 
-Hazards: 70-80 km/h wind gusts, Up to 10 cm additional snowfall, near-zero visibility.
+Hazards: 70-80 km/h wind gusts, up to 10 cm of snowfall, near-zero visibility.
 
-Timing:  Thursday through to Saturday morning.
+Timing:  This evening through to Saturday morning.
 
-Strong to severe northeasterly winds, gusting 70-80 km/h, combined with falling snow will lead to blizzard conditions for Churchill.  The snow and strong winds will accompany each other, beginning Thursday evening, lasting through Friday, and ending Saturday morning. 10 cm of additional snowfall is expected between Thursday evening and Saturday morning.
-
-Blizzard conditions are expected to last for 24 to 36 hours before tapering off Saturday morning.
+Strong northeasterly winds, gusting as high as 80 km/h, combined with falling snow, will lead to blizzard conditions for Churchill.  The snow and strong winds will begin this evening, lasting through Friday, and ending Saturday morning. 10 cm of additional snowfall is expected between this evening and Saturday morning.
 
 
 
@@ -279,21 +277,245 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Weather (Updated)</title>
+      <title>Rainfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2082106094.2026-1</guid>
-      <pubDate>2026-12-24T01:45:37-00:00</pubDate>
-      <description>Heavy rain and strong southerly winds expected Christmas Day. Potential rainfall: 30 to 50 mm, possibly higher over western Nova Scotia. Potential wind gusts: southerly 80 to 100 km/h. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3848422224.2026-1</guid>
+      <pubDate>2026-12-24T14:41:59-00:00</pubDate>
+      <description>Rain, at times heavy, is expected for Christmas Day. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm. Time span: beginning late tonight until Friday night. Remarks: Rainfall... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.4014399658.2026-1</guid>
-      <pubDate>2026-12-24T01:28:11-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning until Friday evening. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay... | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2162722646.2026-1</guid>
+      <pubDate>2026-12-24T14:40:27-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay St. Lawrence. Secure... | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0890830593.2026-1</guid>
+      <pubDate>2026-12-24T14:40:23-00:00</pubDate>
+      <description>Strong winds are expected for Christmas Day. Locations: western and central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h. Time span: overnight tonight until Friday evening. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1813807810.2026-1</guid>
+      <pubDate>2026-12-24T14:38:27-00:00</pubDate>
+      <description>Damaging winds are expected. Strong winds are expected for Christmas Day. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h. Time span: Friday morning until late Friday... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Coastal Flooding (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0168670714.2026-1</guid>
+      <pubDate>2026-12-24T14:36:53-00:00</pubDate>
+      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Higher than normal water levels Locations: South facing coastlines extending from... | Areas: Coastline of Halifax Metro and Halifax County West, Coastline of Lunenburg County, Coastline of Queens County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>High Water Level (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2264210549.2026-1</guid>
+      <pubDate>2026-12-24T14:35:23-00:00</pubDate>
+      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Very large waves - Very high tides - Higher than normal water levels Locations: South-facing... | Areas: Grand Manan, Lurcher - eastern half, Southwestern Shore - eastern half, Southwestern Shore - western half | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Coastal Flooding (Updated)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1592015273.2026-1</guid>
+      <pubDate>2026-12-24T14:34:15-00:00</pubDate>
+      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Very high tides - Higher than normal water levels Locations: South facing... | Areas: Coastline of Shelburne County, Coastline of Yarmouth County, Coastline of Digby County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Weather (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3692114307.2026-1</guid>
+      <pubDate>2026-12-24T09:42:54-00:00</pubDate>
+      <description>Weather | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Premier Lantz confirms Santa’s arrival plans for PEI</title>
+      <link>https://www.princeedwardisland.ca/en/news/premier-lantz-confirms-santas-arrival-plans-for-pei</link>
+      <guid isPermaLink="false">81942 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 24 Dec 2026 14:33:15 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Premier Lantz confirms Santa’s arrival plans for PEI&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-24T10:33:15-04:00" title="Thursday, December 24, 2026 - 10:33"&gt;Thu, 12/24/2026 - 10:33&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="Santa" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/91fd/Santa%201.jpg.webp?itok=h3ErjF2X" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Premier Rob Lantz issued the following statement after speaking with Santa Claus ahead of his Christmas Eve travels:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“Earlier this morning, I spoke with Santa Claus as he made his final preparations for his Christmas Eve journey. He assured me that the sleigh is packed, the reindeer are ready and he is looking forward to visiting Prince Edward Island tonight.&lt;/p&gt;&lt;p&gt;Santa shared that Mrs. Claus read Carley Fortune’s &lt;em&gt;This Summer Will Be Different&lt;/em&gt; earlier this year and was particularly excited to learn that Netflix had been filming on Prince Edward Island this summer. He tells me she’s been talking about an Island vacation ever since.&amp;nbsp;&lt;/p&gt;&lt;p&gt;After years of visiting the Island in December, Santa admitted he wouldn’t mind seeing our red sand beaches, enjoying some of our world-renowned shellfish, seafood and produce in the summer. I assured him that he and Mrs. Claus would be more than welcome.&lt;/p&gt;&lt;p&gt;Santa expressed how much he looks forward to visiting Island homes and shared his excitement about the warm welcome he always receives here. He asked me to thank Island children for leaving out his favourite treats and to wish Islanders a very merry Christmas.&lt;/p&gt;&lt;p&gt;As Santa begins his travels, I want to extend my warmest holiday wishes to all Islanders. May your Christmas be filled with joy, and may the holiday season bring happiness to you and your loved ones.”&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Sydney Gallant&lt;br /&gt;Office of the Premier&lt;br /&gt;&lt;a href="mailto:sydngallant@gov.pe.ca"&gt;sydngallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Fisheries, Rural Development and Tourism Annual Report 2025-26</title>
+      <link>https://www.princeedwardisland.ca/en/publication/fisheries-rural-development-and-tourism-annual-report-2025-26</link>
+      <guid isPermaLink="false">81941 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 24 Dec 2026 13:47:28 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Fisheries, Rural Development and Tourism Annual Report 2025-26&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;frcaron&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-24T09:47:28-04:00" title="Thursday, December 24, 2026 - 09:47"&gt;Thu, 12/24/2026 - 09:47&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Annual Report&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/3695/Fisheries%2C%20Rural%20Developmand%20and%20Tourism%20Annual%20Report%202025-26.pdf"&gt;
+              &lt;span&gt;Fisheries, Rural Developmand and Tourism Annual Report 2025-26.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -809,184 +1031,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       
   &lt;/div&gt;
 &lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Orders in Council December 16, 2026 (1257)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-december-16-2026-1257</link>
-      <guid isPermaLink="false">81932 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Mon, 21 Dec 2026 15:24:32 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council December 16, 2026 (1257)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-21T11:24:32-04:00" title="Monday, December 21, 2026 - 11:24"&gt;Mon, 12/21/2026 - 11:24&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/d811/20261216truwww.pdf"&gt;
-              &lt;span&gt;20261216truwww.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Orders in Council December 15, 2026 (1247-1256)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/orders-in-council-december-15-2026-1247-1256</link>
-      <guid isPermaLink="false">81931 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Mon, 21 Dec 2026 15:23:17 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orders in Council December 15, 2026 (1247-1256)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tamperry&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-21T11:23:17-04:00" title="Monday, December 21, 2026 - 11:23"&gt;Mon, 12/21/2026 - 11:23&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Orders in Council&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/97b8/20261215truwww.pdf"&gt;
-              &lt;span&gt;20261215truwww.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
   
     
       
