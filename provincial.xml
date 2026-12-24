@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:41:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:52:41 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -220,8 +220,8 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-23T16:01:07.983Z</pubDate>
-      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm beginning this afternoon and continuing into Friday.
+      <pubDate>2026-12-23T21:20:09.734Z</pubDate>
+      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm beginning tonight and continuing into Friday.
 
 What:
 Total snowfall of 30 to 50 cm.
@@ -229,7 +229,7 @@ Strong wind gusts up to 70 km/h.
 Significantly reduced visibility in heavy snow and blowing snow.
 
 When:
-Beginning this afternoon and continuing into Friday.
+Beginning tonight and continuing into Friday.
 
 Additional information:
 The worst conditions are expected from late tonight into Friday. Snow may continue into Saturday, but should become lighter.
@@ -239,6 +239,33 @@ The worst conditions are expected from late tonight into Friday. Snow may contin
 Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
+      <pubDate>2026-12-23T21:08:04.677Z</pubDate>
+      <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with very poor visibility in snow and blowing snow are expected.
+
+Blizzard conditions will begin Thursday evening in Churchill due to an intense low pressure system over Hudson Bay.
+
+Hazards: 70-80 km/h wind gusts, Up to 10 cm additional snowfall, near-zero visibility.
+
+Timing:  Thursday through to Saturday morning.
+
+Strong to severe northeasterly winds, gusting 70-80 km/h, combined with falling snow will lead to blizzard conditions for Churchill.  The snow and strong winds will accompany each other, beginning Thursday evening, lasting through Friday, and ending Saturday morning. 10 cm of additional snowfall is expected between Thursday evening and Saturday morning.
+
+Blizzard conditions are expected to last for 24 to 36 hours before tapering off Saturday morning.
+
+
+
+Travel will be dangerous and likely impossible due to near-zero visibility.
+
+Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Extreme - extraordinary threat | Future - act in near future</description>
       <source>Manitoba</source>
     </item>
 
@@ -299,6 +326,62 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <pubDate>2026-12-23T19:49:54-00:00</pubDate>
       <description>Inverness County - Mabou and north. Damaging winds are expected. Time span: Friday morning until Friday evening. Maximum wind gusts: southeasterly up to 100 km/h. Locations: Margaree Harbour to Bay... | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Brito</title>
+      <link>https://www.princeedwardisland.ca/en/employee/brito-amanda-0</link>
+      <guid isPermaLink="false">81940 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Thu, 24 Dec 2026 00:16:35 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Brito&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;CSMCMULLIN&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-23T20:16:35-04:00" title="Wednesday, December 23, 2026 - 20:16"&gt;Wed, 12/23/2026 - 20:16&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
+  
+    
+      
+&lt;div class="tw-text-dark tw-text-base"&gt;
+      &lt;span class="field__item tw-text-xl"&gt;Administrative Assistant&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
+  
+    
+      
+              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
+  
+    
+      
+&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
+      &lt;li&gt;
+                    &lt;strong&gt;Health and Wellness&lt;/strong&gt;
+            &lt;div&gt;Population Health Assessment and Surveillance&lt;/div&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -963,62 +1046,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
 
   &lt;/div&gt;
 
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Kauzlarick</title>
-      <link>https://www.princeedwardisland.ca/en/employee/kauzlarick-adam</link>
-      <guid isPermaLink="false">81930 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Sun, 20 Dec 2026 04:20:58 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Kauzlarick&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;CDMURNAGHAN&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-20T00:20:58-04:00" title="Sunday, December 20, 2026 - 00:20"&gt;Sun, 12/20/2026 - 00:20&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeemployeefield-job-title"&gt;
-  
-    
-      
-&lt;div class="tw-text-dark tw-text-base"&gt;
-      &lt;span class="field__item tw-text-xl"&gt;Intern Building Official&lt;/span&gt;
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-phone-bilingual"&gt;
-  
-    
-      
-              &lt;div class="field field--name-field-phone-bilingual field--type-boolean field--label-hidden bilingual-color field__item"&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodeemployeefield-department"&gt;
-  
-    
-      
-&lt;ul class="field field--name-field-department field--type-entity-reference field--label-visually_hidden employee-dir"&gt;
-      &lt;li&gt;
-                    &lt;strong&gt;Land and Environment&lt;/strong&gt;
-            &lt;div&gt;Inspection Services&lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeemployeecontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        
       &lt;/div&gt;
     
   &lt;/div&gt;</description>
