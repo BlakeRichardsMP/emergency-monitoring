@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:11:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:59:18 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -220,19 +220,19 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-25T15:31:30.865Z</pubDate>
+      <pubDate>2026-12-25T22:17:27.121Z</pubDate>
       <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions continue.
 
 What:
-Total snowfall of 25 to 50 cm with additional 5 to 10 cm today.
+Total snowfall of 25 to 50 cm with additional 5 cm tonight.
 Strong wind gusts up to 80 km/h.
-Near zero visibility at times in heavy snow and local blowing snow.
+Near zero visibility at times in snow and local blowing snow.
 
 When:
-Continuing through today.
+Continuing tonight.
 
 Additional information:
-The snowfall intensity is expected to decrease by this evening. However, the strong winds will persist, resulting in reduced visibility due to blowing snow into Saturday.
+The snowfall intensity is expected to decrease this evening. However, the strong winds will persist, resulting in reduced visibility due to blowing snow into Saturday.
 
 
 
@@ -246,19 +246,19 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2e87a87f0f3a74672e187f</guid>
-      <pubDate>2026-12-25T15:11:35.002Z</pubDate>
+      <pubDate>2026-12-25T22:10:17.590Z</pubDate>
       <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
 
 What:
-Wind gusts of 60 to 70 km/h.
 Significantly reduced visibility at times in blowing snow.
+Wind gusts of 60 to 70 km/h.
 
 When:
-Continuing through today.  
+Continuing tonight.  
 
 Additional information:
 Conditions are expected to improve from south to north through tonight. 
-Additional snowfall accumulations of  2 to 5 cm by this evening.
+However, strong winds will persist in areas near Hudson Bay, resulting in reduced visibility due to blowing snow into Saturday there.
 
 
 
@@ -272,7 +272,7 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
-      <pubDate>2026-12-25T09:48:27.723Z</pubDate>
+      <pubDate>2026-12-25T20:25:18.667Z</pubDate>
       <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with poor visibility in snow and blowing snow continue.
 
 Blizzard conditions continue in Churchill.
@@ -281,7 +281,7 @@ Hazards: 70-80 km/h wind gusts, up to 10 cm of snowfall, near-zero visibility.
 
 Timing:  Continuing through to Saturday evening.
 
-Remarks: Strong northwesterly winds, gusting as high as 80 km/h, combined with falling snow, continue to lead to blizzard conditions in Churchill.  The snow and strong winds will last through Friday and Saturday, and end Saturday evening. 10 cm of additional snowfall is expected by Saturday evening.
+Remarks: Strong northwesterly winds, gusting as high as 80 km/h, combined with falling snow, continue to lead to blizzard conditions in Churchill.  The snow and strong winds will last through Friday night and Saturday, and end Saturday evening. 10 cm of additional snowfall is expected by Saturday evening.
 
 
 
@@ -303,38 +303,47 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Wind (Updated)</title>
+      <title>Rainfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2125122932.2026-1</guid>
-      <pubDate>2026-12-25T19:41:09-00:00</pubDate>
-      <description>Strong winds are expected into this evening. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h, with locally higher gusts possible. Time span: until later this evening... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1191028646.2026-1</guid>
+      <pubDate>2026-12-25T23:33:20-00:00</pubDate>
+      <description>Rain, at times heavy, to continue this evening. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm, possibly more over higher terrain. Time span: continuing until tonight... | Areas: Kings County, Lunenburg County, Queens County, Shelburne County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Rainfall (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1191028646.2026-2</guid>
+      <pubDate>2026-12-25T23:33:20-00:00</pubDate>
+      <description>Rainfall | Areas: Annapolis County, Digby County, Yarmouth County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2534501240.2026-1</guid>
-      <pubDate>2026-12-25T19:39:27-00:00</pubDate>
-      <description>Wind | Areas: Kings County, Lunenburg County, Queens County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3939323822.2026-1</guid>
+      <pubDate>2026-12-25T22:05:34-00:00</pubDate>
+      <description>Pictou County. | Areas: Pictou County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2534501240.2026-2</guid>
-      <pubDate>2026-12-25T19:39:27-00:00</pubDate>
-      <description>Strong winds are expected to ease this evening. Locations: central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h, with locally higher gusts possible. Time span: continuing until this... | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3939323822.2026-2</guid>
+      <pubDate>2026-12-25T22:05:34-00:00</pubDate>
+      <description>Strong winds are expected into this evening. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h, with locally higher gusts possible. Time span: until later this evening... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Rainfall (Updated)</title>
+      <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2147013174.2026-1</guid>
-      <pubDate>2026-12-25T19:38:45-00:00</pubDate>
-      <description>Rain, at times heavy, to continue this evening. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm, possibly more over higher terrain. Time span: continuing until tonight... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0996474684.2026-1</guid>
+      <pubDate>2026-12-25T22:03:55-00:00</pubDate>
+      <description>Damaging winds are no longer expected. | Areas: Colchester County - Truro and south, Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
