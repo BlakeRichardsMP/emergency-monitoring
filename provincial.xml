@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:28:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:35:51 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,6 +217,32 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
+      <pubDate>2026-12-24T22:52:52.602Z</pubDate>
+      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm continues.
+
+What:
+Total snowfall of 30 to 50 cm.
+Strong wind gusts up to 70 km/h.
+Near zero visibility in heavy snow and blowing snow.
+
+When:
+Continuing into Friday.
+
+Additional information:
+Snow will continue tonight. Strong winds will develop this evening and continue into Friday, significantly reducing visibility in blowing snow. Snow may continue into Saturday, but should become lighter.
+
+
+
+Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
       <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
@@ -238,32 +264,6 @@ Travel will be dangerous and likely impossible due to near-zero visibility.
 Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Extreme - extraordinary threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
-      <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-24T17:01:46.202Z</pubDate>
-      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm continues.
-
-What:
-Total snowfall of 30 to 50 cm.
-Strong wind gusts up to 70 km/h.
-Near zero visibility in heavy snow and blowing snow.
-
-When:
-Continuing into Friday.
-
-Additional information:
-Snow will continue today. Strong winds will develop this evening and continue into Friday, significantly reducing visibility in blowing snow. Snow may continue into Saturday, but should become lighter.
-
-
-
-Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
       <source>Manitoba</source>
     </item>
 
