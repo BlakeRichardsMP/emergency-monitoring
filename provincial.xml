@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:39:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:11:59 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -220,25 +220,51 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-25T10:28:01.360Z</pubDate>
-      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Long duration winter storm continues.
+      <pubDate>2026-12-25T15:31:30.865Z</pubDate>
+      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions continue.
 
 What:
-Total snowfall of 30 to 50 cm.
+Total snowfall of 25 to 50 cm with additional 5 to 10 cm today.
 Strong wind gusts up to 80 km/h.
-Hazardous whiteout conditions in heavy and blowing snow.
+Near zero visibility at times in heavy snow and local blowing snow.
 
 When:
 Continuing through today.
 
 Additional information:
-Strong gusty winds, combined with heavy and blowing snow, will result in hazardous whiteout conditions. The snowfall intensity is expected to decrease by this evening. However, the strong winds will persist, resulting in reduced visibility due to blowing snow into Saturday.
+The snowfall intensity is expected to decrease by this evening. However, the strong winds will persist, resulting in reduced visibility due to blowing snow into Saturday.
 
 
 
 Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times. Significant property or tree damage is possible.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2e87a87f0f3a74672e187f</guid>
+      <pubDate>2026-12-25T15:11:35.002Z</pubDate>
+      <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
+
+What:
+Wind gusts of 60 to 70 km/h.
+Significantly reduced visibility at times in blowing snow.
+
+When:
+Continuing through today.  
+
+Additional information:
+Conditions are expected to improve from south to north through tonight. 
+Additional snowfall accumulations of  2 to 5 cm by this evening.
+
+
+
+Travel will likely be hazardous in some locations.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
       <source>Manitoba</source>
     </item>
 
@@ -279,27 +305,63 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1036800699.2026-1</guid>
-      <pubDate>2026-12-25T14:34:27-00:00</pubDate>
-      <description>Strong winds are expected today. Locations: western and central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h, with locally higher gusts possible. Time span: continuing until this... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2125122932.2026-1</guid>
+      <pubDate>2026-12-25T19:41:09-00:00</pubDate>
+      <description>Strong winds are expected into this evening. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h, with locally higher gusts possible. Time span: until later this evening... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2534501240.2026-1</guid>
+      <pubDate>2026-12-25T19:39:27-00:00</pubDate>
+      <description>Wind | Areas: Kings County, Lunenburg County, Queens County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3948170004.2026-1</guid>
-      <pubDate>2026-12-25T14:34:29-00:00</pubDate>
-      <description>Strong winds are expected today. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h, with locally higher gusts possible. Time span: this morning until later this evening... | Areas: Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2534501240.2026-2</guid>
+      <pubDate>2026-12-25T19:39:27-00:00</pubDate>
+      <description>Strong winds are expected to ease this evening. Locations: central Nova Scotia. Maximum wind gusts: southerly 80 to 100 km/h, with locally higher gusts possible. Time span: continuing until this... | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Rainfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1760327549.2026-1</guid>
-      <pubDate>2026-12-25T14:32:49-00:00</pubDate>
-      <description>Rain, at times heavy, to continue today. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm, possibly more over higher terrain. Time span: continuing until tonight. Remarks:... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2147013174.2026-1</guid>
+      <pubDate>2026-12-25T19:38:45-00:00</pubDate>
+      <description>Rain, at times heavy, to continue this evening. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm, possibly more over higher terrain. Time span: continuing until tonight... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>High Water Level (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2614115520.2026-1</guid>
+      <pubDate>2026-12-25T19:18:55-00:00</pubDate>
+      <description>The conditions that posed a flooding threat to coastal areas have ended. | Areas: Grand Manan, Lurcher - eastern half, Southwestern Shore - eastern half, Southwestern Shore - western half | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Coastal Flooding (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0970832878.2026-1</guid>
+      <pubDate>2026-12-25T19:18:09-00:00</pubDate>
+      <description>The conditions that posed a flooding threat to coastal areas have ended. | Areas: Coastline of Halifax Metro and Halifax County West, Coastline of Lunenburg County, Coastline of Queens County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Coastal Flooding (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0504756856.2026-1</guid>
+      <pubDate>2026-12-25T19:17:59-00:00</pubDate>
+      <description>The conditions that posed a flooding threat to coastal areas have ended. | Areas: Coastline of Shelburne County, Coastline of Yarmouth County, Coastline of Digby County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
@@ -309,33 +371,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.0989844066.2026-1</guid>
       <pubDate>2026-12-25T14:21:51-00:00</pubDate>
       <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Coastal Flooding (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2793183213.2026-1</guid>
-      <pubDate>2026-12-25T06:50:26-00:00</pubDate>
-      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Very high tides - Higher than normal water levels Locations: South facing... | Areas: Coastline of Shelburne County, Coastline of Yarmouth County, Coastline of Digby County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Coastal Flooding (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1133442344.2026-1</guid>
-      <pubDate>2026-12-25T06:46:10-00:00</pubDate>
-      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Large waves - Higher than normal water levels Locations: South facing coastlines extending from... | Areas: Coastline of Halifax Metro and Halifax County West, Coastline of Lunenburg County, Coastline of Queens County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>High Water Level (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3306964578.2026-1</guid>
-      <pubDate>2026-12-25T06:43:08-00:00</pubDate>
-      <description>This warning is in effect for parts of the coast due to the following hazard(s): - High storm surge - Very large waves - Very high tides - Higher than normal water levels Locations: South-facing... | Areas: Grand Manan, Lurcher - eastern half, Southwestern Shore - eastern half, Southwestern Shore - western half | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
