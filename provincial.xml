@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:59:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:37:48 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,6 +217,60 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2e87a87f0f3a74672e187f</guid>
+      <pubDate>2026-12-26T03:49:18.960Z</pubDate>
+      <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
+
+What:
+Significantly reduced visibility at times in blowing snow.
+Wind gusts of 60 to 70 km/h.
+
+When:
+Continuing tonight.
+
+Additional information:
+Conditions are expected to improve from south to north through tonight. 
+However, strong winds will persist in areas near Hudson Bay, resulting in reduced visibility due to blowing snow into Saturday there.
+
+
+
+Travel will likely be hazardous in some locations.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
+      <link>https://mbready.manitoba.ca/</link>
+      <guid isPermaLink="false">6b2f24c4c1c5cc4c6878f5a1</guid>
+      <pubDate>2026-12-26T02:21:54.290Z</pubDate>
+      <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
+
+What:
+Up to 5 cm of new snowfall tonight. Additional light snowfall Saturday.
+Strong wind gusts up to 80 km/h.
+Near zero visibility at times in snow and local blowing snow.
+
+When:
+Now through Saturday morning.
+
+Additional information:
+The snowfall intensity has decreased this evening. However, the strong winds will persist, resulting in reduced visibility in blowing snow into Saturday.
+
+This blowing snow advisory replaces the winter storm warning previously in effect.
+
+
+
+Travel will likely be hazardous.
+
+Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
+      <source>Manitoba</source>
+    </item>
+
+    <item>
       <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
@@ -239,32 +293,6 @@ The snowfall intensity is expected to decrease this evening. However, the strong
 Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times. Significant property or tree damage is possible.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
-      <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2e87a87f0f3a74672e187f</guid>
-      <pubDate>2026-12-25T22:10:17.590Z</pubDate>
-      <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
-
-What:
-Significantly reduced visibility at times in blowing snow.
-Wind gusts of 60 to 70 km/h.
-
-When:
-Continuing tonight.  
-
-Additional information:
-Conditions are expected to improve from south to north through tonight. 
-However, strong winds will persist in areas near Hudson Bay, resulting in reduced visibility due to blowing snow into Saturday there.
-
-
-
-Travel will likely be hazardous in some locations.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
       <source>Manitoba</source>
     </item>
 
@@ -303,38 +331,20 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
     </item>
 
     <item>
-      <title>Rainfall (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1191028646.2026-1</guid>
-      <pubDate>2026-12-25T23:33:20-00:00</pubDate>
-      <description>Rain, at times heavy, to continue this evening. Locations: western and central Nova Scotia. Total rainfall: 40 to 70 mm, possibly more over higher terrain. Time span: continuing until tonight... | Areas: Kings County, Lunenburg County, Queens County, Shelburne County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
       <title>Rainfall (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1191028646.2026-2</guid>
-      <pubDate>2026-12-25T23:33:20-00:00</pubDate>
-      <description>Rainfall | Areas: Annapolis County, Digby County, Yarmouth County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0573216317.2026-1</guid>
+      <pubDate>2026-12-26T02:32:43-00:00</pubDate>
+      <description>Halifax County - east of Porters Lake. Significant rainfall is no longer expected. | Areas: Halifax County - east of Porters Lake | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3939323822.2026-1</guid>
-      <pubDate>2026-12-25T22:05:34-00:00</pubDate>
-      <description>Pictou County. | Areas: Pictou County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3939323822.2026-2</guid>
-      <pubDate>2026-12-25T22:05:34-00:00</pubDate>
-      <description>Strong winds are expected into this evening. Locations: eastern Nova Scotia. Maximum wind gusts: southerly 70 to 90 km/h, with locally higher gusts possible. Time span: until later this evening... | Areas: Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2480461206.2026-1</guid>
+      <pubDate>2026-12-26T02:16:44-00:00</pubDate>
+      <description>Damaging winds are no longer expected. | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
