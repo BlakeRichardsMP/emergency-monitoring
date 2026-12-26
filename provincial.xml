@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:57:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:31:09 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -217,53 +217,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>BE ALERT - ORANGE WARNING - BLIZZARD - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2c3835d2ad853acb66863d</guid>
-      <pubDate>2026-12-26T09:38:27.277Z</pubDate>
-      <description>Blizzard Warning | Orange Warning - Blizzard - In Effect | &lt;p&gt;Persistent blizzard conditions with poor visibility in snow and blowing snow continue.
-
-Blizzard conditions continue in Churchill.
-
-Hazards: 70-80 km/h wind gusts, up to 10 cm of snowfall, near-zero visibility.
-
-Timing:  Continuing through to Saturday morning.
-
-Remarks: Strong northwesterly winds, gusting as high as 80 km/h, combined with falling snow, continue to lead to blizzard conditions in Churchill.  The snow and strong winds will last through Friday night and end Saturday morning. 10 cm of additional snowfall is expected by Saturday morning.
-
-
-
-Travel will be dangerous and likely impossible due to near-zero visibility.
-
-Blizzard warnings are issued when widespread poor visibility in blowing snow is expected.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to MBstorm@ec.gc.ca, call 1-800-239-0484 or post reports on social media using MBStorm.&lt;/p&gt; | Extreme - extraordinary threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
-      <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2e87a87f0f3a74672e187f</guid>
-      <pubDate>2026-12-26T09:12:22.416Z</pubDate>
-      <description>Generic Warning | Yellow Advisory - Blowing Snow - In Effect | &lt;p&gt;Poor visibility in blowing snow is expected.
-
-What:
-Significantly reduced visibility at times in blowing snow.
-Wind gusts of 60 to 70 km/h.
-
-When:
-Early this morning. Easing today.
-
-
-
-Travel will likely be hazardous in some locations.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
       <title>BE ALERT - YELLOW ADVISORY - BLOWING SNOW - IN EFFECT</title>
       <link>https://mbready.manitoba.ca/</link>
       <guid isPermaLink="false">6b2f24c4c1c5cc4c6878f5a1</guid>
@@ -288,32 +241,6 @@ This blowing snow advisory replaces the winter storm warning previously in effec
 Travel will likely be hazardous.
 
 Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Moderate - possible threat | Future - act in near future</description>
-      <source>Manitoba</source>
-    </item>
-
-    <item>
-      <title>BE ALERT - ORANGE WARNING - WINTER STORM - IN EFFECT</title>
-      <link>https://mbready.manitoba.ca/</link>
-      <guid isPermaLink="false">6b2aff60a4f2e0bad7c6242f</guid>
-      <pubDate>2026-12-25T22:17:27.121Z</pubDate>
-      <description>Severe Winter Weather Warning | Orange Warning - Winter Storm - In Effect | &lt;p&gt;Hazardous winter conditions continue.
-
-What:
-Total snowfall of 25 to 50 cm with additional 5 cm tonight.
-Strong wind gusts up to 80 km/h.
-Near zero visibility at times in snow and local blowing snow.
-
-When:
-Continuing tonight.
-
-Additional information:
-The snowfall intensity is expected to decrease this evening. However, the strong winds will persist, resulting in reduced visibility due to blowing snow into Saturday.
-
-
-
-Travel will likely be very hazardous. Visibility will likely be suddenly reduced to near-zero at times. Significant property or tree damage is possible.
-
-Please continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to ONstorm@ec.gc.ca or post reports on social media using ONStorm.&lt;/p&gt; | Extreme - extraordinary threat | Expected - act within an hour</description>
       <source>Manitoba</source>
     </item>
 
@@ -377,15 +304,6 @@ Please continue to monitor alerts and forecasts issued by Environment Canada. To
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.0504756856.2026-1</guid>
       <pubDate>2026-12-25T19:17:59-00:00</pubDate>
       <description>The conditions that posed a flooding threat to coastal areas have ended. | Areas: Coastline of Shelburne County, Coastline of Yarmouth County, Coastline of Digby County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0989844066.2026-1</guid>
-      <pubDate>2026-12-25T14:21:51-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
