@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:52:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:14:54 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -223,6 +223,15 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <pubDate>2026-12-18T16:19:16.225Z</pubDate>
       <description>Generic Warning | Special Ice Alert Issued By Hydrologic Forecast Centre | &lt;p&gt;Manitoba Hydrologic Forecast Centre has issued an Special Ice alert for areas along the Dauphin River and Anama Bay. Forecast conditions indicate the potential for frazil ice accumulation and ice-related restrictions to river flow, which may result in overland flooding. There is a risk of localized flooding and related impacts to properties, roads, and infrastructure in and around Dauphin River and Anama Bay.&lt;/p&gt; | Moderate - possible threat | Expected - act within an hour</description>
       <source>Manitoba</source>
+    </item>
+
+    <item>
+      <title>Weather (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3560486346.2026-1</guid>
+      <pubDate>2026-12-27T09:00:41-00:00</pubDate>
+      <description>Heavy rain and strong easterly winds expected Monday night into Tuesday. Locations: Nova Scotia Potential rainfall: 30 to 50 mm. Potential wind gusts: 70 to 90 km/h. Remarks: Heavy rain and strong... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <source>Nova Scotia</source>
     </item>
 
     <item>
