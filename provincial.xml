@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:59:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:35:25 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -228,26 +228,26 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1827097497.2026-1</guid>
-      <pubDate>2026-12-28T19:27:41-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Location: Margaree Harbour to Bay St. Lawrence. Maximum wind gusts: southeasterly 120 km/h Time span: Tuesday morning until Tuesday evening. Secure loose objects. | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0898209197.2026-1</guid>
+      <pubDate>2026-12-29T02:10:01-00:00</pubDate>
+      <description>Strong winds are expected over some areas. Locations: Atlantic Coast of Nova Scotia from Yarmouth to Halifax. Maximum wind gusts: easterly 70 km/h, except 90 km/h over exposed areas. Time span:... | Areas: Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Rainfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3592052653.2026-1</guid>
-      <pubDate>2026-12-28T19:26:43-00:00</pubDate>
-      <description>Heavy rain is expected. Locations: mainland Nova Scotia. Total rainfall: 40 to 60 mm. Time span: beginning this evening and tapering off Tuesday afternoon. Remarks: Rainfall rates of 10 to 15 mm... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1838913689.2026-1</guid>
+      <pubDate>2026-12-29T02:09:01-00:00</pubDate>
+      <description>Heavy rain is expected. Locations: mainland Nova Scotia. Total rainfall: 40 to 60 mm. Time span: tapering off Tuesday afternoon. Remarks: Rainfall rates of 10 to 15 mm per hour may occur over some... | Areas: Kings County, Annapolis County, Digby County, Lunenburg County, Queens County, Shelburne County, Yarmouth County, Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Rainfall (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0396099851.2026-1</guid>
-      <pubDate>2026-12-28T19:26:55-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2964031319.2026-1</guid>
+      <pubDate>2026-12-29T02:07:19-00:00</pubDate>
       <description>Heavy rain is expected. Locations: Cape Breton. Total rainfall: 25 to 50 mm. Time span: beginning Tuesday morning and ending Tuesday evening. Remarks: Rainfall rates of 10 mm per hour may occur... | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
@@ -255,9 +255,18 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1738284692.2026-1</guid>
-      <pubDate>2026-12-28T19:26:13-00:00</pubDate>
-      <description>Strong winds are expected over some areas. Locations: Atlantic Coast of Nova Scotia from Yarmouth to Halifax. Maximum wind gusts: easterly 70 km/h, except 90 km/h over exposed areas. Time span:... | Areas: Lunenburg County, Queens County, Shelburne County, Yarmouth County, Halifax Metro and Halifax County West | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1962640525.2026-1</guid>
+      <pubDate>2026-12-29T00:37:53-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Strong winds are expected. Location: Margaree Harbour to Bay St. Lawrence. Maximum wind gusts: southeasterly 100 increasing to 120 km/h in the morning. Time... | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.4035158204.2026-1</guid>
+      <pubDate>2026-12-29T00:37:05-00:00</pubDate>
+      <description>Strong winds are expected. Locations: eastern mainland Nova Scotia and Cape Breton. Maximum wind gusts: southeasterly 70 km/h, except 90 km/h over exposed areas. Time span: overnight tonight until... | Areas: Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
