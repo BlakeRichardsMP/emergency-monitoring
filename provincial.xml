@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:26:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:34:46 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -226,20 +226,38 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>Wind (Issued)</title>
+      <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0555317874.2026-1</guid>
-      <pubDate>2026-12-30T13:32:37-00:00</pubDate>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2832697887.2026-1</guid>
+      <pubDate>2026-12-30T19:50:26-00:00</pubDate>
       <description>Damaging winds are expected. Locations: Northern Nova Scotia. Maximum wind gusts: Southwesterly 80 to 90 km/h. Time span: this evening. Remarks: Winds are expected to increase rapidly following a... | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Wind (Issued)</title>
+      <title>Wind (Updated)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1881454029.2026-1</guid>
-      <pubDate>2026-12-30T13:31:37-00:00</pubDate>
-      <description>Damaging winds are expected. Locations: Central Nova Scotia. Maximum wind gusts: Southwesterly 80 to 90 km/h. Time span: this afternoon into this evening. Remarks: Winds are expected to increase... | Areas: Kings County, Lunenburg County, Queens County, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2065713663.2026-1</guid>
+      <pubDate>2026-12-30T19:49:42-00:00</pubDate>
+      <description>Damaging winds are expected. Locations: Central Nova Scotia. Maximum wind gusts: Southwesterly 80 to 90 km/h. Time span: this afternoon into this evening. Remarks: Winds are expected to increase... | Areas: Kings County, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Cancelled)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2065713663.2026-2</guid>
+      <pubDate>2026-12-30T19:49:42-00:00</pubDate>
+      <description>Wind | Areas: Lunenburg County, Queens County | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>High Water Level (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">0278ED7F-3AB4-443B-AD53-A204E9D42DCA-1</guid>
+      <pubDate>2026-12-30T13:57:27-04:00</pubDate>
+      <description>Alert in effect for all of Nova Scotia. Recent rainfall has caused high water levels in rivers, streams and waterways across Nova Scotia. Water may be fast-moving and dangerous, with potential for... | Areas: Alert in effect for all of Nova Scotia. | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
@@ -249,42 +267,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.2149216410.2026-1</guid>
       <pubDate>2026-12-29T20:56:37-00:00</pubDate>
       <description>Significant rainfall is no longer expected. | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1263797352.2026-1</guid>
-      <pubDate>2026-12-29T19:43:19-00:00</pubDate>
-      <description>Damaging winds are no longer expected. | Areas: Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1462483876.2026-1</guid>
-      <pubDate>2026-12-29T19:43:10-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Rainfall (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1100226112.2026-1</guid>
-      <pubDate>2026-12-29T19:42:40-00:00</pubDate>
-      <description>Significant rainfall is no longer expected. | Areas: Colchester County North, Colchester County - Truro and south, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0477565042.2026-1</guid>
-      <pubDate>2026-12-29T14:35:37-00:00</pubDate>
-      <description>Halifax Metro and Halifax County West. Damaging winds are no longer expected. | Areas: Halifax Metro and Halifax County West | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
