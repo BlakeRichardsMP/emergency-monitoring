@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:12:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:40:11 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -228,54 +228,36 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Rainfall (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2380789661.2026-1</guid>
-      <pubDate>2026-12-29T16:43:08-00:00</pubDate>
-      <description>Rainfall | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Hants County, Halifax Metro and Halifax County West | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Rainfall (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2380789661.2026-2</guid>
-      <pubDate>2026-12-29T16:43:08-00:00</pubDate>
-      <description>Heavy rain is expected. Locations: eastern mainland Nova Scotia. Total rainfall: 40 to 60 mm. Time span: tapering off by this afternoon. Remarks: Rainfall rates of up to 10 mm per hour may occur... | Areas: Colchester County North, Colchester County - Truro and south, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2149216410.2026-1</guid>
+      <pubDate>2026-12-29T20:56:37-00:00</pubDate>
+      <description>Significant rainfall is no longer expected. | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
       <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0804490534.2026-1</guid>
-      <pubDate>2026-12-29T16:40:10-00:00</pubDate>
-      <description>Wind | Areas: Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County, Richmond County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1263797352.2026-1</guid>
+      <pubDate>2026-12-29T19:43:19-00:00</pubDate>
+      <description>Damaging winds are no longer expected. | Areas: Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Wind (Updated)</title>
+      <title>Wind (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0804490534.2026-2</guid>
-      <pubDate>2026-12-29T16:40:10-00:00</pubDate>
-      <description>Strong winds are expected. Locations: Inverness, Victoria, and Cape Breton Counties. Maximum wind gusts: southeasterly 70 km/h, except 90 km/h over exposed areas. Time span: ending later this... | Areas: Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1462483876.2026-1</guid>
+      <pubDate>2026-12-29T19:43:10-00:00</pubDate>
+      <description>Inverness County - Mabou and north. Damaging winds are no longer expected. | Areas: Inverness County - Mabou and north | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
     <item>
-      <title>Rainfall (Updated)</title>
+      <title>Rainfall (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0393961654.2026-1</guid>
-      <pubDate>2026-12-29T14:48:06-00:00</pubDate>
-      <description>Heavy rain is expected. Locations: Cape Breton. Total rainfall: 25 to 50 mm. Time span: ending this evening. Remarks: Rainfall rates of 10 mm per hour may occur over some locations. | Areas: Richmond County, Inverness County - south of Mabou, Inverness County - Mabou and north, Victoria County, Sydney Metro and Cape Breton County | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Updated)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1807335649.2026-1</guid>
-      <pubDate>2026-12-29T14:37:43-00:00</pubDate>
-      <description>Inverness County - Mabou and north. Strong winds are expected. Location: Margaree Harbour to Bay St. Lawrence. Maximum wind gusts: southeasterly 130 km/h. Time span: diminishing this evening... | Areas: Inverness County - Mabou and north | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1100226112.2026-1</guid>
+      <pubDate>2026-12-29T19:42:40-00:00</pubDate>
+      <description>Significant rainfall is no longer expected. | Areas: Colchester County North, Colchester County - Truro and south, Halifax County - east of Porters Lake, Pictou County, Guysborough County, Antigonish County | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
