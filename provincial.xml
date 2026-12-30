@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:19:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:26:01 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -226,6 +226,24 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Wind (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.0555317874.2026-1</guid>
+      <pubDate>2026-12-30T13:32:37-00:00</pubDate>
+      <description>Damaging winds are expected. Locations: Northern Nova Scotia. Maximum wind gusts: Southwesterly 80 to 90 km/h. Time span: this evening. Remarks: Winds are expected to increase rapidly following a... | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Wind (Issued)</title>
+      <link>https://nsalert.alertable.ca</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1881454029.2026-1</guid>
+      <pubDate>2026-12-30T13:31:37-00:00</pubDate>
+      <description>Damaging winds are expected. Locations: Central Nova Scotia. Maximum wind gusts: Southwesterly 80 to 90 km/h. Time span: this afternoon into this evening. Remarks: Winds are expected to increase... | Areas: Kings County, Lunenburg County, Queens County, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
+      <source>Nova Scotia</source>
+    </item>
+
+    <item>
       <title>Rainfall (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.2149216410.2026-1</guid>
@@ -268,6 +286,415 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <pubDate>2026-12-29T14:35:37-00:00</pubDate>
       <description>Halifax Metro and Halifax County West. Damaging winds are no longer expected. | Areas: Halifax Metro and Halifax County West | Level: advisory</description>
       <source>Nova Scotia</source>
+    </item>
+
+    <item>
+      <title>Top library picks of 2026</title>
+      <link>https://www.princeedwardisland.ca/en/news/top-library-picks-of-2026</link>
+      <guid isPermaLink="false">81948 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 30 Dec 2026 15:15:26 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Top library picks of 2026 &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-30T11:15:26-04:00" title="Wednesday, December 30, 2026 - 11:15"&gt;Wed, 12/30/2026 - 11:15&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
+  
+    
+      
+            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
+  
+          
+                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
+              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
+              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
+                  &lt;img alt="Library books" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/98b2/Library.jpg.webp?itok=8PU30_ZJ" width="1000" /&gt;
+
+  
+
+
+    &lt;/figure&gt;
+&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Islanders borrowed more than just books in 2026, with ukuleles, radon detectors, and puzzles among the most popular items available through PEI Library Services this year.&lt;/p&gt;&lt;p&gt;Island residents borrowed 762,309 library items over 2026, marking one of the highest circulation years to date, and a 3.6 per cent increase over 2025. &lt;em&gt;The Black Wolf&lt;/em&gt; by Louise Penny was the most borrowed book of the year. Throughout 2026, the PEI Public Library Service offered 4,770 programs with over 52,000 people taking part.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"Libraries have become so much more than books; they are integral community spaces where people can learn, explore new hobbies, and access useful items for everyday life at no cost. It's wonderful to see increased engagement with our public libraries year after year."&amp;nbsp;&lt;/p&gt;&lt;p&gt;- Minister of Education and Early Years Robin Croucher&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;In addition to in-library services, the &lt;a href="https://www.princeedwardisland.ca/en/information/education-and-early-years/outreach-library-services"&gt;Community Care Facility Delivery Service&lt;/a&gt; delivered 3,479 items directly to community care facilities and nursing homes. A further 4,834 items were delivered to early learning and child care centres across the province, helping ensure access to books and learning resources for residents of all ages.&amp;nbsp;&lt;/p&gt;&lt;p&gt;To learn more about library programs, services, and collections, visit &lt;a href="https://www.princeedwardisland.ca/en/topic/libraries-and-archives"&gt;Libraries and Archives&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Andrew Sprague&lt;br /&gt;Department of Education and Early Years&lt;br /&gt;&lt;a href="mailto:asgsprague@gov.pe.ca"&gt;asgsprague@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Backgrounder:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The 2026 top library picks by category are:&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Top Adult Fiction Book – The Black Wolf by Louise Penny&lt;/li&gt;&lt;li&gt;Top Adult Non-Fiction Book – The Let Them Theory by Mel Robbins&lt;/li&gt;&lt;li&gt;Top DVD – Hamnet&lt;/li&gt;&lt;li&gt;Top Children's Book – Dog Man: Big Jim Begins by Dav Pilkey&lt;/li&gt;&lt;li&gt;Top Young Adult Book – Sunrise on the Reaping by Suzanne Collins&lt;/li&gt;&lt;li&gt;Top French Book – Super Chien. 4, Super Chien et Mini Chat by Dav Pilkey&lt;/li&gt;&lt;li&gt;Top Adult Fiction eAudiobook – Dear Debbie by Frieda McFadden&lt;/li&gt;&lt;li&gt;Top Adult Fiction eBook – Amazing Grace by Lesley Crewe&lt;/li&gt;&lt;li&gt;Top Adult Non-Fiction eAudiobook – Strangers: A Memoir of Marriage by Belle Burden&lt;/li&gt;&lt;li&gt;Top Adult Non-Fiction eBook – Strangers: A Memoir of Marriage by Belle Burden&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The 2026 top borrowed items are:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Puzzles&lt;/li&gt;&lt;li&gt;Radon detectors&lt;/li&gt;&lt;li&gt;Ukuleles&lt;/li&gt;&lt;li&gt;Discover PEI heritage passes&lt;/li&gt;&lt;li&gt;Noise cancelling headphones&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Personal Service Establishment Inspections – General Checklist (Vietnamese)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/personal-service-establishment-inspections-general-checklist-vietnamese</link>
+      <guid isPermaLink="false">81947 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 30 Dec 2026 14:34:14 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Personal Service Establishment Inspections – General Checklist (Vietnamese)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tpobrien&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-30T10:34:14-04:00" title="Wednesday, December 30, 2026 - 10:34"&gt;Wed, 12/30/2026 - 10:34&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/da41/OpeningPSEChecklistVietnamese2026.pdf"&gt;
+              &lt;span&gt;OpeningPSEChecklistVietnamese2026.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>How to Clean and Disinfect Instruments in Personal Service Establishments (Vietnamese)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/how-to-clean-and-disinfect-instruments-in-personal-service-establishments-vietnamese</link>
+      <guid isPermaLink="false">81946 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 30 Dec 2026 14:32:05 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;How to Clean and Disinfect Instruments in Personal Service Establishments (Vietnamese)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tpobrien&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-30T10:32:05-04:00" title="Wednesday, December 30, 2026 - 10:32"&gt;Wed, 12/30/2026 - 10:32&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/a562/HowCleanDisinfectInstrumentsVietnamese2026.pdf"&gt;
+              &lt;span&gt;HowCleanDisinfectInstrumentsVietnamese2026.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Premier to host New Year’s Day levees</title>
+      <link>https://www.princeedwardisland.ca/en/news/premier-to-host-new-years-day-levees</link>
+      <guid isPermaLink="false">81944 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 30 Dec 2026 14:29:50 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Premier to host New Year’s Day levees&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-30T10:29:50-04:00" title="Wednesday, December 30, 2026 - 10:29"&gt;Wed, 12/30/2026 - 10:29&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
+  
+    
+      
+  
+
+
+  &lt;/div&gt;
+&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
+  
+    
+      
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Premier Rob Lantz invites all Islanders to ring in 2027 at his New Year’s Day levees in Summerside and Charlottetown.&lt;/p&gt;&lt;p&gt;The Summerside levee will take place on Friday, January 1, from 11 a.m. to 12:30 p.m. at the Summerside Shipyard (370 Water St, Summerside).&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Charlottetown levee will take place from 3 p.m. to 4:30 p.m. at the Confederation Centre of the Arts (145 Richmond Street, Charlottetown). Visitors should use the Queen Street entrance.&lt;/p&gt;&lt;p&gt;All Islanders are welcome to attend.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contact:&lt;/strong&gt;&lt;br /&gt;Sydney Gallant&lt;br /&gt;Office of the Premier&lt;br /&gt;&lt;a href="mailto:sydngallant@gov.pe.ca"&gt;sydngallant@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
+    </item>
+
+    <item>
+      <title>Hair Removal Guide for Operators and Staff (Vietnamese)</title>
+      <link>https://www.princeedwardisland.ca/en/publication/hair-removal-guide-for-operators-and-staff-vietnamese</link>
+      <guid isPermaLink="false">81945 at https://www.princeedwardisland.ca</guid>
+      <pubDate>Wed, 30 Dec 2026 14:28:51 +0000</pubDate>
+      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hair Removal Guide for Operators and Staff (Vietnamese)&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;tpobrien&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-30T10:28:51-04:00" title="Wednesday, December 30, 2026 - 10:28"&gt;Wed, 12/30/2026 - 10:28&lt;/time&gt;
+&lt;/span&gt;
+  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
+
+          &lt;div class="layout__region layout__region--first"&gt;
+        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
+  
+    
+        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
+          &lt;strong&gt;Publication type:&lt;/strong&gt;
+    
+          &lt;span class="field__item"&gt;Guidelines&lt;/span&gt;
+      &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
+  
+    
+      
+&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
+      &lt;article class="media media--type-document media--view-mode-default"&gt;
+  
+      
+  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
+    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
+  
+  	  
+        
+
+
+          
+    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/6100/HairRemovalGuideVietnamese2026.pdf"&gt;
+              &lt;span&gt;HairRemovalGuideVietnamese2026.pdf&lt;/span&gt;
+    
+              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
+  
+      &lt;/a&gt;
+
+&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;/article&gt;
+
+  &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
+  
+    
+      
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+          &lt;div class="layout__region layout__region--second"&gt;
+        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
+  
+    
+      
+
+&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
+      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
+      General Inquiries
+    &lt;/div&gt;
+  
+            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
+        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
+
+                      &lt;/div&gt;
+      &lt;/div&gt;
+
+
+  &lt;/div&gt;
+
+      &lt;/div&gt;
+    
+  &lt;/div&gt;</description>
+      <source>Prince Edward Island</source>
     </item>
 
     <item>
@@ -582,374 +1009,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     
       
             &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Changes to Prince Edward Island’s &lt;em&gt;Residential Tenancy Act&lt;/em&gt; will come into force on January 1, 2027, to improve transparency, strengthen accountability and provide clearer processes for tenants and landlords&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;These changes follow recommendations outlined in the final report of the Independent Review of the Island Regulatory Appeals Commission (IRAC). Passed by the Legislative Assembly in fall 2026, the amendments are intended to improve confidence in the residential tenancy system and provide greater clarity regarding the rights and responsibilities of tenants and landlords.&amp;nbsp;&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;"Today marks an important step in strengthening Prince Edward Island’s residential tenancy system. By creating clearer processes and expectations for tenants and landlords, these changes will help ensure the system is fair, consistent, and easier for Islanders to navigate when tenancy issues arise."&lt;/p&gt;&lt;p&gt;- Minister of Education and Early Years Robin Croucher&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;Some of the key changes under the &lt;em&gt;Act&lt;/em&gt; include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Improving the processes for reviewing and appealing residential tenancy decisions.&lt;/li&gt;&lt;li&gt;Clarifying the steps landlords can take when dealing with property left behind by tenants.&lt;/li&gt;&lt;li&gt;Strengthening protections for mobile home tenants by clarifying compensation requirements when they are required to relocate.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Providing greater clarity of how rent increases are calculated when landlords have not applied previous allowable increases.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Related amendments to the &lt;a href="https://www.princeedwardisland.ca/sites/default/files/legislation/r13-11-residential_tenancy_regulations_0.pdf"&gt;&lt;em&gt;Residential Tenancy Regulations&lt;/em&gt;&lt;/a&gt; came into force on December 12, 2026. These changes update the regulations to reflect the amendments to the Act, including provisions related to actual expenses of moving a mobile home.&lt;/p&gt;&lt;p&gt;“Moving a mobile home can be costly, and we know that tenants can face challenges when they are required to relocate,” said Minister of Housing and Communities Kent Dollar. “By strengthening protections for mobile home tenants and enhancing transparency and accountability within the residential tenancy system, these changes will help create a more predictable process for Islanders.”&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;br /&gt;Andrew Sprague&lt;br /&gt;Department of Education and Early Years&lt;br /&gt;&lt;a href="mailto:asgsprague@gov.pe.ca"&gt;asgsprague@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Brooke Miller&lt;br /&gt;Department of Housing and Communities&lt;br /&gt;&lt;a href="mailto:bmmiller@gov.pe.ca"&gt;bmmiller@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Information for Employers of Foreign Workers</title>
-      <link>https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/information-for-employers-of-foreign-workers</link>
-      <guid isPermaLink="false">81937 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 22 Dec 2026 16:49:29 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Information for Employers of Foreign Workers &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jaclynnbarrett&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-22T12:49:29-04:00" title="Tuesday, December 22, 2026 - 12:49"&gt;Tue, 12/22/2026 - 12:49&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeinformationbody"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;
-&lt;div class="rich-text alert alert-info"&gt;
-  &lt;p&gt;&lt;strong&gt;The online registration form will be available beginning January 31, 2027. Employers are encouraged to check back on this page on that date to complete their registration.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;/div&gt;
-&lt;p&gt;Employers who recruit or employ foreign workers nationals in Prince Edward Island have responsibilities under the &lt;a href="https://www.princeedwardisland.ca/sites/default/files/legislation/t-01-1_temporary_foreign_worker_protection_act.pdf"&gt;&lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt;&lt;/a&gt; and &lt;a href="https://www.princeedwardisland.ca/sites/default/files/legislation/t01-1g-temporary_foreign_worker_protection_act_general_regulations.pdf"&gt;General Regulations&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;&lt;p&gt;The Act establishes requirements for employers to register with the Department of Workforce and Advanced Learning when recruiting or employing foreign nationals, to use licensed recruiters where required, maintain appropriate records and comply with protections under the Act.&amp;nbsp;&lt;/p&gt;&lt;p&gt;This page explains the employer registration requirement and outlines the responsibilities of employers who recruit and employ foreign nationals in Prince Edward Island.&lt;/p&gt;&lt;h2&gt;Employer registration requirement&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Effective January 31, 2027&lt;/strong&gt;, employers who recruit or employ foreign nationals in Prince Edward Island will be required to obtain a certificate of registration, unless an exemption applies under the &lt;em&gt;Act&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The online registration form will be available beginning January 31, 2027. Employers are encouraged to check back on this page on that date to complete their registration.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;grace period will be in effect until April 1, 2027&lt;/strong&gt;, allowing employers time to register. After this date, employers who are required to register but have not done so will be considered in contravention of the &lt;em&gt;Act&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;The registration requirement will help the Department identify employers who hire foreign nationals, understand their recruitment practices, and support compliance with the &lt;em&gt;Employment Standards Act&lt;/em&gt; and the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Important:&lt;/strong&gt; Employer registration is a provincial requirement. It does not replace federal immigration requirements or authorize an employer to hire a foreign national without the necessary federal approvals.&lt;/p&gt;&lt;h3&gt;Who needs to register?&lt;/h3&gt;&lt;p&gt;Employers who recruit or employ foreign nationals to work in Prince Edward Island must register with the Department unless an exemption applies.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;foreign national&lt;/strong&gt; is anyone who is not a Canadian citizen or permanent resident of Canada.&lt;/p&gt;&lt;p&gt;The registration requirement applies to employers regardless of whether they recruit foreign nationals directly or through a third-party recruiter.&lt;/p&gt;&lt;h3&gt;Exemptions&lt;/h3&gt;&lt;p&gt;Certain employers are exempt from the registration requirement, including:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Post-secondary educational institutions;&lt;/li&gt;&lt;li&gt;Federal and provincial government departments and agencies;&lt;/li&gt;&lt;li&gt;Municipalities; and&lt;/li&gt;&lt;li&gt;First Nations bands in Prince Edward Island.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Employers who recruit foreign nationals authorized to work in Canada without a work permit under section 186 of the &lt;em&gt;Immigration and Refugee Protection Regulations&lt;/em&gt; (Canada), including eligible international students holding valid study permits, may also be exempt from registration.&lt;/p&gt;&lt;p&gt;Employers should review the applicable exemptions to determine whether registration is required in their circumstances.&lt;/p&gt;&lt;h3&gt;What is an employer certificate of registration?&lt;/h3&gt;&lt;p&gt;A certificate of registration is an official document issued by the Director of Labour and Industrial Relations confirming that an employer has been registered under the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;Employers who are required to register must obtain and maintain a valid certificate of registration in accordance with the Act and Regulations.&lt;/p&gt;&lt;p&gt;Employers who obtain a certificate of registration will be listed on the province’s public Registry of Employers of Foreign Nationals. The registry will display only the registered employer’s business name. No other business or employer information collected through the registration process will be made publicly available through the registry.&lt;/p&gt;&lt;h3&gt;Why is employer registration required?&lt;/h3&gt;&lt;p&gt;Employer registration will help the Department:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Identify businesses and individuals who recruit or employ foreign nationals in Prince Edward Island;&lt;/li&gt;&lt;li&gt;Understand the number and types of foreign nationals employed in the province;&lt;/li&gt;&lt;li&gt;Identify whether employers recruit directly or use third-party recruiters;&lt;/li&gt;&lt;li&gt;Support verification that employers are using licensed foreign worker recruiters;&lt;/li&gt;&lt;li&gt;Improve oversight and inspections of employers who hire foreign nationals; and&lt;/li&gt;&lt;li&gt;Strengthen compliance with provincial legislation and protections for foreign workers.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;When do I need to register?&lt;/h3&gt;&lt;p&gt;The employer registration requirement takes effect January 31, 2027.&lt;/p&gt;&lt;p&gt;Employers have until April 1, 2027, to complete their registration.&lt;/p&gt;&lt;p&gt;Employers should ensure that they complete the registration process within the prescribed timeframe and maintain accurate registration information.&lt;/p&gt;&lt;h3&gt;What information will I need to provide?&lt;/h3&gt;&lt;p&gt;Employers will be required to provide information about their business, recruitment practices and information about the foreign nationals they employ or intend to employ.&lt;/p&gt;&lt;p&gt;This information may include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Legal and operating business names.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Principal business activity.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Business address and website, if applicable.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Recruitment method (direct or third-party).&amp;nbsp;&lt;/li&gt;&lt;li&gt;Names and contact details of individuals involved in recruitment.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Position, occupation, and employment details.&amp;nbsp;&lt;/li&gt;&lt;li&gt;&amp;nbsp;Number of foreign nationals employed or expected to be employed.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Any other relevant information.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Employers should ensure that the information provided is complete and accurate.&lt;/p&gt;&lt;h3&gt;Does registration mean I am authorized to hire a foreign worker?&lt;/h3&gt;&lt;p&gt;No. Provincial registration is one component of the requirements for recruiting and employing foreign nationals.&lt;/p&gt;&lt;p&gt;Employers must continue to comply with all applicable federal immigration and employment authorization requirements, including obtaining a Labour Market Impact Assessment (LMIA) where required.&lt;/p&gt;&lt;p&gt;A provincial certificate of registration does not replace federal approvals or authorize a foreign national to work in Canada.&lt;/p&gt;&lt;h3&gt;Using a third-party recruiter&lt;/h3&gt;&lt;p&gt;Employers may use third-party recruiters to assist with recruiting foreign nationals.&lt;/p&gt;&lt;p&gt;However, employers should ensure that any individual providing recruitment services in Prince Edward Island holds a valid foreign worker recruiter licence, unless an exemption applies.&lt;/p&gt;&lt;p&gt;Recruiter licences are issued to individuals rather than businesses. Employers should verify that the specific individual providing recruitment services is licensed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en/feature/search-temporary-foreign-worker-recruiter-licence" title="Search Temporary Foreign Worker Recruiter Licence"&gt;&lt;em&gt;Search the Temporary Foreign Worker Recruiter Licence Registry&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Employers should also maintain copies of their written agreements with recruiters and ensure that recruitment fees and expenses are not charged directly or indirectly to foreign workers.&lt;/p&gt;&lt;h2&gt;Employer responsibilities&lt;/h2&gt;&lt;p&gt;Employers must comply with the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt; and all other applicable provincial and federal legislation.&lt;/p&gt;&lt;p&gt;This includes ensuring that foreign workers are treated fairly and that the terms and conditions of employment are accurately represented and respected.&lt;/p&gt;&lt;p&gt;Employers must &lt;strong&gt;not:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Directly or indirectly charge a foreign worker, or any person other than an employer, a fee or expense for recruitment services.&lt;/li&gt;&lt;li&gt;Take possession of or retain a foreign worker’s passport or other official documents.&lt;/li&gt;&lt;li&gt;Provide false or misleading information about recruitment services, immigration, immigration services, employment, housing or applicable laws.&lt;/li&gt;&lt;li&gt;Misrepresent employment opportunities, including the position, duties, length of employment, wages, benefits or other terms and conditions of employment.&lt;/li&gt;&lt;li&gt;Threaten deportation or other action where there is no lawful basis for doing so.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Employers must also respect the rights of foreign workers to raise concerns or participate in investigations and proceedings in accordance with applicable legislation.&lt;/p&gt;&lt;h3&gt;Employment agreements and records&lt;/h3&gt;&lt;p&gt;Employers should maintain complete and accurate records relating to the recruitment and employment of foreign nationals.&lt;/p&gt;&lt;p&gt;This includes employment agreements, recruitment agreements, relevant federal approvals, recruitment expenses and employment records, as required by the Act and Regulations.&lt;/p&gt;&lt;p&gt;Records must be maintained in accordance with the applicable recordkeeping requirements and made available for inspection when requested.&lt;/p&gt;&lt;h2&gt;What happens if I do not register?&lt;/h2&gt;&lt;p&gt;Employers who are required to register must comply with the registration requirements under the Act.&lt;/p&gt;&lt;p&gt;Failure to register, providing false or misleading information, or otherwise contravening the Act or Regulations may result in enforcement action or.&lt;/p&gt;&lt;p&gt;Depending on the circumstances, consequences may include administrative penalties or other enforcement measures available under the legislation including the refusal to issue a certificate of registration.&lt;/p&gt;&lt;h2&gt;What happens if my registration application is refused?&lt;/h2&gt;&lt;p&gt;The Director of Labour and Industrial Relations may refuse an application for registration if the requirements of the Act and Regulations have not been met.&lt;/p&gt;&lt;p&gt;If an application is refused, the employer will be notified of the decision and provided with information on how to appeal.&lt;/p&gt;&lt;h2&gt;Do I need to renew my registration?&lt;/h2&gt;&lt;p&gt;Certificates of registration must be renewed every three years. Employers are also responsible for notifying the Labour and Industrial Relations Division of any changes to the information provided during registration. Failure to provide updated information in a timely manner may result in the cancellation of a certificate of registration.&lt;/p&gt;&lt;p&gt;Employers will be contacted periodically to verify that their registration information remains accurate and up to date. A renewal notice will also be issued 90 days before the certificate's expiry date.&lt;/p&gt;&lt;h2&gt;How can I file a complaint or report a concern?&lt;/h2&gt;&lt;p&gt;If you believe an employer or recruiter is not complying with the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt;, you can report your concerns to the Employment Standards Branch or file a formal complaint. You may submit a complaint anonymously.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en/service/file-a-formal-complaint-under-the-pei-employment-standards-act-non-union-or-the-pei" title="File a Formal Complaint under the PEI Employment Standards Act (Non-Union) or the PEI Temporary Foreign Worker Protection Act"&gt;File a Temporary Foreign Worker Protection Act Complaint&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeinformationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Information for Foreign Worker Recruiters</title>
-      <link>https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/information-for-foreign-worker-recruiters</link>
-      <guid isPermaLink="false">81936 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 22 Dec 2026 16:11:06 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Information for Foreign Worker Recruiters&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jaclynnbarrett&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-22T12:11:06-04:00" title="Tuesday, December 22, 2026 - 12:11"&gt;Tue, 12/22/2026 - 12:11&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodeinformationbody"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;Individuals who provide recruitment services to foreign nationals seeking employment in Prince Edward Island must hold a valid foreign worker recruiter licence, unless an exemption applies under the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;The licensing requirement helps ensure that individuals involved in recruiting foreign workers meet established eligibility requirements and are accountable for the services they provide.&lt;/p&gt;&lt;p&gt;This page outlines who needs a licence, how to apply, and the responsibilities of licensed foreign worker recruiters.&lt;/p&gt;&lt;p&gt;&lt;a href="https://services.princeedwardisland.ca/en/service/temporary-foreign-worker-recruiter-licence/#/service/GenericWebformSubmission/GenericWebformGenerateTransactionID"&gt;Apply for a Foreign Worker Recruiter Licence&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;Who needs a foreign worker recruiter licence?&lt;/h2&gt;&lt;p&gt;You must hold a valid foreign worker recruiter licence if you provide recruitment services to foreign nationals seeking employment in Prince Edward Island, unless you qualify for an exemption under the Act.&lt;/p&gt;&lt;p&gt;This requirement applies regardless of where you are located. Individuals recruiting foreign nationals for employment in Prince Edward Island must be licensed even if:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;They are located outside Prince Edward Island.&lt;/li&gt;&lt;li&gt;Their business is located outside Prince Edward Island.&lt;/li&gt;&lt;li&gt;Their primary business operations are conducted outside the province.&lt;/li&gt;&lt;li&gt;They hold a recruiter licence in another province.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Licences are issued to individuals, not businesses. Each individual who provides recruitment services must hold their own licence.&lt;/p&gt;&lt;p&gt;Having one licensed recruiter employed by a business does not authorize other employees of that business to provide recruitment services.&lt;/p&gt;&lt;h2&gt;What are recruitment services?&lt;/h2&gt;&lt;p&gt;Recruitment services include activities that assist a foreign national in securing employment in Prince Edward Island or assist an employer in securing employment in the province for a foreign national.&lt;/p&gt;&lt;p&gt;Examples include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Finding or attempting to find employment in Prince Edward Island for a foreign national.&lt;/li&gt;&lt;li&gt;Assisting or advising an employer in hiring a foreign national.&lt;/li&gt;&lt;li&gt;Assisting or advising another person in finding employment for a foreign national.&lt;/li&gt;&lt;li&gt;Referring a foreign national to another person who provides recruitment services.&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Who is exempt from the licensing requirement?&lt;/h2&gt;&lt;p&gt;Certain individuals and organizations are exempt from the requirement to hold a foreign worker recruiter licence under the Act.&lt;/p&gt;&lt;p&gt;Exemptions include individuals who recruit foreign nationals:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;For employment with their own business or their employer.&lt;/li&gt;&lt;li&gt;Where the foreign national is a member of their family.&lt;/li&gt;&lt;li&gt;On behalf of the Government of Canada, the Government of Prince Edward Island, a First Nation or a municipality.&lt;/li&gt;&lt;li&gt;On behalf of the University of Prince Edward Island, Holland College or Collège de l’Île.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The exemption applies only where the activities fall within the specific circumstances set out in the Act.&lt;/p&gt;&lt;p&gt;If you are unsure whether your activities require a licence, contact the Labour and Industrial Relations Division before providing recruitment services.&lt;/p&gt;&lt;h2&gt;How do I check whether a recruiter is licensed?&lt;/h2&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en/feature/search-temporary-foreign-worker-recruiter-licence" title="Search Temporary Foreign Worker Recruiter Licence"&gt;Search the Temporary Foreign Worker Recruiter Licence Registry&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Employers and foreign workers are encouraged to verify that the individual providing recruitment services holds a valid licence before engaging their services.&lt;/p&gt;&lt;h2&gt;How do I apply for a licence?&lt;/h2&gt;&lt;p&gt;&lt;a href="https://services.princeedwardisland.ca/en/service/temporary-foreign-worker-recruiter-licence/#/service/GenericWebformSubmission/GenericWebformGenerateTransactionID"&gt;Apply for a Foreign Worker Recruiter Licence&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Applications must be submitted to the Director of Labour and Industrial Relations in the approved form and manner.&lt;/p&gt;&lt;p&gt;To qualify for a licence, an applicant must provide proof that they are a member in good standing of:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A law society of a province;&lt;/li&gt;&lt;li&gt;The Chambre des notaires du Québec; or&lt;/li&gt;&lt;li&gt;The College of Immigration and Citizenship Consultants.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Applicants must also provide information about their business, intended recruitment activities, countries from which they intend to recruit, types of employment they intend to recruit for, and the location where recruitment records will be maintained.&lt;/p&gt;&lt;h3&gt;Application fee and financial security&lt;/h3&gt;&lt;p&gt;A non-refundable application fee of $100 applies.&lt;/p&gt;&lt;p&gt;Applicants must also provide financial security in the amount of $10,000 before a licence can be issued.&lt;/p&gt;&lt;p&gt;The financial security may be used in accordance with the Act and Regulations, including to reimburse foreign workers for fees or expenses incurred as a result of a contravention or to satisfy fines imposed under the Act.&lt;/p&gt;&lt;h3&gt;How long is a licence valid?&lt;/h3&gt;&lt;p&gt;A foreign worker recruiter licence may be issued for a period of up to three years. New applicants are generally issued a licence for one year.&lt;/p&gt;&lt;p&gt;The licence expiry date is identified on the licence.&lt;/p&gt;&lt;p&gt;You must apply to renew your licence at least 60 days before it expires. A non-refundable renewal fee of $100 applies.&lt;/p&gt;&lt;p&gt;A licence holder must continue to meet the requirements of the Act and Regulations to remain licensed.&lt;/p&gt;&lt;h2&gt;Responsibilities of licensed recruiters&lt;/h2&gt;&lt;p&gt;Licensed recruiters must comply with the &lt;em&gt;Temporary Foreign Worker Protection Act&lt;/em&gt; and its Regulations throughout the recruitment process.&lt;/p&gt;&lt;p&gt;This includes requirements relating to written contracts, disclosure of information, recordkeeping, financial security and the conduct of any partners, affiliates or agents involved in recruitment activities.&lt;/p&gt;&lt;h3&gt;Prohibited activities&lt;/h3&gt;&lt;p&gt;Recruiters must not:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Directly or indirectly charge a foreign worker, or any person other than an employer, a fee or expense for recruitment services.&lt;/li&gt;&lt;li&gt;Take possession of or retain a foreign worker’s passport or other official documents.&lt;/li&gt;&lt;li&gt;Provide or distribute false or misleading information relating to recruitment services, immigration, immigration services, employment or housing.&lt;/li&gt;&lt;li&gt;Provide false or misleading information about the laws of Prince Edward Island or Canada.&lt;/li&gt;&lt;li&gt;Misrepresent employment opportunities, including the position, duties, length of employment, wages, benefits or other terms and conditions of employment.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Written contracts&lt;/h3&gt;&lt;p&gt;Recruiters must enter into written contracts as required by the Act with the employers and foreign workers to whom they provide recruitment services.&lt;/p&gt;&lt;p&gt;Where a recruiter provides services to both an employer and a foreign worker, the applicable written contracts must be in place with both parties.&lt;/p&gt;&lt;h3&gt;Recordkeeping&lt;/h3&gt;&lt;p&gt;Recruiters must maintain complete and accurate records relating to their recruitment activities.&lt;/p&gt;&lt;p&gt;Records must be kept in Prince Edward Island for at least four years and must be made available for inspection upon request.&lt;/p&gt;&lt;h3&gt;Disclosure requirements&lt;/h3&gt;&lt;p&gt;Recruiters must disclose relevant information about the recruitment and immigration services they provide and any compensation or fees they may receive.&lt;/p&gt;&lt;p&gt;Where a recruiter receives compensation for referring a foreign worker to another person, the worker must be informed in writing.&lt;/p&gt;&lt;p&gt;Where a recruiter provides recruitment services to an employer and immigration services to the foreign worker being hired by that employer, the recruiter must disclose the services being provided to both parties and obtain written consent from each.&lt;/p&gt;&lt;h3&gt;Partners, affiliates and agents&lt;/h3&gt;&lt;p&gt;Recruiters must ensure that any partners, affiliates or agents involved in recruitment activities comply with the requirements of the Act and Regulations.&lt;/p&gt;&lt;p&gt;Recruiters must provide information about their partners, affiliates and agents as part of their licensing application and notify the Employment Standards Branch of changes to that information.&lt;/p&gt;&lt;h3&gt;Changes to your information&lt;/h3&gt;&lt;p&gt;You must notify the Labour and Industrial Relations Division of changes to your contact information or other information provided in your licensing application.&lt;/p&gt;&lt;p&gt;You must also notify the Division of changes relating to your partners, affiliates or agents, including changes to their names, addresses or your working relationship with them, and when you begin working with a new partner, affiliate or agent by contacting &lt;a href="mailto:TFWP@gov.pe.ca"&gt;TFWP@gov.pe.ca&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;What happens if I do not comply?&lt;/h2&gt;&lt;p&gt;Failure to comply with the Act or Regulations may result in enforcement action.&lt;/p&gt;&lt;p&gt;Depending on the circumstances, a recruiter may:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Be subject to a fine or other enforcement measures.&lt;/li&gt;&lt;li&gt;Have conditions or restrictions placed on their licence.&lt;/li&gt;&lt;li&gt;Have their licence suspended or cancelled.&lt;/li&gt;&lt;li&gt;Be required to compensate a foreign worker in accordance with the Act.&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;How can I file a complaint?&lt;/h2&gt;&lt;p&gt;If you believe a recruiter has contravened the Act, you may submit a formal complaint to the Employment Standards Branch.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/en/service/file-a-formal-complaint-under-the-pei-employment-standards-act-non-union-or-the-pei" title="File a Formal Complaint under the PEI Employment Standards Act (Non-Union) or the PEI Temporary Foreign Worker Protection Act"&gt;File a formal complaint&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodeinformationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Access PEI makes French language services more accessible</title>
-      <link>https://www.princeedwardisland.ca/en/news/access-pei-makes-french-language-services-more-accessible</link>
-      <guid isPermaLink="false">81935 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Tue, 22 Dec 2026 14:19:10 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Access PEI makes French language services more accessible&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-22T10:19:10-04:00" title="Tuesday, December 22, 2026 - 10:19"&gt;Tue, 12/22/2026 - 10:19&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Transportation and Infrastructure Minister Bloyce Thompson, Acadian and Francophone Affairs Minister Zack Bell, Access PEI navigator Jillian Richard, and Nicholas Faubert, director of Acadian and Francophone Affairs" height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/ed64/Access%20PEI%20French%20Services%20Image_0.jpg.webp?itok=IPz0bO3a" width="1000" /&gt;
-
-  
-
-
-        &lt;figcaption class="tw-text-sm tw-text-dark tw-font-normal tw-font-headers tw-tracking-tighter mt-2"&gt;
-      Transportation and Infrastructure Minister Bloyce Thompson, Acadian and Francophone Affairs Minister Zack Bell, Access PEI navigator Jillian Richard, and Nicholas Faubert, director of Acadian and Francophone Affairs
-    &lt;/figcaption&gt;
-  &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;For French-speaking Islanders, accessing services in their preferred language can make all the difference.&lt;/p&gt;&lt;p&gt;The introduction of Active Offer French Services at Access PEI Royalty Crossing is an important step in making it easier for residents to access the services they need in the official language of their choice. It also reinforces &lt;a href="https://servicepei.princeedwardisland.ca/access-pei"&gt;Service PEI’s&lt;/a&gt; commitment to accessible and inclusive service delivery.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Active Offer French Services helps French-speaking Islanders receive services in their preferred language from bilingual staff and see wait times displayed in French. Clients are made aware of these options when they arrive at the Access PEI front desk in Royalty Crossing.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“We are very excited to offer this service to French-speaking Islanders,” says Service PEI chief citizen experience officer Mark Arsenault. “By using technology and finding new ways to serve Islanders, we can make government services easier to use and better suited to their needs.”&lt;/p&gt;&lt;p&gt;This is the first Access PEI site to provide this service. &amp;nbsp;&lt;/p&gt;&lt;p&gt;“Active Offer really removes the burden from Islanders to request service in French,” Arsenault explained. “This approach creates a welcoming experience and a stronger sense of inclusion, respect, and cultural recognition while helping to ensure fair access to provincial programs and services”&lt;/p&gt;&lt;p&gt;The service is beneficial for seniors, newcomers from Francophone regions and all French speakers across the province.&lt;/p&gt;&lt;p&gt;“We’ve always been committed to making Access PEI services accessible to everyone,” Arsenault said. “PEI has a strong French-speaking community, and we’re pleased to offer services in the language they’re most comfortable using.”&lt;/p&gt;&lt;p&gt;Nicholas Faubert, bilingual director of Acadian &amp;amp; Francophone Affairs, says offering French language services this way gives clients a more comfortable and welcoming environment.&lt;/p&gt;&lt;p&gt;“This is an important step in ensuring French-speaking Islanders can confidently receive the services they need,” he said. “It also reflects the importance of recognizing the French-speaking community as an integral part of our province.”&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>Red Tape 24-Month Burden Reduction Report (2024–2026)</title>
-      <link>https://www.princeedwardisland.ca/en/publication/red-tape-24-month-burden-reduction-report-2024-2026</link>
-      <guid isPermaLink="false">81934 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Mon, 21 Dec 2026 18:39:01 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Red Tape 24-Month Burden Reduction Report (2024–2026)&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jklorch&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-21T14:39:01-04:00" title="Monday, December 21, 2026 - 14:39"&gt;Mon, 12/21/2026 - 14:39&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodepublicationfield-publication-type"&gt;
-  
-    
-        &lt;div class="tw-text-dark tw-text-base tw-pb-4 md:tw-pb-8 rich-text"&gt;
-          &lt;strong&gt;Publication type:&lt;/strong&gt;
-    
-          &lt;span class="field__item"&gt;Report&lt;/span&gt;
-      &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodepublicationfield-file-single"&gt;
-  
-    
-      
-&lt;div class="tw-pb-6 md:tw-pb-10 tw-flex tw-flex-row tw-gap-3"&gt;
-      &lt;article class="media media--type-document media--view-mode-default"&gt;
-  
-      
-  &lt;div class="field field--name-field-media-document field--type-file field--label-visually_hidden"&gt;
-    &lt;div class="field__label visually-hidden"&gt;Document&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;span class="file file--mime-application-pdf file--application-pdf"&gt;
-  
-  	  
-        
-
-
-          
-    &lt;a class="ew-button ew-button--secondary break-long-words" href="https://www.princeedwardisland.ca/sites/default/files/a657/RedTape_24-Month%20Burden%20Reduction%20Report.pdf"&gt;
-              &lt;span&gt;RedTape_24-Month Burden Reduction Report.pdf&lt;/span&gt;
-    
-              &lt;i class="tw-flex icon-download"&gt;&lt;/i&gt;
-  
-      &lt;/a&gt;
-
-&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;/article&gt;
-
-  &lt;/div&gt;
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-extra-field-blocknodepublicationcontent-moderation-control"&gt;
-  
-    
-      
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-          &lt;div class="layout__region layout__region--second"&gt;
-        &lt;div class="block block-pei-widgets block-general-inquiries-block"&gt;
-  
-    
-      
-
-&lt;div class="gpei-blue-block tw-bg-primary-blue tw-py-10 tw-px-8 tw-w-full tw-max-w-100 tw-rounded "&gt;
-      &lt;div class="gpei-blue-block__header h5 tw-mb-5 tw-text-white"&gt;
-      General Inquiries
-    &lt;/div&gt;
-  
-            &lt;div class="gpei-blue-block__content tw-space-y-10"&gt;
-        &lt;div&gt;&lt;p&gt;&lt;a href="https://www.princeedwardisland.ca/node/59135"&gt;Contact Government&lt;/a&gt;&lt;br /&gt;or use the&lt;strong&gt; Feedback&lt;/strong&gt; tab to share your comments and feedback&lt;/p&gt;&lt;/div&gt;
-
-                      &lt;/div&gt;
-      &lt;/div&gt;
-
-
-  &lt;/div&gt;
-
-      &lt;/div&gt;
-    
-  &lt;/div&gt;</description>
-      <source>Prince Edward Island</source>
-    </item>
-
-    <item>
-      <title>One Island family’s story shows how affordable child care is making a difference</title>
-      <link>https://www.princeedwardisland.ca/en/news/one-island-familys-story-shows-how-affordable-child-care-is-making-a-difference</link>
-      <guid isPermaLink="false">81933 at https://www.princeedwardisland.ca</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:43 +0000</pubDate>
-      <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;One Island family’s story shows how affordable child care is making a difference &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;jenniferdhogan&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time class="datetime" datetime="2026-12-21T14:05:43-04:00" title="Monday, December 21, 2026 - 14:05"&gt;Mon, 12/21/2026 - 14:05&lt;/time&gt;
-&lt;/span&gt;
-  &lt;div class="layout layout--twocol-section layout--twocol-section--67-33"&gt;
-
-          &lt;div class="layout__region layout__region--first"&gt;
-        &lt;div class="block block-layout-builder block-field-blocknodenewsfield-news-priority"&gt;
-  
-    
-      
-  
-
-
-  &lt;/div&gt;
-&lt;div class="block block-layout-builder block-field-blocknodenewsfield-featured-image"&gt;
-  
-    
-      
-            &lt;div class="field field--name-field-featured-image field--type-entity-reference field--label-hidden field__item"&gt;&lt;figure&gt;
-  
-          
-                  &lt;source height="538" media="all and (min-width: 1200px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="400" media="all and (min-width: 1092px)" type="image/webp" width="750" /&gt;
-              &lt;source height="538" media="all and (min-width: 576px)" type="image/webp" width="1000" /&gt;
-              &lt;source height="360" media="(min-width: 0px)" type="image/webp" width="600" /&gt;
-                  &lt;img alt="Minister of Education and Early Years Robin Croucher; Director of Chances Family Centre Mina Hosseini; Director of Operations Shawna Clarke; and Jessica and Sophie Doyle." height="538" src="https://www.princeedwardisland.ca/sites/default/files/styles/general_image_xxl_x1/public/e4c7/Affordable%20Child%20Care%20Feature.jpg.webp?itok=cGK6UBHz" width="1000" /&gt;
-
-  
-
-
-        &lt;figcaption class="tw-text-sm tw-text-dark tw-font-normal tw-font-headers tw-tracking-tighter mt-2"&gt;
-      Minister of Education and Early Years Robin Croucher; Director of Chances Family Centre Mina Hosseini; Director of Operations Shawna Clarke; and Jessica and Sophie Doyle.
-    &lt;/figcaption&gt;
-  &lt;/figure&gt;
-&lt;/div&gt;
-      
-  &lt;/div&gt;
-&lt;div class="tw-block block-layout-builder block-field-blocknodenewsbody field--name-body rich-text"&gt;
-  
-    
-      
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden rich-text field__item"&gt;&lt;p&gt;For Island families, access to affordable, quality child care makes a meaningful difference in everyday life, from helping parents participate in the workforce to giving children opportunities to learn and grow.&amp;nbsp;&lt;/p&gt;&lt;p&gt;Jessica Doyle and her husband moved back home to Prince Edward Island several years ago to be closer to family. At the time, their daughter Sophie was still an infant, but knowing affordable child care was available in PEI assured them they could provide a variety of life experiences for their daughter while also staying financially secure.&lt;/p&gt;&lt;p&gt;“Coming here and knowing we had that $10 child care to really rely on, gave us a lot of peace of mind,” Jessica said. “We knew we’d be able to make sure Sophie could have all the other things that she needs.”&lt;/p&gt;&lt;p&gt;Affordable child care allowed both parents to continue building their careers while providing financial security for their family.&lt;/p&gt;&lt;p&gt;“Knowing that we could afford what we needed to give Sophie the life we wanted to, made a really big difference in our mental health and well-being every day,” she said.&lt;/p&gt;&lt;p&gt;The savings have also given the family more flexibility to support Sophie’s interests and provide enriching experiences outside of child care. Now they can focus less on balancing costs and more on creating opportunities for their daughter, like prioritizing healthy physical activities that Sophie enjoys.&lt;/p&gt;&lt;p&gt;“Not having to worry about trying to balance the cost of her care with the costs of everyday life, which we know is getting a lot more expensive as time goes on...having that flexibility was so, so good,” she said.&lt;/p&gt;&lt;p&gt;For Jessica and her family, knowing Sophie is cared for in a safe, nurturing environment is equally important in providing peace of mind.&lt;/p&gt;&lt;p&gt;Sophie attends an early learning and child care centre in Cornwall, where she has developed friendships and can learn and grow in a supportive environment.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“She’s made so many friends...and we know that she is extremely well taken care of at the centre," Jessica said. “Knowing she has the best care is really wonderful for us when we have to spend the day away from her each day.”&lt;/p&gt;&lt;p&gt;Since the introduction of $10-a-day child care, the province has continued to work with early learning and child care centres to make child care more affordable and accessible to Island families.&amp;nbsp;&lt;/p&gt;&lt;p&gt;For the Doyle family, the impact extends far beyond the centre itself. For parents like Jessica, the impact is felt every day, at work, at home, and in the opportunities, they can provide for their children.&lt;/p&gt;&lt;/div&gt;
       
   &lt;/div&gt;
 &lt;div class="block block-layout-builder block-extra-field-blocknodenewscontent-moderation-control"&gt;
