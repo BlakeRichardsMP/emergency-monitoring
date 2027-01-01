@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:39:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:03:04 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -208,6 +208,33 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
+      <title>Freezing Rain (Issued)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.3881190776.2027</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3881190776.2027-1</guid>
+      <pubDate>2027-01-01T18:50:43-00:00</pubDate>
+      <description>Ice build-up due to freezing rain is expected. Freezing rain is expected over some areas. Locations: Portions of southeast Saskatchewan south and east of Regina, including portions of Highways 6,... | Areas: R.M. of Bratt's Lake including Wilcox Corinne and Estlin, R.M. of Lajord including Lajord Kronau and Riceton, R.M. of Francis including Vibank Sedley and Odessa, R.M. of Montmartre including Assiniboine Res., R.M. of South Qu'Appelle including Qu'Appelle and Edgeley, R.M. of Indian Head including Indian Head and Sintaluta, R.M. of Elmsthorpe including Avonlea and Truax, R.M. of Key West including Ogema and Kayville, R.M. of Bengough including Bengough, R.M. of The Gap including Ceylon and Hardy, R.M. of Caledonia including Milestone and Parry, R.M. of Scott including Yellow Grass Lang and Lewvan, R.M. of Norton including Pangman and Khedive, R.M. of Brokenshell including Trossachs, R.M. of Wellington including Cedoux Colfax and Tyvan | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Updated)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0450324324.2027</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1176338407.2027-1</guid>
+      <pubDate>2027-01-01T18:40:47-00:00</pubDate>
+      <description>An area of freezing rain is expected today. A low pressure area moving through southern Saskatchewan that will bring a swath of freezing rain starting in southwestern parts of the province this... | Areas: R.M. of Canaan including Lucky Lake, R.M. of Maple Bush including Riverhurst and Douglas Prov. Park, R.M. of Huron including Tugaske, R.M. of Enfield including Central Butte, City of Moose Jaw, R.M. of Bayne including Bruno Peterson and Dana, R.M. of Colonsay including Colonsay and Meacham, R.M. of Viscount including Viscount and Plunkett, R.M. of Blucher including Allan Clavet Bradwell and Elstow, R.M. of Coteau including Birsay and Danielson Prov. Park, R.M. of Dundurn including Dundurn and Blackstrap Prov. Park, R.M. of Rudy including Outlook and Glenside, R.M. of Rosedale including Hanley, R.M. of Loreburn including Elbow Loreburn and Hawarden, R.M. of Lost River including South Allan and the Allan Hills, R.M. of Morris including Watrous Young and Zelma, R.M. of McCraney including Kenaston and Bladworth, R.M. of Wood Creek including Simpson, R.M. of Arm River including Davidson and Girvin, R.M. of Willner west of Davidson, R.M. of Humboldt including Humboldt Carmel and Fulda, R.M. of Wolverine including Burr, R.M. of Usborne including Lanigan Drake and Guernsey | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
+      <title>Freezing Rain (Cancelled)</title>
+      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0450324324.2027</link>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1176338407.2027-2</guid>
+      <pubDate>2027-01-01T18:40:47-00:00</pubDate>
+      <description>Freezing rain | Areas: R.M. of Morse including Herbert Morse Ernfold and Gouldtown, R.M. of Lawtonia including Hodgeville, R.M. of Glen Bain including Glen Bain, R.M. of Eyebrow including Eyebrow and Brownlee, R.M. of Chaplin including Chaplin, R.M. of Shamrock including Shamrock and Kelstern, R.M. of Gravelbourg including Gravelbourg and Bateman | Level: advisory</description>
+      <source>Saskatchewan</source>
+    </item>
+
+    <item>
       <title>Freezing Rain (Cancelled)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0270263205.2026</link>
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.1898952630.2027-1</guid>
@@ -244,7 +271,7 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     </item>
 
     <item>
-      <title>High Water Level (Updated)</title>
+      <title>High Water Level (Cancelled)</title>
       <link>https://nsalert.alertable.ca</link>
       <guid isPermaLink="false">9D916D5E-58D7-4CF6-8A91-BBAB324BAB81-1</guid>
       <pubDate>2026-12-31T09:57:21-04:00</pubDate>
