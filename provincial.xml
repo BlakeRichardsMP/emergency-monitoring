@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:40:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:16:31 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -210,18 +210,9 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
     <item>
       <title>Freezing Rain (Cancelled)</title>
       <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0270263205.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2431046677.2026-1</guid>
-      <pubDate>2026-12-31T21:47:09-00:00</pubDate>
-      <description>Freezing rain | Areas: City of Regina, R.M. of Sarnia including Holdfast Chamberlain and Dilke, R.M. of McKillop including Strasbourg and Rowans Ravine Prov. Park, R.M. of Lumsden including Lumsden Regina Beach and Craven, R.M. of Bratt's Lake including Wilcox Corinne and Estlin, R.M. of Sherwood east of Highway 6, R.M. of Sherwood west of Highway 6 including Grand Coulee, R.M. of Caledonia including Milestone and Parry, R.M. of Blucher including Allan Clavet Bradwell and Elstow, R.M. of Lost River including South Allan and the Allan Hills, R.M. of Morris including Watrous Young and Zelma, R.M. of Wood Creek including Simpson, R.M. of Big Arm including Imperial and Liberty | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
-      <title>Freezing Rain (Updated)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0270263205.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.2431046677.2026-2</guid>
-      <pubDate>2026-12-31T21:47:09-00:00</pubDate>
-      <description>Ice build-up due to freezing rain is expected. Locations: Regina north into the Grain Belt, east of Highway 11. Freezing rain duration: 1 to 3 hours. Total freezing rain amounts: 0.5 to 3 mm. Time... | Areas: R.M. of Longlaketon including Earl Grey and Silton, R.M. of Cupar including Southey Cupar and Markinch, R.M. of Lipton including Lipton and Dysart, R.M. of Tullymet including Peepeekisis Res., R.M. of Lajord including Lajord Kronau and Riceton, R.M. of Edenwold including Balgonie and Piapot Res., R.M. of North Qu'Appelle including Fort Qu'Appelle, R.M. of South Qu'Appelle including Qu'Appelle and Edgeley, R.M. of Abernethy including Balcarres and Abernethy, R.M. of Scott including Yellow Grass Lang and Lewvan, R.M. of Three Lakes including Middle Lake and St Benedict, R.M. of Lake Lenore including St. Brieux, R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Aberdeen including Aberdeen, R.M. of Hoodoo including Wakaw and Cudworth, R.M. of Grant including Vonda Prud'homme and Smuts, R.M. of Bayne including Bruno Peterson and Dana, R.M. of Colonsay including Colonsay and Meacham, R.M. of Viscount including Viscount and Plunkett, R.M. of Humboldt including Humboldt Carmel and Fulda, R.M. of St Peter including Muenster and Lake Lenore, R.M. of Wolverine including Burr, R.M. of Leroy including Leroy, R.M. of Spalding including Spalding, R.M. of Ponass Lake including Rose Valley Fosston and Nora, R.M. of Lakeside including Watson and Quill Lake, R.M. of Lakeview including Wadena and Clair, R.M. of Usborne including Lanigan Drake and Guernsey, R.M. of Prairie Rose including Jansen and Esk, R.M. of Wreford including Nokomis and Venn, R.M. of Mount Hope including Semans, R.M. of Last Mountain Valley including Govan and Duval, R.M. of Big Quill including Wynyard Dafoe and Kandahar, R.M. of Elfros including Elfros Leslie and Mozart, R.M. of Kutawa including Raymore Punnichy and Poorman Res., R.M. of Emerald including Wishart and Bankend, R.M. of Touchwood including Serath and Touchwood Hills Prov. Park, R.M. of Kellross including Kelliher and Lestock, R.M. of Kelvington including Yellowquill Res., R.M. of Sasman including Margo Kylemore and Nut Mountain, R.M. of Foam Lake including Foam Lake and Fishing Lake Res., R.M. of Ituna Bon Accord including Ituna and Hubbard | Level: advisory</description>
+      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1898952630.2027-1</guid>
+      <pubDate>2027-01-01T00:27:57-00:00</pubDate>
+      <description>Freezing rain is no longer expected. | Areas: R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Spalding including Spalding, R.M. of Ponass Lake including Rose Valley Fosston and Nora, R.M. of Lakeview including Wadena and Clair, R.M. of Elfros including Elfros Leslie and Mozart, R.M. of Kelvington including Yellowquill Res., R.M. of Sasman including Margo Kylemore and Nut Mountain, R.M. of Foam Lake including Foam Lake and Fishing Lake Res. | Level: advisory</description>
       <source>Saskatchewan</source>
     </item>
 
@@ -258,24 +249,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <guid isPermaLink="false">9D916D5E-58D7-4CF6-8A91-BBAB324BAB81-1</guid>
       <pubDate>2026-12-31T09:57:21-04:00</pubDate>
       <description>Alert in effect for all of Nova Scotia. Recent rainfall has caused high water levels in rivers, streams and waterways across Nova Scotia. Water may be fast-moving and dangerous, with potential for... | Areas: Alert in effect for all of Nova Scotia. | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.3844749256.2026-1</guid>
-      <pubDate>2026-12-30T21:40:10-00:00</pubDate>
-      <description>Damaging winds are no longer expected. | Areas: Kings County, Hants County, Colchester County - Truro and south, Halifax Metro and Halifax County West, Halifax County - east of Porters Lake | Level: advisory</description>
-      <source>Nova Scotia</source>
-    </item>
-
-    <item>
-      <title>Wind (Cancelled)</title>
-      <link>https://nsalert.alertable.ca</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.4084443104.2026-1</guid>
-      <pubDate>2026-12-30T21:40:25-00:00</pubDate>
-      <description>Damaging winds are no longer expected. | Areas: Cumberland County - Minas Shore, Cumberland County North and Cobequid Pass, Colchester County - Cobequid Bay, Colchester County North | Level: advisory</description>
       <source>Nova Scotia</source>
     </item>
 
