@@ -5,7 +5,7 @@
     <link>https://blakerichardsmp.github.io/emergency-monitoring/provincial.xml</link>
     <description>Canadian provincial and territorial emergency alert aggregator</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:43:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:14:23 +0000</lastBuildDate>
 
     <item>
       <title>[Arctic Outflow, Winter Storm, Wind and/or Snowfall] Warning Issued for [Locations]. Date.</title>
@@ -222,15 +222,6 @@ The post &lt;a href="https://www.emergencyinfobc.gov.bc.ca/29jul23/"&gt;BC Emerg
       <guid isPermaLink="false">urn:oid:2.49.0.1.124.1504083438.2027-1</guid>
       <pubDate>2027-01-01T22:24:07-00:00</pubDate>
       <description>Freezing rain is no longer expected. | Areas: R.M. of Abernethy including Balcarres and Abernethy, R.M. of Stanley including Goodeve Fenwood and Duff, R.M. of Cana including Melville, R.M. of McLeod including Lemberg and Neudorf, R.M. of Grayson including Grayson Dubuc and Killaly, R.M. of Saltcoats including Saltcoats and Bredenbury, R.M. of Fertile Belt including Esterhazy Stockholm and Bangor | Level: advisory</description>
-      <source>Saskatchewan</source>
-    </item>
-
-    <item>
-      <title>Freezing Rain (Cancelled)</title>
-      <link>https://emergencyalert.saskatchewan.ca/#/incidents/urn:oid:2.49.0.1.124.0270263205.2026</link>
-      <guid isPermaLink="false">urn:oid:2.49.0.1.124.1898952630.2027-1</guid>
-      <pubDate>2027-01-01T00:27:57-00:00</pubDate>
-      <description>Freezing rain is no longer expected. | Areas: R.M. of Pleasantdale including Naicam and Pleasantdale, R.M. of Barrier Valley including Archerwill and McKague, R.M. of Spalding including Spalding, R.M. of Ponass Lake including Rose Valley Fosston and Nora, R.M. of Lakeview including Wadena and Clair, R.M. of Elfros including Elfros Leslie and Mozart, R.M. of Kelvington including Yellowquill Res., R.M. of Sasman including Margo Kylemore and Nut Mountain, R.M. of Foam Lake including Foam Lake and Fishing Lake Res. | Level: advisory</description>
       <source>Saskatchewan</source>
     </item>
 
